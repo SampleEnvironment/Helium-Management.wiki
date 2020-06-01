@@ -1,1 +1,1 @@
-> [Wiki](HLM-Database-documentation) > [Coordinators](Coordinators)
+> [Wiki](Home) > [Coordinators](Coordinators)
