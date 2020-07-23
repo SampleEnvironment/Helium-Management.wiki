@@ -1,7 +1,7 @@
 # Helium Level Monitoring Database
 
 1. [Introduction](#introduction)
-2. [Overview](#overview)
+2. [Overview of the database](#overview-of-the-database)
 3. [Functions](#functions)
 4. [Object classes](#object-classes)
 5. [Object types](#object-types)
@@ -24,7 +24,7 @@ The wireless base stations are wireless devices developed by HZB that use the XB
 
 The database stores the information to all of the measurements taken from devices, as well as information about every device, their model, type and display properties. It was developed by the team at HZB and currently runs on MySQL.
 
-## Overview
+## Overview of the database
 
 The main table in the database is the GAM_OBJECT table. This table represents an object, which is an individual piece of equipment used for helium management: an individual level meter, an individual cryostat, and so on.
 
