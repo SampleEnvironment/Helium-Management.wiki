@@ -13,7 +13,7 @@
 11. [Images](#images)
 12. [Coordinates](#coordinates)
 13. [Display groups](#display-groups)
-14. [List of functions](#list-of-functions)
+14. [List of functions](#list-of-devices-grouped-by function)
 
 ## Introduction
 
@@ -63,7 +63,7 @@ Finally, the database has the GAM_COORDINATE, GAM_DISPLAYGROUP, GAM_IMAGE and GA
 
 ## Display groups
 
-## List of devices grouped by their function
+## List of devices grouped by function
 
 [Coordinators](Coordinators)
 
