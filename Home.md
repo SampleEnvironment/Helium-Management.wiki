@@ -16,7 +16,7 @@ The Helium Level Monitoring project is concerned with developing software for th
 
 Helium is becoming increasingly rare and expensive. Therefore, smart management is needed in order to minimise losses, track expenses, and localise and fix leaks. 
 
-The HLM software developed at HZB is responsible for tracking the all inputs and outputs in to the helium supply system, helium usage at individual experiments, helium levels in all types of vessels, and the flow of helium gas in recovery lines. Moreover, it allows for detecting overpressure in vessels and detecting warm/forgotten vessels.
+The HLM software developed at HZB is responsible for tracking all the inputs and outputs in to the helium supply system, helium usage at individual experiments, helium levels in all types of vessels, and the flow of helium gas in recovery lines. Moreover, it allows for detecting overpressure in vessels and detecting warm/forgotten vessels.
 
 The data is collected from the scales used for weighing incoming and outgoing Helium vessels, the wireless base stations, and the gas counters from the gas recovery lines.
 
@@ -28,11 +28,13 @@ The database stores the information to all of the measurements taken from device
 
 The main table in the database is the GAM_OBJECT table. This table represents an object, which is an individual piece of equipment used for helium management: an individual level meter, an individual cryostat, and so on.
 
-Objects are classified into object types, which are themselves classified into object classes, which are classified into functions.
+Objects are classified into object types, which are themselves classified into object classes, which are classified into functions. There are many attributes in the GAM_OBJECT table, and many have their exact meaning determined by the class the object belongs to. 
 
-In addition, the database stores relationships between individual devices, as well as various measurements associated with one object.
+For each object, the database can store measurements whose meaning is again defined by the object class. Each object can have its own display format, which specifies the levels at which alarms are activated for the values in the measurements.
 
-Finally, the database has the GAM_COORDINATE, GAM_DISPLAY, GAM_IMAGE and GAM_NETWORK tables, which provide information used for the graphical UI representation of the helium management system.
+In addition, the database stores relationships between individual devices, which are used for the graphical representation of the network on the web client.
+
+Finally, the database has the GAM_COORDINATE, GAM_DISPLAYGROUP, GAM_IMAGE and GAM_NETWORK tables, which provide information used for the graphical UI representation of the helium management system.
 
 ## Functions
 
