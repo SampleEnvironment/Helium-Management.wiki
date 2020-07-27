@@ -7,8 +7,13 @@
 5. [Object types](#object-types)
 6. [Objects](#objects)
 7. [Measurements](#measurements)
-8. [Object relationships](#object-relationships)
-9. [List of functions](#list-of-functions)
+8. [Display formats](#display-formats)
+9. [Object relationships](#object-relationships)
+10. [Networks](#networks)
+11. [Images](#images)
+12. [Coordinates](#coordinates)
+13. [Display groups](#display-groups)
+14. [List of functions](#list-of-functions)
 
 ## Introduction
 
@@ -46,7 +51,17 @@ Finally, the database has the GAM_COORDINATE, GAM_DISPLAYGROUP, GAM_IMAGE and GA
 
 ## Measurements
 
+## Display formats
+
 ## Object relationships
+
+## Networks
+
+## Images
+
+## Coordinates
+
+## Display groups
 
 ## List of devices grouped by their function
 
