@@ -13,7 +13,7 @@
 11. [Images](#images)
 12. [Coordinates](#coordinates)
 13. [Display groups](#display-groups)
-14. [List of functions](#list-of-devices-grouped-by function)
+14. [List of devices grouped by function](#list-of-devices-grouped-by-function)
 
 ## Introduction
 
