@@ -16,7 +16,7 @@ The Helium Level Monitoring project is concerned with developing software for th
 
 Helium is becoming increasingly rare and expensive. Therefore, smart management is needed in order to minimise losses, track expenses, and localise and fix leaks. 
 
-The HLM software developed at HZB is responsible for tracking the all inputs and outputs in to the helium supply system, helium usage at individual experiments, helium levels in all types vessels, and the flow of helium gas in recovery lines. Moreover, it allows for detecting overpressure in vessels and detecting warm/forgotten vessels.
+The HLM software developed at HZB is responsible for tracking the all inputs and outputs in to the helium supply system, helium usage at individual experiments, helium levels in all types of vessels, and the flow of helium gas in recovery lines. Moreover, it allows for detecting overpressure in vessels and detecting warm/forgotten vessels.
 
 The data is collected from the scales used for weighing incoming and outgoing Helium vessels, the wireless base stations, and the gas counters from the gas recovery lines.
 
