@@ -49,14 +49,16 @@ As an example, storage represents a function, and all dewars, cryostats, gas bla
 
 Functions are further divided into classes, so between the GAM_FUNCTION and GAM_OBJECTCLASS tables there is a one to many relationships, each function has one or more classes.
 
-| Attribute name  | Attribute meaning | Notes |
-| ------------- | ------------- | ------------- |
-| OF_ID  | ID of function  | It is the primary key, it cannot be null. |
-| OF_NAME  | Name of the function | |
-| OF_COMMENT | Comments related to this function. | It is optional. |
+| Attribute name  | Attribute meaning | Data type | Notes |
+| ------------- | ------------- | ------------- | ------------- |
+| OF_ID  | ID of function  | Integer | It is the primary key, it cannot be null. | 
+| OF_NAME  | Name of the function | String, up to 50 bytes in size | |
+| OF_COMMENT | Comments related to this function | String, up to 1000 bytes in size | It is optional. |
 
 ## Object classes
 
+While functions represent the overall purpose a device fulfills, the class represents general type of the device, irrespective of the manufacturer of said device.
+ 
 ## Object types
 
 ## Objects
