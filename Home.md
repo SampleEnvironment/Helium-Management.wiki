@@ -47,7 +47,7 @@ The GAM_FUNCTION table  represents the highest classification of objects, and it
 
 As an example, storage represents a function, and all dewars, cryostats, gas bladders and so on belong to this category, as they all fulfill the same general purpose.
 
-Functions are further divided into classes, so between the GAM_FUNCTION and GAM_OBJECTCLASS tables there is a one to many relationships, each function has one or more classes.
+Functions are further divided into classes, so between the GAM_FUNCTION and GAM_OBJECTCLASS tables there is a one to many relationship with total participation, each function has one or more classes.
 
 | Attribute name  | Attribute meaning | Data type | Notes |
 | ------------- | ------------- | ------------- | ------------- |
@@ -59,7 +59,30 @@ Functions are further divided into classes, so between the GAM_FUNCTION and GAM_
 
 While functions represent the overall purpose a device fulfills, the class represents general type of the device, irrespective of the manufacturer of said device. 
 
-Thus, for the storage function, it has the classes: dewar, cryostat, gas bladder, compressed gas storage and gas bundle. 
+Thus, for the storage function, it has the classes: dewar, cryostat, gas bladder, compressed gas storage and gas bundle. For the indicator function, the classes are pressure sensor, thermometer and contamination sensor. Functions describe the overall purpose of the device, while the class describes the type of the device. The class groups all devices of the same type, regardless of the specific model and manufacturer.
+
+Between the GAM_OBJECTCLASS and GAM_FUNCTION tables there is a total participation many to one relationship, each function has one or more classes. Classes are further divided into object types, and therefore between the GAM_OBJECTCLASS and GAM_OBJECTTYPE there is a one to many relationship with total participation, each class has one or more object types.
+
+The class of an object is important as it defines the meanings of the measurements taken for that device. A measurement can contain up to 5 values, and the meanings of those five values are defined by five attributes in the class table. These attributes describe what the numbers in the measurement mean.
+
+| Attribute name  | Attribute meaning | Data type | Notes |
+| ------------- | ------------- | ------------- | ------------- |
+| OC_ID  | ID of class  | Integer | It is the primary key, it cannot be null. | 
+| OC_FUNCTION_ID  | ID of the function of this class | Integer | It is a foreign key to the primary key of the GAM_FUNCTION table, it cannot be null. |
+| OC_NAME | Name of this class | String, up to 50 bytes in size | It cannot be null. |
+| OC_POSITIONTYPE | ? | Number, with 2 digits at most | It cannot be null. |
+| OC_COMMENT | Comments related to this class | String, up to 1000 bytes in size | It is optional. |
+| OC_MEASURETYPE1 | What the first value of a measurement represents, and its units of measurement | String, up to 100 bytes in size | It is optional. |
+| OC_MEASURETYPE2 | What the second value of a measurement represents, and its units of measurement | String, up to 100 bytes in size | It is optional. |
+| OC_MEASURETYPE3 | What the third value of a measurement represents, and its units of measurement | String, up to 100 bytes in size | It is optional. |
+| OC_MEASURETYPE4 | What the fourth value of a measurement represents, and its units of measurement | String, up to 100 bytes in size | It is optional. |
+| OC_MEASURETYPE5 | What the fifth value of a measurement represents, and its units of measurement | String, up to 100 bytes in size | It is optional. |
+| OC_ICON0 | The icon for representing the device when it is at 0% capacity ? | String, up to 500 bytes in size ? | It is optional. |
+| OC_ICON20 | The icon for representing the device when it is at 20% capacity ? | String, up to 500 bytes in size ? | It is optional. |
+| OC_ICON40 | The icon for representing the device when it is at 40% capacity ? | String, up to 500 bytes in size ? | It is optional. |
+| OC_ICON60 | The icon for representing the device when it is at 60% capacity ? | String, up to 500 bytes in size ? | It is optional. |
+| OC_ICON80 | The icon for representing the device when it is at 80% capacity ? | String, up to 500 bytes in size ? | It is optional. |
+| OC_ICON_ALARM | ? | String, up to 500 bytes in size ? | It is optional. |
  
 ## Object types
 
