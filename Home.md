@@ -105,6 +105,14 @@ There is a many to one relationship with total participation between the GAM_OBJ
 
 For objects that store liquids, we want to measure their level. But these objects are not always perfect cylinders, and as a result the function from the level to the current volume of liquid is not a linear one. For example, if a vessel is more narrow in its middle portion, a 1 cm increase in the level will result in a smaller increase in liquid volume compared to if the 1 cm increase occured in the wider base of the object. In order to account for this, we have the optional OT_CALIB_X and OT_CALIB_Y FIELDS, which represent arrays of x and y coordinates, respectively. Each pair of values at the same index represent a breakpoint on the graph of the piecewise linear function between the level and the volume. 
 
+| Attribute name  | Attribute meaning | Data type | Notes |
+| ------------- | ------------- | ------------- | ------------- |
+| OT_ID  | ID of type | Integer | It is the primary key, it cannot be null. | 
+| OT_OBJECTCLASS_ID  | ID of the class of this type | Integer | It is a foreign key to the primary key of the GAM_OBJECTCLASS table, and it cannot be null. |
+| OT_NAME | Name of this type | String, up to 50 bytes in size | It is optional. |
+| OT_OUTOFOPERATION | ? | Integer with at most one digit| It is optional. |
+| OT_VOLUME | ? | Number with 10 digits at most, and at most 4 decimal places | It is optional. |
+
 ## Objects
 
 ## Measurements
