@@ -43,6 +43,18 @@ Finally, the database has the GAM_COORDINATE, GAM_DISPLAYGROUP, GAM_IMAGE and GA
 
 ## Functions
 
+The GAM_FUNCTION table  represents the highest classification of objects, and it is based on the overall function or purpose that they fulfill.
+
+As an example, storage represents a function, and all dewars, cryostats, gas bladders and so on belong to this category, as they all fulfill the same general purpose.
+
+Functions are further divided into classes, so between the GAM_FUNCTION and GAM_OBJECTCLASS tables there is a one to many relationships, each function has one or more classes.
+
+| Attribute name  | Attribute meaning | Notes |
+| ------------- | ------------- | ------------- |
+| OF_ID  | ID of function  | It is the primary key, it cannot be null. |
+| OF_NAME  | Name of the function | |
+| OF_COMMENT | Comments related to this function. | It is optional. |
+
 ## Object classes
 
 ## Object types
