@@ -57,7 +57,9 @@ Functions are further divided into classes, so between the GAM_FUNCTION and GAM_
 
 ## Object classes
 
-While functions represent the overall purpose a device fulfills, the class represents general type of the device, irrespective of the manufacturer of said device.
+While functions represent the overall purpose a device fulfills, the class represents general type of the device, irrespective of the manufacturer of said device. 
+
+Thus, for the storage function, it has the classes: dewar, cryostat, gas bladder, compressed gas storage and gas bundle. 
  
 ## Object types
 
