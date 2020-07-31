@@ -51,7 +51,7 @@ Functions are further divided into classes, so between the GAM_FUNCTION and GAM_
 
 | Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
 | ------------- | ------------- | ------------- | ------------- |------------- |
-| OF_ID  | ID of function  | Integer | Yes | It is the primary key. | 
+| OF_ID  | ID of function  | 24-bit Integer | Yes | It is the primary key. | 
 | OF_NAME  | Name of the function | String, up to 50 bytes in size | No |
 | OF_COMMENT | Comments related to this function | String, up to 1000 bytes in size | No |
 
