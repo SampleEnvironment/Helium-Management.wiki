@@ -49,11 +49,11 @@ As an example, storage represents a function, and all dewars, cryostats, gas bla
 
 Functions are further divided into classes, so between the GAM_FUNCTION and GAM_OBJECTCLASS tables there is a one to many relationship with total participation, each function has one or more classes.
 
-| Attribute name  | Attribute meaning | Data type | Notes |
-| ------------- | ------------- | ------------- | ------------- |
-| OF_ID  | ID of function  | Integer | It is the primary key, it cannot be null. | 
-| OF_NAME  | Name of the function | String, up to 50 bytes in size | |
-| OF_COMMENT | Comments related to this function | String, up to 1000 bytes in size | It is optional. |
+| Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
+| ------------- | ------------- | ------------- | ------------- |------------- |
+| OF_ID  | ID of function  | Integer | Yes | It is the primary key. | 
+| OF_NAME  | Name of the function | String, up to 50 bytes in size | No |
+| OF_COMMENT | Comments related to this function | String, up to 1000 bytes in size | No |
 
 ## Object classes
 
@@ -75,25 +75,25 @@ The OC_ICONX attributes, where X is 0, 20, 40, 60 or 80, represent icons that ar
 
 The web client made at the HZB displays floor plans of a facility, with various fixed positions in it. Multiple objects can be located in the same position, and the fixed position itself is also an object. Therefore, the OC_DISPLAYPRIORITY attribute is used to prioritise objects of a certain class so that they are more likely to be displayed on the floor plan.
 
-| Attribute name  | Attribute meaning | Data type | Notes |
-| ------------- | ------------- | ------------- | ------------- |
-| OC_ID  | ID of class  | Integer | It is the primary key, it cannot be null. | 
-| OC_FUNCTION_ID  | ID of the function of this class | Integer | It is a foreign key to the primary key of the GAM_FUNCTION table, it cannot be null. |
-| OC_NAME | Name of this class | String, up to 50 bytes in size | It cannot be null. |
-| OC_POSITIONTYPE | ? | Integer, with 2 digits at most | It cannot be null. |
-| OC_COMMENT | Comments related to this class | String, up to 1000 bytes in size | It is optional. |
-| OC_MEASURETYPE1 | What the first value of a measurement represents, and its units of measurement | String, up to 100 bytes in size | It is optional. |
-| OC_MEASURETYPE2 | What the second value of a measurement represents, and its units of measurement | String, up to 100 bytes in size | It is optional. |
-| OC_MEASURETYPE3 | What the third value of a measurement represents, and its units of measurement | String, up to 100 bytes in size | It is optional. |
-| OC_MEASURETYPE4 | What the fourth value of a measurement represents, and its units of measurement | String, up to 100 bytes in size | It is optional. |
-| OC_MEASURETYPE5 | What the fifth value of a measurement represents, and its units of measurement | String, up to 100 bytes in size | It is optional. |
-| OC_ICON0 | The icon for representing the device when it is at 0% capacity ? | String, up to 500 bytes in size ? | It is optional. |
-| OC_ICON20 | The icon for representing the device when it is at 20% capacity ? | String, up to 500 bytes in size ? | It is optional. |
-| OC_ICON40 | The icon for representing the device when it is at 40% capacity ? | String, up to 500 bytes in size ? | It is optional. |
-| OC_ICON60 | The icon for representing the device when it is at 60% capacity ? | String, up to 500 bytes in size ? | It is optional. |
-| OC_ICON80 | The icon for representing the device when it is at 80% capacity ? | String, up to 500 bytes in size ? | It is optional. |
-| OC_ICON_ALARM | ? | String, up to 500 bytes in size ? | It is optional. |
-| OC_DSPLAYPRIORITY | Determines if objects of this class are prioritised when multiple objects are in the same position on a floor plan in the web client | Number, with at most one digit | It is optional. |
+| Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
+| ------------- | ------------- | ------------- | ------------- |------------- |
+| OC_ID  | ID of class  | Integer | Yes | It is the primary key. | 
+| OC_FUNCTION_ID  | ID of the function of this class | Integer | Yes | It is a foreign key to the primary key of the GAM_FUNCTION table. |
+| OC_NAME | Name of this class | String, up to 50 bytes in size | Yes |
+| OC_POSITIONTYPE | ? | Integer, with 2 digits at most | Yes | 
+| OC_COMMENT | Comments related to this class | String, up to 1000 bytes in size | No |
+| OC_MEASURETYPE1 | What the first value of a measurement represents, and its units of measurement | String, up to 100 bytes in size | No |
+| OC_MEASURETYPE2 | What the second value of a measurement represents, and its units of measurement | String, up to 100 bytes in size | No |
+| OC_MEASURETYPE3 | What the third value of a measurement represents, and its units of measurement | String, up to 100 bytes in size | No |
+| OC_MEASURETYPE4 | What the fourth value of a measurement represents, and its units of measurement | String, up to 100 bytes in size | No |
+| OC_MEASURETYPE5 | What the fifth value of a measurement represents, and its units of measurement | String, up to 100 bytes in size |  No |
+| OC_ICON0 | The icon for representing the device when it is at 0% capacity ? | String, up to 500 bytes in size ? | No |
+| OC_ICON20 | The icon for representing the device when it is at 20% capacity ? | String, up to 500 bytes in size ? | No |
+| OC_ICON40 | The icon for representing the device when it is at 40% capacity ? | String, up to 500 bytes in size ? | No |
+| OC_ICON60 | The icon for representing the device when it is at 60% capacity ? | String, up to 500 bytes in size ? | No |
+| OC_ICON80 | The icon for representing the device when it is at 80% capacity ? | String, up to 500 bytes in size ? | No |
+| OC_ICON_ALARM | ? | String, up to 500 bytes in size ? | No |
+| OC_DSPLAYPRIORITY | Determines if objects of this class are prioritised when multiple objects are in the same position on a floor plan in the web client | Number, with at most one digit | No |
  
 ## Object types
 
@@ -105,25 +105,25 @@ There is a many to one relationship with total participation between the GAM_OBJ
 
 For objects that store liquids, we want to measure their level. But these objects are not always perfect cylinders, and as a result the function from the level to the current volume of liquid is not a linear one. For example, if a vessel is more narrow in its middle portion, a 1 cm increase in the level will result in a smaller increase in liquid volume compared to if the 1 cm increase occured in the wider base of the object. In order to account for this, we have the optional OT_CALIB_X and OT_CALIB_Y FIELDS, which represent arrays of x and y coordinates, respectively. Each pair of values at the same index represent a breakpoint on the graph of the piecewise linear function between the level and the volume. 
 
-| Attribute name  | Attribute meaning | Data type | Notes |
-| ------------- | ------------- | ------------- | ------------- |
-| OT_ID  | ID of type | Integer | It is the primary key, it cannot be null. | 
-| OT_OBJECTCLASS_ID  | ID of the class of this type | Integer | It is a foreign key to the primary key of the GAM_OBJECTCLASS table, and it cannot be null. |
-| OT_NAME | Name of this type | String, up to 50 bytes in size | It is optional. |
-| OT_OUTOFOPERATION | ? | Integer with at most one digit| It is optional. |
-| OT_VOLUME | ? | Number with a precision of 10 digits at most, and at most 4 decimal places | It is optional. |
-| OT_SUBSTANCE | ? | String, up to 20 bytes in size | It is optional. |
-| OT_COMMENT | Comment regarding this object type | String, up to 1000 bytes in size | It is optional. |
-| OT_PRODUCER | The manufacturer of this type of device | String, up to 200 bytes in size | It is optional. |
-| OT_MODEL | The model of this type of device | String, up to 200 bytes in size | It is optional. |
-| OT_INTERNAL_TCOMP | ? | Integer from 0 to 9 | It is optional. |
-| OT_TEMP_NORM | ? | Number with a precision of 10 digits at most, and at most 4 decimal places | It is optional. |
-| OT_INTERNAL_PCOMP | ? | Integer from 0 to 9 | It is optional. |
-| OT_STEP | ? | Number with a precision of 6 digits at most, and at most 4 decimal places | It is optional. |
-| OT_CALIB_NPOINTS | The number of calibration points on the defining the calibration function | Integer with at most 3 digits | It is optional. |
-| OT_CALIB_X | A string representing the array of coordinates on the x axis of each calibration point | String, up to 1000 bytes in size | It is optional. |
-| OT_CALIB_Y | A string representing the array of coordinates on the y axis of each calibration point | String, up to 1000 bytes in size | It is optional. |
-| OT_CALIB_NAME | ? | String, up to 200 bytes in size | It is optional. |
+| Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
+| ------------- | ------------- | ------------- | ------------- |------------- |
+| OT_ID  | ID of type | Integer | Yes | It is the primary key. | 
+| OT_OBJECTCLASS_ID  | ID of the class of this type | Integer | Yes | It is a foreign key to the primary key of the GAM_OBJECTCLASS table. |
+| OT_NAME | Name of this type | String, up to 50 bytes in size | Yes |
+| OT_OUTOFOPERATION | ? | Integer with at most one digit| No |
+| OT_VOLUME | ? | Number with a precision of 10 digits at most, and at most 4 decimal places | No |
+| OT_SUBSTANCE | ? | String, up to 20 bytes in size | No |
+| OT_COMMENT | Comment regarding this object type | String, up to 1000 bytes in size | No |
+| OT_PRODUCER | The manufacturer of this type of device | String, up to 200 bytes in size | No |
+| OT_MODEL | The model of this type of device | String, up to 200 bytes in size | No |
+| OT_INTERNAL_TCOMP | ? | Integer from 0 to 9 | No |
+| OT_TEMP_NORM | ? | Number with a precision of 10 digits at most, and at most 4 decimal places | No |
+| OT_INTERNAL_PCOMP | ? | Integer from 0 to 9 | No |
+| OT_STEP | ? | Number with a precision of 6 digits at most, and at most 4 decimal places | No |
+| OT_CALIB_NPOINTS | The number of calibration points on the defining the calibration function | Integer with at most 3 digits | No |
+| OT_CALIB_X | A string representing the array of coordinates on the x axis of each calibration point | String, up to 1000 bytes in size | No |
+| OT_CALIB_Y | A string representing the array of coordinates on the y axis of each calibration point | String, up to 1000 bytes in size | No |
+| OT_CALIB_NAME | ? | String, up to 200 bytes in size | No |
 
 ## Objects
 
