@@ -107,20 +107,20 @@ For objects that store liquids, we want to measure their level. But these object
 
 | Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
 | ------------- | ------------- | ------------- | ------------- |------------- |
-| OT_ID  | ID of type | Integer | Yes | It is the primary key. | 
-| OT_OBJECTCLASS_ID  | ID of the class of this type | Integer | Yes | It is a foreign key to the primary key of the GAM_OBJECTCLASS table. |
+| OT_ID  | ID of type | 24-bit Integer | Yes | It is the primary key. | 
+| OT_OBJECTCLASS_ID  | ID of the class of this type | 24-bit Integer | Yes | It is a foreign key to the primary key of the GAM_OBJECTCLASS table. |
 | OT_NAME | Name of this type | String, up to 50 bytes in size | Yes |
-| OT_OUTOFOPERATION | ? | Integer with at most one digit| No |
-| OT_VOLUME | ? | Number with a precision of 10 digits at most, and at most 4 decimal places | No |
+| OT_OUTOFOPERATION | ? | Integer from 0 to 9 | No |
+| OT_VOLUME | ? | Number with a precision of 10 digits, and a scale of 4 | No |
 | OT_SUBSTANCE | ? | String, up to 20 bytes in size | No |
 | OT_COMMENT | Comment regarding this object type | String, up to 1000 bytes in size | No |
 | OT_PRODUCER | The manufacturer of this type of device | String, up to 200 bytes in size | No |
 | OT_MODEL | The model of this type of device | String, up to 200 bytes in size | No |
 | OT_INTERNAL_TCOMP | ? | Integer from 0 to 9 | No |
-| OT_TEMP_NORM | ? | Number with a precision of 10 digits at most, and at most 4 decimal places | No |
+| OT_TEMP_NORM | ? | Number with a precision of 10 digits, and a scale of 4 | No |
 | OT_INTERNAL_PCOMP | ? | Integer from 0 to 9 | No |
-| OT_STEP | ? | Number with a precision of 6 digits at most, and at most 4 decimal places | No |
-| OT_CALIB_NPOINTS | The number of calibration points on the defining the calibration function | Integer with at most 3 digits | No |
+| OT_STEP | ? | Number with a precision of 6 digits, and a scale of 4 | No |
+| OT_CALIB_NPOINTS | The number of calibration points on the defining the calibration function | 24-bit Integer | No |
 | OT_CALIB_X | A string representing the array of coordinates on the x axis of each calibration point | String, up to 1000 bytes in size | No |
 | OT_CALIB_Y | A string representing the array of coordinates on the y axis of each calibration point | String, up to 1000 bytes in size | No |
 | OT_CALIB_NAME | ? | String, up to 200 bytes in size | No |
