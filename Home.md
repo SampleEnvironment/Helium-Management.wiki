@@ -77,8 +77,8 @@ The web client made at the HZB displays floor plans of a facility, with various 
 
 | Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
 | ------------- | ------------- | ------------- | ------------- |------------- |
-| OC_ID  | ID of class  | Integer | Yes | It is the primary key. | 
-| OC_FUNCTION_ID  | ID of the function of this class | Integer | Yes | It is a foreign key to the primary key of the GAM_FUNCTION table. |
+| OC_ID  | ID of class  | 24-bit Integer | Yes | It is the primary key. | 
+| OC_FUNCTION_ID  | ID of the function of this class | 24-bit Integer | Yes | It is a foreign key to the primary key of the GAM_FUNCTION table. |
 | OC_NAME | Name of this class | String, up to 50 bytes in size | Yes |
 | OC_POSITIONTYPE | ? | Integer, with 2 digits at most | Yes | 
 | OC_COMMENT | Comments related to this class | String, up to 1000 bytes in size | No |
@@ -93,7 +93,7 @@ The web client made at the HZB displays floor plans of a facility, with various 
 | OC_ICON60 | The icon for representing the device when it is at 60% capacity ? | String, up to 500 bytes in size ? | No |
 | OC_ICON80 | The icon for representing the device when it is at 80% capacity ? | String, up to 500 bytes in size ? | No |
 | OC_ICON_ALARM | ? | String, up to 500 bytes in size ? | No |
-| OC_DSPLAYPRIORITY | Determines if objects of this class are prioritised when multiple objects are in the same position on a floor plan in the web client | Number, with at most one digit | No |
+| OC_DSPLAYPRIORITY | Determines if objects of this class are prioritised when multiple objects are in the same position on a floor plan in the web client | Integer from 0 to 9| No |
  
 ## Object types
 
