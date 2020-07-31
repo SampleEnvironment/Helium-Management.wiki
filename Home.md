@@ -127,6 +127,66 @@ For objects that store liquids, we want to measure their level. But these object
 
 ## Objects
 
+An object represents the individual instance of a type of device. For example, a row in the GAM_OBJECT table represents one
+Helios 100A dewar.
+
+There are a lot of attributes in the GAM_OBJECT table storing data pertaining to each individual devicE, and many of these attributes are not used for all types of devices, and some attributes have different meanings based on the type of device. The meaning and use of the optional attributes in the object table is determined by the class of the object.
+
+
+| Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
+| ------------- | ------------- | ------------- | ------------- |------------- |
+| OB_ID | ID of object  | 24-bit Integer | Yes | It is the primary key. | 
+| OB_OBJECTTYPE_ID  | ID of the type of this object  | 24-bit Integer | Yes | It is a foreign key to the primary key of the GAM_OBJECTTYPE table | 
+| OB_NAME | Name of object  | String, up to 50 bytes in size | Yes | 
+| OB_ADDRESS | ?  | String, up to 20 bytes in size | No |
+| OB_COMMENT | Comments regarding this object  | String, up to 1000 bytes in size | No |
+| OB_POSINFORMATION | ? | String, up to 1000 bytes in size | No |
+| OB_STATUS | Is this related to what measurements it sent to the base stations? | Integer from 0 to 255 | No |
+| OB_LASTTIMEACTIVE | Last time this device sent a measurement? | String showing date in YYYY-MM-DD hh:mm:ss format | No |
+| OB_ENDOFOPERATION | ? | String showing date in YYYY-MM-DD hh:mm:ss format | No |
+| OB_ACTIVE | ? | Integer from 0 to 9 | No |
+| OB_IP | ? | String, up to 20 bytes in size | No |
+| OB_VOLUME | ? | Decimal number, with a precision of 10 and a scale of 4 | No |
+| OB_VALUE | ? | Decimal number, with a precision of 10 and a scale of 4 | No |
+| OB_MINVALUE | ? | Decimal number, with a precision of 10 and a scale of 4 | No |
+| OB_MAXVALUE | ? | Decimal number, with a precision of 10 and a scale of 4 | No |
+| OB_CRITVALUE | ? | Decimal number, with a precision of 10 and a scale of 4 | No |
+| OB_COMPORT | ? | String, up to 10 bytes in size | No |
+| OB_TARE | ? | Decimal number, with a precision of 7 and a scale of 3 | No |
+| OB_ENABLED1 | ? | Integer, from 0 to 9 | No |
+| OB_SUBSTANCE1 | ? | String, up to 20 bytes in size | No |
+| OB_SPAN1 | ? | Decimal number, with a precision of 10 and a scale of 4 | No |
+| OB_ZERO1 | ? | Decimal number, with a precision of 10 and a scale of 4 | No |
+| OB_ENABLED2 | ? | Integer, from 0 to 9 | No |
+| OB_SUBSTANCE2 | ? | String, up to 20 bytes in size | No |
+| OB_SPAN2 | ? | Decimal number, with a precision of 10 and a scale of 4 | No |
+| OB_ZERO2 | ? | Decimal number, with a precision of 10 and a scale of 4 | No |
+| OB_ENABLED3 | ? | Integer, from 0 to 9 | No |
+| OB_SUBSTANCE3 | ? | String, up to 20 bytes in size | No |
+| OB_SPAN3 | ? | Decimal number, with a precision of 10 and a scale of 4 | No |
+| OB_ZERO3 | ? | Decimal number, with a precision of 10 and a scale of 4 | No |
+| OB_SHORTINTERVAL | ? | 32-bit Integer | No |
+| OB_LONGINTERVAL | ? | 32-bit Integer | No |
+| OB_QUENCHTIME | ? | 32-bit Integer | No |
+| OB_QUENCHCURRENT | ? | 32-bit Integer | No |
+| OB_WAITTIME | ? | 32-bit Integer | No |
+| OB_MEASCURRENT | ? | 32-bit Integer | No |
+| OB_ADCLOOP | ? | 32-bit Integer | No |
+| OB_FILLTIMEOUT | ? | 32-bit Integer | No |
+| OB_CELLCOUNT | ? | Integer from 0 to 9 | No |
+| OB_INSTALLED | Date this device was installed? | String showing date in YYYY-MM-DD hh:mm:ss format | No |
+| OB_SERNO | Serial number of this device? | String, up to 50 bytes in size | No |
+| OB_OFFSET_VALUE | ? | Decimal number, with a precision of 10 and a scale of 3 | No |
+| OB_OFFSET_VOLUME | ? | Decimal number, with a precision of 10 and a scale of 3 | No |
+| OB_OFFSET_CORRVOLUME | ? | Decimal number, with a precision of 10 and a scale of 3 | No |
+| OB_SEND_DELTA_V | ? | Decimal number, with a precision of 10 and a scale of 3 | No |
+| OB_SEND_DELTA_P | ? | Integer with up to 4 digits | No |
+| OB_MIN_TIME | ? | Integer with up to 4 digits | No |
+| OB_MAX_TIME | ? | Integer with up to 4 digits | No |
+| OB_DISPLAYGROUP_ID  | ID of the display group this object belongs to | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYGROUP table | 
+| OB_NW_ID  | ID of the network this object is on | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_NETWORK table | 
+| OB_ALIASNAME  | ? | String, up to 10 bytes in size| No |
+
 ## Measurements
 
 ## Display formats
