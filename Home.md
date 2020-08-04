@@ -61,7 +61,9 @@ While functions represent the overall purpose a device fulfills, the class repre
 
 Thus, for the storage function, it has the classes: dewar, cryostat, gas bladder, compressed gas storage and gas bundle. For the indicator function, the classes are pressure sensor, thermometer and contamination sensor. Functions describe the overall purpose of the device, while the class describes the type of the device. The class groups all devices of the same type, regardless of the specific model and manufacturer.
 
-Between the GAM_OBJECTCLASS and GAM_FUNCTION tables there is a many to one relationship with total participation, each function has one or more classes and each class must belong to a function. Classes are further divided into object types, and therefore between the GAM_OBJECTCLASS and GAM_OBJECTTYPE there is a one to many relationship with total participation, each class has one or more object types.
+Between the GAM_OBJECTCLASS and GAM_FUNCTION tables there is a many to one relationship with total participation, each function has one or more classes and each class must belong to a function. 
+
+Classes are further divided into object types, and therefore between the GAM_OBJECTCLASS and GAM_OBJECTTYPE there is a one to many relationship with total participation, each class has one or more object types.
 
 ### Measurements and classes
 
@@ -99,7 +101,9 @@ The web client made at the HZB displays floor plans of a facility, with various 
 
 As mentioned above, the GAM_OBJECTTYPE table represents the specific model of an object from a specific manufacturer. Therefore, an object that is a Helios 100A dewar is of object type Helios 100A, of object class dewar of function storage.
 
-There is a many to one relationship with total participation between the GAM_OBJECTTYPE and GAM_OBJECTCLASS, each class has one or more types, and each type must belong to a class. Between the GAM_OBJECTTYPE and GAM_OBJECT tables there is a one to many relationship with total participation, each object type has one or more objects.
+There is a many to one relationship with total participation between the GAM_OBJECTTYPE and GAM_OBJECTCLASS, each class has one or more types, and each type must belong to a class. 
+
+Between the GAM_OBJECTTYPE and GAM_OBJECT tables there is a one to many relationship with total participation, each object type has one or more objects.
 
 ### Calibrations
 
@@ -133,8 +137,6 @@ Helios 100A dewar.
 There are a lot of attributes in the GAM_OBJECT table storing data pertaining to each individual device, and many of these attributes are not used for all types of devices, and some attributes have different meanings based on the type of device. The meaning and use of the optional attributes in the object table is determined by the class of the object.
 
 There is a many to one relationship between the GAM_OBJECT and GAM_OBJECTTYPE tables, with total participation on the GAM_OBJECT side. Each object needs to belong to a type, and there can multiple objects of the same type. 
-
-There is a many to one relationship between the GAM_OBJECT and GAM_MEASUREMENT tables, each object can have multiple measurements, or none, and each measurement must belong to an object. 
 
 There are two one to many relationships between the GAM_OBJECT and GAM_OBJECTRELATION tables. Each object can participate in multiple relationships, or none. The GAM_OBJECTRELATION table represents a relationship between two objects. 
 
