@@ -65,7 +65,7 @@ Between the GAM_OBJECTCLASS and GAM_FUNCTION tables there is a many to one relat
 
 ### Measurements and classes
 
-The class of an object is important as it defines the meanings of the measurements taken for that device. A measurement can contain up to 5 values, and the meanings of those five values are defined by five attributes in the class table. These attributes describe what the numbers in the measurement mean.
+The class of an object is important as it defines the meanings of the measurements taken for that device. A measurement can contain up to 5 values, and the meanings of those five values are defined by five attributes in the class table. These attributes describe what the numbers in the measurement mean. Devices belonings to a certain object class may have no measurements, or may need less than 5 values for a measurement. Therefore, the OC_MEASURETYPEx attributes are optional.
 
 ### Icon attributes
 
@@ -130,7 +130,7 @@ For objects that store liquids, we want to measure their level. But these object
 An object represents the individual instance of a type of device. For example, a row in the GAM_OBJECT table represents one
 Helios 100A dewar.
 
-There are a lot of attributes in the GAM_OBJECT table storing data pertaining to each individual devicE, and many of these attributes are not used for all types of devices, and some attributes have different meanings based on the type of device. The meaning and use of the optional attributes in the object table is determined by the class of the object.
+There are a lot of attributes in the GAM_OBJECT table storing data pertaining to each individual device, and many of these attributes are not used for all types of devices, and some attributes have different meanings based on the type of device. The meaning and use of the optional attributes in the object table is determined by the class of the object.
 
 
 | Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
@@ -186,6 +186,30 @@ There are a lot of attributes in the GAM_OBJECT table storing data pertaining to
 | OB_ALIASNAME  | ? | String, up to 10 bytes in size| No |
 
 ## Measurements
+
+The GAM_MEASUREMENT table stores information received through the base stations from the various devices. Each row in this table represents a measurement taken at a certain point in time from a certain device. The data can come from the scales that communicate with the dewar balance program, the level meters, cryostats and gas counters communicating with the Wireless Network program and also from the gas storage devices that communicate with the Gas Storage program.
+
+There is a many to one relationship between the GAM_MEASUREMENT and the GAM_OBJECT table. Each measurement must belong to one device.
+
+### Measurement values
+
+A measurement can store up to 5 different values, in the MEA_VALUEx attribute, where x is between 1 and 5. The meaning of each of the 5 numbers in a measurement is not stored in this table, it is defined by the object class of the object type of the object to which the measurement belongs. The OC_MEASURETYPEx fields in the GAM_OBJECTCLASS table should store the names and units of the parameter being measured in the MEA_VALUEx attributes. Measurements do not have to make use of all 5 values and can store only one value.
+
+| Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
+| ------------- | ------------- | ------------- | ------------- |------------- |
+| MEA_ID  | ID of measurement  | 32-bit Integer | Yes | It is the primary key. It is automatically incremented, no need to set it manually. | 
+| MEA_OBJECT_ID  | ID of the object from which this measurement comes from | 24-bit Integer | Yes | It is a foreign key to the primary key of the GAM_OBJECT table. |
+| MEA_DATE  | Date when the measurement was taken | String showing date in YYYY-MM-DD hh:mm:ss format | Yes |
+| MEA_DATE2  | ? | String showing date in YYYY-MM-DD hh:mm:ss format | No |
+| MEA_STATUS  | ? | Integer with up to 3 digits | No |
+| MEA_COMMENT | Comments regarding this measurement | String, with up to 1000 bytes in size | No |
+| MEA_VALUE1 | First value of this measurement | Decimal number, with a precision of 12 and a scale of 3 | No |
+| MEA_VALUE2 | Second value of this measurement | Decimal number, with a precision of 12 and a scale of 3 | No |
+| MEA_VALUE3 | Third value of this measurement | Decimal number, with a precision of 12 and a scale of 3 | No |
+| MEA_VALUE4 | Fourth value of this measurement | Decimal number, with a precision of 12 and a scale of 3 | No |
+| MEA_VALUE5 | Fifth value of this measurement | Decimal number, with a precision of 12 and a scale of 3 | No |
+| MEA_VALID | ? | Integer, from 0 to 9 | No |
+| MEA_BOOKINGCODE | Code used by balance program measurements to specify if the measurements is taken when a dewar enters the system, or leaves it. | Integer, can be 0, 1 or 2 | No |
 
 ## Display formats
 
