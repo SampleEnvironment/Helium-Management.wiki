@@ -195,6 +195,14 @@ There is a many to one relationship between the GAM_MEASUREMENT and the GAM_OBJE
 
 A measurement can store up to 5 different values, in the MEA_VALUEx attribute, where x is between 1 and 5. The meaning of each of the 5 numbers in a measurement is not stored in this table, it is defined by the object class of the object type of the object to which the measurement belongs. The OC_MEASURETYPEx fields in the GAM_OBJECTCLASS table should store the names and units of the parameter being measured in the MEA_VALUEx attributes. Measurements do not have to make use of all 5 values and can store only one value.
 
+### Booking code
+
+One of the possible sources of measurements is Balance program. This is the server software that handles the book in and book out of vessels or dewars and the management of vessels and their types and properties. 
+
+When dewars are brought to the facility, they are weighed and the scale sends the measurement to the server. This process is the book-in and is done so that you know how much liquid Helium enters your system. When the dewars have been used and are sent back to be filled with Helium, they are weighed again. This is called a book-out and is done to know how Helium leaves the system with the dewar. These processes are the only ways Helium enters or leaves the system, except leaks.
+
+Since the weight sent by the scale represents a measurement, we need to know which of these measurements were taken for a book-in and which were taken for a book-out. This is what the MEA_BOOKINGCODE attribute is for. It has a value of 1 is the measurement is for a book-in, a value of 2 if a measurement is for a book-out, and 0 if this measurement is not for a vessel's balance and thus has needs no booking code. This attribute is not used for measurements that do not come from the balance program.
+
 | Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
 | ------------- | ------------- | ------------- | ------------- |------------- |
 | MEA_ID  | ID of measurement  | 32-bit Integer | Yes | It is the primary key. It is automatically incremented, no need to set it manually. | 
@@ -209,7 +217,7 @@ A measurement can store up to 5 different values, in the MEA_VALUEx attribute, w
 | MEA_VALUE4 | Fourth value of this measurement | Decimal number, with a precision of 12 and a scale of 3 | No |
 | MEA_VALUE5 | Fifth value of this measurement | Decimal number, with a precision of 12 and a scale of 3 | No |
 | MEA_VALID | ? | Integer, from 0 to 9 | No |
-| MEA_BOOKINGCODE | Code used by balance program measurements to specify if the measurements is taken when a dewar enters the system, or leaves it. | Integer, can be 0, 1 or 2 | No |
+| MEA_BOOKINGCODE | Code used by balance program measurements to specify if the measurements is taken when a dewar enters the system, or leaves it. | Integer, can be 0, 1 or 2. | No | Value is 1 for book-in, 2 for book-out and 0 for measurements not from the balance program.
 
 ## Display formats
 
