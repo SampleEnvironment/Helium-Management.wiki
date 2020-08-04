@@ -181,8 +181,6 @@ There are a lot of attributes in the GAM_OBJECT table storing data pertaining to
 | OB_OFFSET_CORRVOLUME | ? | Decimal number, with a precision of 10 and a scale of 3 | No |
 | OB_SEND_DELTA_V | ? | Decimal number, with a precision of 10 and a scale of 3 | No |
 | OB_SEND_DELTA_P | ? | Integer with up to 4 digits | No |
-| OB_MIN_TIME | ? | Integer with up to 4 digits | No |
-| OB_MAX_TIME | ? | Integer with up to 4 digits | No |
 | OB_DISPLAYGROUP_ID  | ID of the display group this object belongs to | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYGROUP table | 
 | OB_NW_ID  | ID of the network this object is on | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_NETWORK table | 
 | OB_ALIASNAME  | ? | String, up to 10 bytes in size| No |
