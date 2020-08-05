@@ -247,6 +247,12 @@ The table has 5 attributes called DF_ALARMLOWx and 5 attributes called DF_ALARMH
 
 Document rate type after I see updated ERD!!!
 
+| Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
+| ------------- | ------------- | ------------- | ------------- |------------- |
+| MEA_ID  | ID of measurement  | 32-bit Integer | Yes | It is the primary key. It is automatically incremented, no need to set it manually. | 
+| MEA_OBJECT_ID  | ID of the object from which this measurement comes from | 24-bit Integer | Yes | It is a foreign key to the primary key of the GAM_OBJECT table. |
+| MEA_DATE  | Date when the measurement was taken | String showing date in YYYY-MM-DD hh:mm:ss format | Yes |
+
 ## Object relationships
 
 The GAM_OBJECTRELATION table is meant to represent the relationship between objects. Here, a relationship between two objects refers to objects are connected by the flow of Helium through the system. When Helium moves from one object to another, there is a relationship between two. The information stored by this table is used for the representation of the system in the web client used at HZB.
