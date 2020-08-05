@@ -237,6 +237,16 @@ Since the weight sent by the scale represents a measurement, we need to know whi
 
 ## Display formats
 
+The GAM_DISPLAYFORMAT table is used to define the alarm levels for the measured parameters of an object.
+
+We would like to know when the values stored in the GAM_MEASUREMENT table are too low or too high. This is what the alarms are for, an indication for a state of a parameter that they have an undesired value. 
+
+This table stores an alarm display format independent of the object, its type or class. For example, different cryostats can have different alarm display formats.
+
+The table has 5 attributes called DF_ALARMLOWx and 5 attributes called DF_ALARMHIGHx, where x is an integer from 1 to 5. Each pair represents the low and high thresholds for the corresponding parameter specified in the OC_MEASURETYPEx attributes of the GAM_OBJECTCLASS table. When the value of that parameters is measured and it is lower than DF_ALARMLOWx, an alarm will be displayed. When the value is measured and it is higher than DF_ALARMHIGHx, an alarm will be displayed. The alarms are specified in percentages?
+
+Document rate type after I see updated ERD!!!
+
 ## Object relationships
 
 ## Networks
