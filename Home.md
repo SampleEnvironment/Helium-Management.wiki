@@ -257,8 +257,11 @@ The OR_OUTFLOW attribute is used to specify if one of the objects in the relatio
 | ------------- | ------------- | ------------- | ------------- |------------- |
 | OR_ID  | ID of relationship  | 32-bit Integer | Yes | It is the primary key. It is automatically incremented, no need to set it manually. | 
 | OR_PRIMARY| ? | Integer from 0 to 9 | No |
-| OR_OBJECT_ID  | ID of one of the objects in the relationship | 24-bit integer | Yes |
-| OR_OBJECT_ID_ASSIGNED  | ID of the other objects in the relationship | 24-bit integer | Yes |
+| OR_OBJECT_ID  | ID of one of the objects in the relationship | 24-bit integer | Yes | It is a foreign key to the primary key of the GAM_OBJECT table. |
+| OR_OBJECT_ID_ASSIGNED  | ID of the other objects in the relationship | 24-bit integer | Yes | It is a foreign key to the primary key of the GAM_OBJECT table. |
+| OR_DATE_ASSIGNMENT | Date this relationship was created | String showing date in YYYY-MM-DD hh:mm:ss format | Yes |
+| OR_DATE_REMOVAl | Date this relationship was ended| String showing date in YYYY-MM-DD hh:mm:ss format | No |
+| OR_OUTFLOW | Code that specifies if the object in the relationship feeds or drains the system | Integer, one digit at most | No | It is 0 for an object that feeds the system, 1 for one that drains the system |
 
 ## Networks
 
