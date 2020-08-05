@@ -265,6 +265,17 @@ The OR_OUTFLOW attribute is used to specify if one of the objects in the relatio
 
 ## Networks
 
+The GAM_NETWORK table stores information about the individual Helium network of a facility.
+
+Here, network refers to an individual circuit where liquid and gas Helium circulates and is used. There is ususally one network for each location of a facility. For example, at HZB there is one network for the site in Wannsee and there is a separate network for the site in Adlershof.
+
+| Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
+| ------------- | ------------- | ------------- | ------------- |------------- |
+| NW_ID  | ID of network  | 24-bit Integer | Yes | It is the primary key. It is automatically incremented, no need to set it manually. | 
+| NW_NAME | Name of network | String, up to 50 bytes in size | Yes |
+| NW_COMMENT| Comments regarding this network | String, up to 1000 bytes in size | No |
+| NW_OUTOFOPERATION | ? | Integer from 0 to 9 | Yes | It is 0 by default |
+
 ## Images
 
 ## Coordinates
