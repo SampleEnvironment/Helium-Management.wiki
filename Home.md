@@ -249,6 +249,10 @@ Document rate type after I see updated ERD!!!
 
 ## Object relationships
 
+The GAM_OBJECTRELATION table is meant to represent the relationship between objects. Here, a relationship between two objects refers to objects are connected by the flow of Helium through the system. When Helium moves from one object to another, there is a relationship between two. The information stored by this table is used for the representation of the system in the web client used at HZB.
+
+The OR_OUTFLOW attribute is used to specify if one of the objects in the relationship drains or feeds the system with Helium. The value of it is 0 for feeding the system, and 1 for draining the system. It is not used for positions inside the system ???
+
 ## Networks
 
 ## Images
