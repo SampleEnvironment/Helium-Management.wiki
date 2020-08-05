@@ -253,6 +253,8 @@ The GAM_OBJECTRELATION table is meant to represent the relationship between obje
 
 The OR_OUTFLOW attribute is used to specify if one of the objects in the relationship drains or feeds the system with Helium. The value of it is 0 for feeding the system, and 1 for draining the system. It is not used for positions inside the system ???
 
+There are two many to one relationships between this table and the GAM_OBJECT table, each relationship must be between two object, but objects do not have to participate in a relationship. These two relationships are represented by two foreign keys.
+
 | Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
 | ------------- | ------------- | ------------- | ------------- |------------- |
 | OR_ID  | ID of relationship  | 32-bit Integer | Yes | It is the primary key. It is automatically incremented, no need to set it manually. | 
@@ -268,6 +270,10 @@ The OR_OUTFLOW attribute is used to specify if one of the objects in the relatio
 The GAM_NETWORK table stores information about the individual Helium network of a facility.
 
 Here, network refers to an individual circuit where liquid and gas Helium circulates and is used. There is ususally one network for each location of a facility. For example, at HZB there is one network for the site in Wannsee and there is a separate network for the site in Adlershof.
+
+There is a one to many relationship between the GAM_NETWORK and GAM_OBJECT tables. A network has multiple objects in it, and can not have 0 objects. An object can be in one network, but does not have to.
+
+There is a one to many relationship between the GAM_NETWORK and GAM_IMAGE tables. A network is associated with multiple images or floorplans, and cannot have 0 images. Each image must belong to one network.
 
 | Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
 | ------------- | ------------- | ------------- | ------------- |------------- |
