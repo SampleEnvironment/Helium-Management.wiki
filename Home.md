@@ -51,7 +51,7 @@ Functions are further divided into classes, so between the GAM_FUNCTION and GAM_
 
 | Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
 | ------------- | ------------- | ------------- | ------------- |------------- |
-| OF_ID  | ID of function  | 24-bit Integer | Yes | It is the primary key. | 
+| OF_ID  | ID of function  | 24-bit Integer | Yes | It is the primary key. It is automatically incremented, no need to set it manually. | 
 | OF_NAME  | Name of the function | String, up to 50 bytes in size | No |
 | OF_COMMENT | Comments related to this function | String, up to 1000 bytes in size | No |
 
@@ -153,7 +153,7 @@ There is a many to one relationship between the GAM_OBJECT and GAM_DISPLAYGROUP 
 
 | Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
 | ------------- | ------------- | ------------- | ------------- |------------- |
-| OB_ID | ID of object  | 24-bit Integer | Yes | It is the primary key. | 
+| OB_ID | ID of object  | 24-bit Integer | Yes | It is the primary key. It is automatically incremented, no need to set it manually. | 
 | OB_OBJECTTYPE_ID  | ID of the type of this object  | 24-bit Integer | Yes | It is a foreign key to the primary key of the GAM_OBJECTTYPE table | 
 | OB_NAME | Name of object  | String, up to 50 bytes in size | Yes | 
 | OB_ADDRESS | ?  | String, up to 20 bytes in size | No |
