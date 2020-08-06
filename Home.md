@@ -307,6 +307,8 @@ There is a one to many relationship between the GAM_IMAGE and GAM_COORDINATE tab
 
 ## Coordinates
 
+The GAM_COORDINATE table 
+
 ## Display groups
 
 ## List of devices grouped by function
