@@ -325,6 +325,16 @@ There is a many-to-one relationship between the GAM_COORDINATE and GAM_OBJECT ta
 
 ## Display groups
 
+The GAM_DISPLAYGROUP table displays information about groups of objects that should be displayed together. A display group is just a grouping of objects that users would like to see in the same place.
+
+There is one to many relationship between the GAM_DISPLAYGROUP and GAM_OBJECT tables. One display groupd can have multiple objects, but objects do not need to be in any display group. An object can only be in one display group.
+
+| Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
+| ------------- | ------------- | ------------- | ------------- |------------- |
+| DG_ID  | ID of display group | 24-bit Integer | Yes | It is the primary key. It is automatically incremented, no need to set it manually. | 
+| DG_NAME | CName of display group | String, up to 50 bytes in size | No |
+| DG_OUTOFOPERATION | ? | Integer from 0 to 9 | No |
+
 ## List of devices grouped by function
 
 [Coordinators](Coordinators)
