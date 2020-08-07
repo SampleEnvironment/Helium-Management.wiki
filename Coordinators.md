@@ -4,7 +4,7 @@ The coordinator function is for devices that are used to coordinate the flow inf
 
 In practice, it specifically refers to the coordinators, also called base stations, manufactured by HZB. They use the XBEE protocol to communicate and read information from the various vessels, cryostats, etc. in a facility and send that information to the server so it can be saved in the database.
 
-(add photo of base station!!!)
+![base station](base station.PNG)
 
 ## Coordinator object classes
 
