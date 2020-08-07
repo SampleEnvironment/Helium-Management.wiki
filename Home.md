@@ -41,6 +41,8 @@ In addition, the database stores relationships between individual devices, which
 
 Finally, the database has the GAM_COORDINATE, GAM_DISPLAYGROUP, GAM_IMAGE and GAM_NETWORK tables, which provide information used for the graphical UI representation of the helium management system.
 
+Below you can see the Entity Relationship Diagarm of the database:
+
 ![ERD](updated_GAM_ERD.jpg)
 
 ## Functions
