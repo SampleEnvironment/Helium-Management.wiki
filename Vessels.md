@@ -2,6 +2,8 @@
 
 The Vessel object class is for vessels, also called dewars, which mobile tanks specially made for storing liquid helium or nitrogen. They are insulated and therefore they keep the Helium at a low temperature passively.
 
+The vessel class has a position type of 2.
+
 An example of a vessel:
 
 ![vessel](dewar.PNG)
