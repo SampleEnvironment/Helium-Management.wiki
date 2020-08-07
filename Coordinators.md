@@ -10,7 +10,7 @@ Here is what a base station looks like:
 
 ## Coordinator object classes
 
-Because the coordinator function was made just for the base stations, this function only has one object class. This class is called Coordinator Default and is the class for all of the base stations.
+Because the coordinator function was made just for the base stations, this function only has one object class. This class is called Coordinator and is the class for all of the base stations.
 
 The coordinator object class has a position type of 1.
 
