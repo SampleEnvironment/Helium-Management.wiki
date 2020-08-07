@@ -1,6 +1,6 @@
 > [Wiki](Home) > [Storage Devices](Storage-Devices)
 
-The storage function comprises of devices that are to store Helium or Nitrogen in gas or liquid form.
+The storage function is comprised of devices that are to store Helium or Nitrogen in gas or liquid form.
 
 ## Storage object classes
 
