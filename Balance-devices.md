@@ -19,3 +19,7 @@ The scales in this class measure mass in kilograms.
 | 1 | Mass | kilograms |
 | 5 | Helium content | litres |
 
+
+## Balance object types
+
+For the same reason the balance function has only one class, the Balance object class only has one object type, called Balance Default.
