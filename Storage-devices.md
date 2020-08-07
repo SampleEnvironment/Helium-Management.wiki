@@ -4,12 +4,12 @@ The storage function comprises of devices that are to store Helium or Nitrogen i
 
 ## Storage object classes
 
-[Vessel](Vessel)
+[Vessels](Vessels)
 
-[Cryostat](Cryostat)
+[Cryostats](Cryostats)
 
-[Gas bladder](Gas-bladder)
+[Gas bladders](Gas-bladders)
 
-[Compressed gas storage](Compressed-gas-storage)
+[Compressed gas storages](Compressed-gas-storages)
 
-[Gas bottle](Gas-bottle)
+[Gas bottles](Gas-bottles)
