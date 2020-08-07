@@ -14,6 +14,10 @@ Because the coordinator function was made just for the base stations, this funct
 
 The coordinator object class has a position type of 1.
 
+### Measurements
+
+No measurements types are defined for the Coordinator class.
+
 ## Coordinator object types
 
 For the same reason the coordinator function has only one class, the Coordinator object class only has one object type, called Coordinator Default.
