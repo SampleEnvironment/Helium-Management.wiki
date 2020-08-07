@@ -7,3 +7,7 @@ The vessel class has a position type of 2.
 An example of a vessel:
 
 ![vessel](dewar.PNG)
+
+## Vessel object types
+
+The Vessel object class has two object types: Helium Vessel Default and Nitrogen Vessel Default. These are default types for vessels storing liquid helium and nitrogen, respectively. Both object types have the value of OT_VOLUME at 100.
