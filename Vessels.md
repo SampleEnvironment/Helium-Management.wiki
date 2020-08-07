@@ -4,3 +4,4 @@ The Vessel object class is for vessels, also called dewars, which mobile tanks s
 
 An example of a vessel:
 
+![vessel](dewar.PNG)
