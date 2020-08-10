@@ -1,4 +1,4 @@
-> [Wiki](Home) > [Storage Devices](Storage-Devices) > [Gas bladders](Gas-bladders)
+> [Wiki](Home) > [Storage Devices](Storage-Devices) > [Gas Bladders](Gas-Bladders)
 
 A gas bladder is a device used for temporarily storing gas at a low pressure. For our purposes, gas bladders store helium gas from the recovery lines that are used to recover Helium Gas that has been warmed up by use in experiments and thus evaporates. A gas bladder looks somewhat similar to a large ballon.
 
