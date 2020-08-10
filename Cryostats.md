@@ -1,3 +1,5 @@
+> [Wiki](Home) > [Storage Devices](Storage-Devices) > [Cryostats](Cryostats)
+
 Cryostats are devices that store liquids at cryogenic devices. They actively cool their content, making them different than dewars. For the purposes of the HLM project, cryostats usually store liquid Helium.
 
 The Cryostat class has a position type of 2.
