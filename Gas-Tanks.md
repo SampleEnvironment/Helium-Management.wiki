@@ -6,7 +6,6 @@ The Gas Tank class has a position type of 1 and a display priority of 2.
 
 Here is what a gas tank looks like:
 
-![gas counter](gas_counter.PNG)
 
 ### Comments
 
