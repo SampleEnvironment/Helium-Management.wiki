@@ -10,4 +10,4 @@ An example of a vessel:
 
 ## Vessel object types
 
-The Vessel object class has two object types: Helium Vessel Default and Nitrogen Vessel Default. These are default types for vessels storing liquid helium and nitrogen, respectively. Both object types have the value of OT_VOLUME at 100.
+The Vessel object class has two object types by default: Helium Vessel Default and Nitrogen Vessel Default. These are default types for vessels storing liquid helium and nitrogen, respectively. Both object types have the value of OT_VOLUME at 100.
