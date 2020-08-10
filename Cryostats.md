@@ -10,4 +10,4 @@ An example of a cryostat:
 
 ## Cryostat object types
 
-The Cryostat object class has two object types by default: the Cryostat Default and Magnet Default. They both have 0 as the value of OT_VOLUME.
+The Cryostat object class has two object types by default: the Cryostat default and Magnet default. They both have 0 as the value of OT_VOLUME.
