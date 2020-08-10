@@ -23,4 +23,4 @@ The amount of gas in gas tanks is measured in litres.
 
 ## Gas Tank object types
 
-By default, the Gas Tank object class has one object type, called Gas Tank Default. Its value of OT_VOLUME is 0. **Note:** In the SQL code for the database and in other places, this object typer might also be called Druckgasspeicher.
+By default, the Gas Tank object class has one object type, called Gas tank default. Its value of OT_VOLUME is 0. **Note:** In the SQL code for the database and in other places, this object typer might also be called Druckgasspeicher.
