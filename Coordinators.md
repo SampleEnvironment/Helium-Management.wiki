@@ -20,4 +20,4 @@ No measurements types are defined for the Coordinator class.
 
 ## Coordinator object types
 
-For the same reason the coordinator function has only one class, the Coordinator object class only has one object type, called Coordinator Default.
+For the same reason the coordinator function has only one class, the Coordinator object class only has one object type, called Coordinator default.
