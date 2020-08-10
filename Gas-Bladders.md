@@ -24,4 +24,4 @@ The amount of gas in gas bladders is measured in litres.
 
 ## Gas bladder object types
 
-By default, the Gas bladder object class has one object type, called Gas Bladder Default. Its value of OT_VOLUME is 0.
+By default, the Gas bladder object class has one object type, called Gas bladder default. Its value of OT_VOLUME is 0.
