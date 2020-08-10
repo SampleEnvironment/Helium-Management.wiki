@@ -2,7 +2,7 @@ Cryostats are devices that store liquids at cryogenic devices. They actively coo
 
 The Cryostat class has a position type of 2.
 
-An example of a cryostats:
+An example of a cryostat:
 
 ![cryostat](cryostat.PNG)
 
