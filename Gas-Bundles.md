@@ -6,6 +6,7 @@ The Gas Tank class has a position type of 2 and a display priority of 2.
 
 Here is what a gas bundle looks like:
 
+![gas bundle](gas_bundle.PNG)
 
 ### Comments
 
