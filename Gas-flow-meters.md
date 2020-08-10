@@ -10,7 +10,7 @@ The Gas counter class has a position type of 1.
 
 Here is what a gas counter looks like:
 
-
+![gas counter](gas_counter.PNG)
 
 ### Comments
 
