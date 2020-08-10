@@ -10,6 +10,6 @@ The storage function is comprised of devices that are to store Helium or Nitroge
 
 [Gas Bladders](Gas-Bladders)
 
-[Gas Tanks](Gas Tanks)
+[Gas Tanks](Gas-Tanks)
 
 [Gas bottles](Gas-bottles)
