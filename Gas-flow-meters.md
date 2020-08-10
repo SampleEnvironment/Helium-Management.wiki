@@ -2,7 +2,7 @@
 
 Gas flow meters are devices used to measure the flow of gas. 
 
-## Gas counter class
+## Gas counter object class
 
 By default, there only one object class for the Gas flow meter function in the database. That is the Gas counter class.
 
@@ -15,3 +15,16 @@ Here is what a gas counter looks like:
 ### Comments
 
 Gas counters measure the volume of gas in litres, and the flow in litres/hour.
+
+## Gas counter object type
+
+By default, the Gas counter object class only has one object type in the database. It is called Gas counter default.
+The attribute values specific to this object type are:
+
+| Attribute name | Value |
+| ------------- | ------------- |
+| OT_INTERNAL_TCMOP | 0 |
+| OT_TEMP_NORM | 288.15 |
+| OT_INTERNAL_PCOMP | 0 |
+| OT_PRESS_NORM | 1013 |
+| OT_STEP | 1 |
