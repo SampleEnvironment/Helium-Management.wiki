@@ -1,10 +1,10 @@
-> [Wiki](Home) > [Storage Devices](Storage-Devices) > [Gas Tanks](Gas-Tanks)
+> [Wiki](Home) > [Storage Devices](Storage-Devices) > [Gas Bundles](Gas-Bundles)
 
-Gas tanks are a type of compressed gas storage devices used to store helium gas at a high pressure for longer periods of time. The helium gas comes from the recovery lines through a gas bladder. It is stored in gas tanks for longer periods of time until it can be sent to a liquefier.
+Gas bundles, also called gas bottles, are a type of container used to store pressurised gas. Its shape is a rounded cylinder. Gas bundles are used for Helium gas supply and for the transportation of the Helium gas to the liquefaction plant.
 
-The Gas Tank class has a position type of 1 and a display priority of 2.
+The Gas Tank class has a position type of 2 and a display priority of 2.
 
-Here is what a gas tank looks like:
+Here is what a gas bundle looks like:
 
 
 ### Comments
