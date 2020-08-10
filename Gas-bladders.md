@@ -1,1 +1,25 @@
-f
+A gas bladder is a device used for temporarily storing gas at a low pressure. For our purposes, gas bladders store helium gas from the recovery lines that are used to recover Helium Gas that has been warmed up by use in experiments and thus evaporates. A gas bladder looks somewhat similar to a large ballon.
+
+The Gas Bladder class has a position type of 1 and a display priority of 2.
+
+Here is what a gas bladder looks like:
+
+
+### Comments
+
+The amount of gas in gas bladders is measured in litres.
+
+### Measurements
+
+| Measurement number  | Parameter being measured | Unit |
+| ------------- | ------------- | ------------- |
+| 1 | Level | percentage |
+| 2 | Pressure | mbar |
+| 3 | Battery | percentage |
+| 4 | Temperature | K |
+| 5 | Helium content | litres |
+
+
+## Gas bladder object types
+
+By default, the Gas bladder object class has one object type, called Gas Bladder Default. The value of OT_VOLUME of 0.
