@@ -8,8 +8,8 @@ The storage function is comprised of devices that are to store Helium or Nitroge
 
 [Cryostats](Cryostats)
 
-[Gas bladders](Gas-bladders)
+[Gas Bladders](Gas-Bladders)
 
-[Compressed gas storage](Compressed-gas-storage)
+[Gas Tanks](Gas Tanks)
 
 [Gas bottles](Gas-bottles)
