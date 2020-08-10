@@ -12,4 +12,4 @@ The storage function is comprised of devices that are to store Helium or Nitroge
 
 [Gas Tanks](Gas-Tanks)
 
-[Gas bottles](Gas-bottles)
+[Gas Bundles](Gas-Bundles)
