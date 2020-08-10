@@ -12,6 +12,8 @@ Here is what a vessel balance scale looks like:
 
 Because the balance function was made for just the vessel balance devices, it currently only has one object class. The object class is called Balance. 
 
+The Balance class has a position type of 2.
+
 ### Comments
 
 The scales in this class measure mass in kilograms.
