@@ -4,6 +4,7 @@ The Cryostat class has a position type of 2.
 
 An example of a cryostats:
 
+![cryostat](cryostat.PNG)
 
 ## Cryostat object types
 
