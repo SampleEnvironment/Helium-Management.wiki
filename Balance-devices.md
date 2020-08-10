@@ -28,4 +28,4 @@ The scales in this class measure mass in kilograms.
 
 ## Balance object types
 
-For the same reason the balance function only has one class, the Balance object class only has one object type, called Balance Default.
+For the same reason the balance function only has one class, the Balance object class only has one object type, called Balance default.
