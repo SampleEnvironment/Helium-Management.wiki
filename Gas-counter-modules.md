@@ -1,4 +1,4 @@
-> [Wiki](Home) > [Measurement devices](Measurement-devices) > [Level meters](Level-meters)
+> [Wiki](Home) > [Measurement devices](Measurement-devices) > [Gas counter modules](Gas-counter-modules)
 
 The Gas Counter module class is used for the communications devices that are used to transmit the data from the gas counters to the HLM server through the base stations. The modules can be wireless or LAN_based.
 
