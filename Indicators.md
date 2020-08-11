@@ -6,8 +6,8 @@ An indicator can be a thermometer, pressure sensor, contamination sensor, and so
 
 ## Indicator object classes
 
-[Pressure sensor](Pressure-sensor)
+[Pressure sensors](Pressure-sensors)
 
-[Thermometer](Thermometer)
+[Thermometers](Thermometers)
 
 [Contamination sensors](Contamination-sensors)
