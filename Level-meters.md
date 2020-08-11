@@ -8,6 +8,21 @@ An example of a level meter:
 
 ![level meter](level_meter.PNG)
 
-## Vessel object types
+### Comments
 
-The Vessel object class has two object types by default: Helium Vessel default and Nitrogen Vessel default. These are default types for vessels storing liquid helium and nitrogen, respectively. Both object types have the value of OT_VOLUME at 100.
+Helium content is measured in liquid litres (meaning amount of Helium gas equivalent to that volume of Helium liquid).
+
+### Measurements
+
+| Measurement number  | Parameter being measured | Unit |
+| ------------- | ------------- | ------------- |
+| 1 | Level | percentage |
+| 2 | Pressure | mbar |
+| 3 | Battery | percentage |
+| 4 | Battery Temperature | K |
+| 5 | Helium content | litres |
+
+
+## Level Meter object types
+
+By default, the Level Meter object class has one object type, called Level meter default.
