@@ -22,6 +22,6 @@ Helium content is measured based on corrected volume in liquid litres (meaning a
 | 4 | Temperature | K |
 | 5 | Corrected volume | litres |
 
-## Level Meter object types
+## Gas counter module object types
 
 By default, the Gas counter module object class has one object type, called Gas counter module default.
