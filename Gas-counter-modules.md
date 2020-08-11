@@ -2,7 +2,7 @@
 
 The Gas Counter module class is used for the communications devices that are used to transmit the data from the gas counters to the HLM server through the base stations. The modules can be wireless or LAN_based.
 
-The Gas Counter module class has a position type of 1.
+The Gas Counter module class has a position type of 1. It also has a display priority of 1.
 
 This is an example of a gas counter module:
 
