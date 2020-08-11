@@ -10,19 +10,18 @@ This is an example of a gas counter module:
 
 ### Comments
 
-Helium content is measured in liquid litres (meaning amount of Helium gas equivalent to that volume of Helium liquid).
+Helium content is measured based on corrected volume in liquid litres (meaning amount of Helium gas equivalent to that volume of Helium liquid).
 
 ### Measurements
 
 | Measurement number  | Parameter being measured | Unit |
 | ------------- | ------------- | ------------- |
-| 1 | Level | percentage |
-| 2 | Pressure | mbar |
-| 3 | Battery | percentage |
-| 4 | Battery Temperature | K |
-| 5 | Helium content | litres |
-
+| 1 | Counter Value | m³ |
+| 2 | Volume | m³ |
+| 3 | Pressure | mbar |
+| 4 | Temperature | K |
+| 5 | Corrected volume | litres |
 
 ## Level Meter object types
 
-By default, the Level Meter object class has one object type, called Level meter default.
+By default, the Gas counter module object class has one object type, called Gas counter module default.
