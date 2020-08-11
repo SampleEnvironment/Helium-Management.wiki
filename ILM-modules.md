@@ -10,18 +10,18 @@ This is an example of an ILM module:
 
 ### Comments
 
-Helium content is measured based on corrected volume in liquid litres (meaning amount of Helium gas equivalent to that volume of Helium liquid).
+Helium content is measured in liquid litres (meaning amount of Helium gas equivalent to that volume of Helium liquid).
 
 ### Measurements
 
 | Measurement number  | Parameter being measured | Unit |
 | ------------- | ------------- | ------------- |
-| 1 | Counter Value | m³ |
-| 2 | Volume | m³ |
-| 3 | Pressure | mbar |
-| 4 | Temperature | K |
-| 5 | Corrected volume | litres |
+| 1 | CH1 Level | % |
+| 2 | CH2 Level | % |
+| 3 | Ch3 Level | % |
+| 4 | not used |  |
+| 5 | Helium content | litres |
 
-## Level Meter object types
+## ILM module object types
 
-By default, the Gas counter module object class has one object type, called Gas counter module default.
+By default, the ILM module object class has one object type, called ILM module default.
