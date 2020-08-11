@@ -1,4 +1,4 @@
-> [Wiki](Home) > [Indicators](Indicators) > [Thermometer](Thermometer)
+> [Wiki](Home) > [Indicators](Indicators) > [Thermometers](Thermometers)
 
 Thermometers are sensors used to measure temperature in various places or devices.
 
