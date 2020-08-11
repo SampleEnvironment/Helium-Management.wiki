@@ -118,20 +118,21 @@ For objects that store liquids, we want to measure their level. But these object
 | OT_ID  | ID of type | 24-bit Integer | Yes | It is the primary key. | 
 | OT_OBJECTCLASS_ID  | ID of the class of this type | 24-bit Integer | Yes | It is a foreign key to the primary key of the GAM_OBJECTCLASS table. |
 | OT_NAME | Name of this type | String, up to 50 bytes in size | Yes |
-| OT_OUTOFOPERATION | ? | Integer from 0 to 9 | No |
-| OT_VOLUME | ? | Number with a precision of 10 digits, and a scale of 4 | No |
-| OT_SUBSTANCE | ? | String, up to 20 bytes in size | No |
+| OT_OUTOFOPERATION | For things you will not use, you can not delete things from the database? | 0 or 1, o for not out of operation, 1 for out of operation, should not tolerate null | No |
+| OT_VOLUME | straightforward | Number with a precision of 10 digits, and a scale of 4 | No |
+| OT_SUBSTANCE | strasightforward | String, up to 20 bytes in size | No |
 | OT_COMMENT | Comment regarding this object type | String, up to 1000 bytes in size | No |
 | OT_PRODUCER | The manufacturer of this type of device | String, up to 200 bytes in size | No |
 | OT_MODEL | The model of this type of device | String, up to 200 bytes in size | No |
-| OT_INTERNAL_TCOMP | ? | Integer from 0 to 9 | No |
-| OT_TEMP_NORM | ? | Number with a precision of 10 digits, and a scale of 4 | No |
-| OT_INTERNAL_PCOMP | ? | Integer from 0 to 9 | No |
-| OT_STEP | ? | Number with a precision of 6 digits, and a scale of 4 | No |
+| OT_INTERNAL_TCOMP | For gas counters, which have internal temperature compensation | Integer from 0 to 9 | No |
+| OT_TEMP_NORM | Temp normal, know which temp this is compensating, for gas counters | Number with a precision of 10 digits, and a scale of 4 | No |
+| OT_INTERNAL_PCOMP | For gas counters, which have internal pressure compensation | Integer from 0 to 9 | No |
+| OT_PRESS_NORM | Pressure normal, know which pressure this is compensating, for gas counters | Number with a precision of 10 digits, and a scale of 4 | No |
+| OT_STEP | Incremental step meant for gas counters, gas counters operate in steps | Number with a precision of 6 digits, and a scale of 4 | No |
 | OT_CALIB_NPOINTS | The number of calibration points on the defining the calibration function | 24-bit Integer | No |
 | OT_CALIB_X | A string representing the array of coordinates on the x axis of each calibration point | String, up to 1000 bytes in size | No |
 | OT_CALIB_Y | A string representing the array of coordinates on the y axis of each calibration point | String, up to 1000 bytes in size | No |
-| OT_CALIB_NAME | ? | String, up to 200 bytes in size | No |
+| OT_CALIB_NAME | Name you give to your calibration | String, up to 200 bytes in size | No |
 
 ## Objects
 
