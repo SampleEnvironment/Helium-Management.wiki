@@ -10,6 +10,6 @@ The pressure sensor class has a position type of 1.
 | ------------- | ------------- | ------------- |
 | 1 | Pressure | mbar |
 
-## Gas counter module object types
+## Temperature object types
 
 By default, the Pressure sensor object class has one object type, called Pressure sensor default. In the HLM software or in the SQL code it may also be refered to as Drucksensoren.
