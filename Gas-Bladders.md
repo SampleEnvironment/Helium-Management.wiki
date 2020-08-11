@@ -6,7 +6,7 @@ The Gas Bladder class has a position type of 1 and a display priority of 2.
 
 Here is what a gas bladder looks like:
 
-![gas bladder](gas_bladder.PNG)
+![gas bladder](gas_bladder.png)
 
 ### Comments
 
