@@ -4,7 +4,7 @@ A gas bladder is a device used for temporarily storing gas at a low pressure. Fo
 
 The Gas Bladder class has a position type of 1 and a display priority of 2.
 
-Here is what a gas bladder looks like:
+Here is what a gas bladder looks like, it is the yellow device in the background:
 
 ![gas bladder](gas_bladder.png)
 
