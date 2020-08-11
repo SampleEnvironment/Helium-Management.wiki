@@ -6,7 +6,7 @@ The ILM module class has a position type of 2.
 
 This is an example of an ILM module:
 
-![gas counter module](gas_counter_module.PNG)
+![ilm](ilm.PNG)
 
 ### Comments
 
