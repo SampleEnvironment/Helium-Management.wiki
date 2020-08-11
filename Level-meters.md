@@ -4,9 +4,9 @@ The Level Meter object class is for devices that are mounted on a vessel that ar
 
 The Level meter class has a position type of 2.
 
-An example of a vessel:
+An example of a level meter:
 
-![vessel](dewar.PNG)
+![level meter](level_meter.PNG)
 
 ## Vessel object types
 
