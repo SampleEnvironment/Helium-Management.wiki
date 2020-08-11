@@ -6,7 +6,7 @@ The Gas Counter module class has a position type of 1.
 
 This is an example of a gas counter module:
 
-
+![gas counter module](gas_counter_nodule.PNG)
 
 ### Comments
 
