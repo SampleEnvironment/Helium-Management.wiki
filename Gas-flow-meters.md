@@ -4,7 +4,7 @@ Gas flow meters are devices used to measure the flow of gas.
 
 ## Gas counter object class
 
-By default, there only one object class for the Gas flow meter function in the database. That is the Gas counter class.
+By default, there is only one object class for the Gas flow meter function in the database. That is the Gas counter class.
 
 The Gas counter class has a position type of 1.
 
