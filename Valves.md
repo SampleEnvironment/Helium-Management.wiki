@@ -18,15 +18,6 @@ The measurements taken from valves indicate their status. The value is 1 if the 
 | ------------- | ------------- | ------------- |
 | 1 | Valve open | none |
 
-## Gas counter object type
+## Valve object type
 
-By default, the Gas counter object class only has one object type in the database. It is called Gas counter default.
-The attribute values specific to this object type are:
-
-| Attribute name | Value |
-| ------------- | ------------- |
-| OT_INTERNAL_TCMOP | 0 |
-| OT_TEMP_NORM | 288.15 |
-| OT_INTERNAL_PCOMP | 0 |
-| OT_PRESS_NORM | 1013 |
-| OT_STEP | 1 |
+By default, the Valve object class only has one object type in the database. It is called Valve default.
