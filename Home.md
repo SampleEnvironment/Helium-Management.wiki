@@ -149,7 +149,7 @@ There are two one to many relationships between the GAM_OBJECT and GAM_OBJECTREL
 
 There is a one to many relationship between the GAM_OBJECT and GAM_MEASUREMENT tables, each object can have multiple measurements, or none at all. Each measurement must belong to an object. 
 
-There is a many to one relationship between the GAM_OBJECT and GAM_NETWORK tables. Each network has multiple objects, and an object can belong to a network, but does not have to. 
+There is a many to one relationship between the GAM_OBJECT and GAM_NETWORK tables. Each network has multiple objects, and an object can belong to one and only one network, but does not have to. 
 
 There is a one to many relationship between the GAM_OBJECT and the GAM_COORDINATE tables. An object can have multiple coordinates, none at all. Each coordinate must belong to one object. 
 
@@ -276,9 +276,9 @@ There are two many to one relationships between this table and the GAM_OBJECT ta
 
 The GAM_NETWORK table stores information about the individual Helium network of a facility.
 
-Here, network refers to an individual circuit where liquid and gas Helium circulates and is used. There is ususally one network for each location of a facility. For example, at HZB there is one network for the site in Wannsee and there is a separate network for the site in Adlershof.
+Here, network refers to an individual physical circuit where liquid and gas Helium circulates and is used. There is ususally one network for each location of a facility. For example, at HZB there is one network for the site in Wannsee and there is a separate network for the site in Adlershof.
 
-There is a one to many relationship between the GAM_NETWORK and GAM_OBJECT tables. A network has multiple objects in it, and can not have 0 objects. An object can be in one network, but does not have to.
+There is a one to many relationship between the GAM_NETWORK and GAM_OBJECT tables. A network has multiple objects in it, and can not have 0 objects. An object can be in one network, but does not have to. An object can not be in multiple networks. Usually , only positions, gas counters, balance devices, coordinators and vessels that are booked in have a network. Vessels do not usually have a network foreign key, but you find out their network by looking at their coordinate, then at the coordinate's image, and then at the images' network.
 
 There is a one to many relationship between the GAM_NETWORK and GAM_IMAGE tables. A network is associated with multiple images or floorplans, and cannot have 0 images. Each image must belong to one network.
 
