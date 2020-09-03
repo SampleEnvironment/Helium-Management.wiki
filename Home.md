@@ -293,7 +293,9 @@ There is a one to many relationship between the GAM_NETWORK and GAM_IMAGE tables
 
 The GAM_IMAGE table stores information about images that represent the floor plans in a facility. A network can extend to multiple stories of a building or to multiple buildings, and therefore a network has multiple floor plans so that users of the software can visualise their devices according to their physical location. The physical location of an object can change, vessels can be moved around for example.
 
-Objects are represented on images or floor plans through coordinates, as objects can be present on multiple floor plans.
+Although images usually display the physical locations of objects, they can also display objects for functional purposes.
+
+Objects are represented on images or floor plans through coordinates, as objects can be present on multiple floor plans. That can happen for vessels that are booked in but it is not known where these vessels will be, so they are displayed on multiple images.
 
 There is a many to one relationship between the GAM_IMAGE and GAM_NETWORK tables, each network is made up of multiple floor plans. Each image must belong to a network.
 
