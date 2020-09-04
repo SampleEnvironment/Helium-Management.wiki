@@ -320,6 +320,16 @@ In order for a balance measurement to be made and thus for a vessels to be check
 
 The OR_OUTFLOW attribute is used to specify if one of the objects in the relationship drains or feeds the system with Helium. The value of it is 0 for feeding the system, and 1 for draining the system. It is not used for positions inside the system ???
 
+### Booking request
+
+The booking request attribute is used to coordinate various programs that make up the Helium Management Program. 
+
+When you book in a gas bottle, the measurement program needs to tell the bottle program it is booked in. The relationship in this case is between the bottle and the position.
+
+This attribute is ususally only used for relationships between bottles and positions, but could be used for relationships between vessels and balance devices.
+
+### Relationships
+
 There are two many to one relationships between this table and the GAM_OBJECT table, each relationship must be between two object, but objects do not have to participate in a relationship. These two relationships are represented by two foreign keys.
 
 | Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
@@ -331,6 +341,7 @@ There are two many to one relationships between this table and the GAM_OBJECT ta
 | OR_DATE_ASSIGNMENT | Date this relationship was created | String showing date in YYYY-MM-DD hh:mm:ss format | Yes |
 | OR_DATE_REMOVAl | Date this relationship was ended | String showing date in YYYY-MM-DD hh:mm:ss format | No |
 | OR_OUTFLOW | Code that specifies if the object in the relationship feeds or drains the system | Integer can be 1 or 2 | No | It is 0 for an object that feeds the system, 1 for an object that drains the system |
+| OR_BOOKINGREQUEST | Code that specifies the status of the booking request | Integer from 0 to 9 | No | It is 0 for NULL, 1 for asking to be booked in, 2 for booked in, 3 asking to booked out, 4 for booked out |
 
 ## Networks
 
