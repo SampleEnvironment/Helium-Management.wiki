@@ -9,7 +9,7 @@ Here is what a gas tank looks like:
 
 ### Comments
 
-The amount of gas in gas tanks is measured in litres.
+The amount of gas in gas bladders is measured in liquid litres. A liquid litre refers to the amount of gas equivalent to one litre of liquid Helium.
 
 ### Measurements
 
