@@ -318,7 +318,7 @@ Some objects such as positions or base stations are (most of the time) static. O
 
 In order for a balance measurement to be made and thus for a vessels to be checked in or out, a relationships needs to be created between the vessel and the balance device. This relationship is only active while the vessel is being weighed, and as a result it ends in only a couple of seconds.
 
-The OR_OUTFLOW attribute is used to specify if one of the objects in the relationship drains or feeds the system with Helium. The value of it is 0 for feeding the system, and 1 for draining the system. It is not used for positions inside the system ???
+The OR_OUTFLOW attribute is used for relationships between a position and any another object except coordinators. It is used to specify if the object drains or feeds the system with Helium when connected to a position. The value of it is 0 for feeding the system, and 1 for draining the system. This attribute can also impact how the object connected to the position is displayed. For relationships between coordinators and positions, this attribute will always be NULL.
 
 ### Booking request
 
@@ -328,6 +328,10 @@ When you book in a gas bottle, the measurement program needs to tell the bottle 
 
 This attribute is ususally only used for relationships between bottles and positions, but could be used for relationships between vessels and balance devices.
 
+### Primary relationships
+
+Primary relationships are relationships between coordinators and positions whose position is the default position of the coordinate to be given to a vessel. There is at most one primary relationship for each coordinator. A reltionship is primary if it is specified in the OR_PRIMARY attribute. This attribute is only used for relationships between coordinators and positions.
+
 ### Relationships
 
 There are two many to one relationships between this table and the GAM_OBJECT table, each relationship must be between two object, but objects do not have to participate in a relationship. These two relationships are represented by two foreign keys.
@@ -335,12 +339,12 @@ There are two many to one relationships between this table and the GAM_OBJECT ta
 | Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
 | ------------- | ------------- | ------------- | ------------- |------------- |
 | OR_ID  | ID of relationship  | 32-bit Integer | Yes | It is the primary key. It is automatically incremented, no need to set it manually. | 
-| OR_PRIMARY| ? | Integer from 0 to 9 | No |
+| OR_PRIMARY| Says wether the relationship is a primary relationship. | Integer from 0 to 9 | No | Only used for relationships between coordinators and positions. |
 | OR_OBJECT_ID  | ID of one of the objects in the relationship | 24-bit integer | Yes | It is a foreign key to the primary key of the GAM_OBJECT table. |
 | OR_OBJECT_ID_ASSIGNED  | ID of the other objects in the relationship | 24-bit integer | Yes | It is a foreign key to the primary key of the GAM_OBJECT table. |
 | OR_DATE_ASSIGNMENT | Date this relationship was created | String showing date in YYYY-MM-DD hh:mm:ss format | Yes |
 | OR_DATE_REMOVAl | Date this relationship was ended | String showing date in YYYY-MM-DD hh:mm:ss format | No |
-| OR_OUTFLOW | Code that specifies if the object in the relationship feeds or drains the system | Integer can be 1 or 2 | No | It is 0 for an object that feeds the system, 1 for an object that drains the system |
+| OR_OUTFLOW | Code that specifies if the object in a relationship with a position feeds or drains the system | Integer can be 1 or 2 | No | It is 0 for an object that feeds the system, 1 for an object that drains the system |
 | OR_BOOKINGREQUEST | Code that specifies the status of the booking request | Integer from 0 to 9 | No | It is 0 for NULL, 1 for asking to be booked in, 2 for booked in, 3 asking to booked out, 4 for booked out |
 
 ## Networks
