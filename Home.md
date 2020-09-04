@@ -341,7 +341,7 @@ There are two many to one relationships between this table and the GAM_OBJECT ta
 | Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
 | ------------- | ------------- | ------------- | ------------- |------------- |
 | OR_ID  | ID of relationship  | 32-bit Integer | Yes | It is the primary key. It is automatically incremented, no need to set it manually. | 
-| OR_PRIMARY| Says wether the relationship is a primary relationship. | Integer from 0 to 9 | No | Only used for relationships between coordinators and positions. |
+| OR_PRIMARY| Says wether the relationship is a primary relationship. | Integer from 0 to 9 | No | Only used for relationships between coordinators and positions. It is 1 for a rpimary relationshiop, and NULL otherwise. |
 | OR_OBJECT_ID  | ID of one of the objects in the relationship | 24-bit integer | Yes | It is a foreign key to the primary key of the GAM_OBJECT table. |
 | OR_OBJECT_ID_ASSIGNED  | ID of the other objects in the relationship | 24-bit integer | Yes | It is a foreign key to the primary key of the GAM_OBJECT table. |
 | OR_DATE_ASSIGNMENT | Date this relationship was created | String showing date in YYYY-MM-DD hh:mm:ss format | Yes |
