@@ -10,7 +10,7 @@ The Gas counter class has a position type of 1.
 
 ## Comments
 
-The measurements taken from valves indicate their status. The value is 1 if the valve is opened, 0 if the valve is closed, and -1 or -2 if the valve is in error.
+The measurements taken from valves indicate their status. The value is 1 if the valve is opened, 0 if the valve is closed, -1 if the valve is undefined and -2 when the valve is not available.
 
 ### Measurements
 
