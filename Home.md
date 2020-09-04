@@ -140,8 +140,8 @@ Another reason you want to have a calibration for helium vessels is that they do
 | OT_OBJECTCLASS_ID  | ID of the class of this type | 24-bit Integer | Yes | It is a foreign key to the primary key of the GAM_OBJECTCLASS table. |
 | OT_NAME | Name of this type | String, up to 50 bytes in size | Yes |
 | OT_OUTOFOPERATION | For things you will not use, you can not delete things from the database? | 0 or 1, o for not out of operation, 1 for out of operation, should not tolerate null | No |
-| OT_VOLUME | straightforward | Number with a precision of 10 digits, and a scale of 4 | No |
-| OT_SUBSTANCE | strasightforward | String, up to 20 bytes in size | No |
+| OT_VOLUME | Volume of objects of this type | Number with a precision of 10 digits, and a scale of 4 | No |
+| OT_SUBSTANCE | Substance stored or used by objects of this type | String, up to 20 bytes in size | No |
 | OT_COMMENT | Comment regarding this object type | String, up to 1000 bytes in size | No |
 | OT_PRODUCER | The manufacturer of this type of device | String, up to 200 bytes in size | No |
 | OT_MODEL | The model of this type of device | String, up to 200 bytes in size | No |
@@ -194,7 +194,6 @@ Between the GAM_OBJECT and GAM_DISPLAYFORMAT tables there are 5 optional many-to
 | OB_POSINFORMATION | ? | String, up to 1000 bytes in size | No |
 | OB_STATUS | Is this related to what measurements it sent to the base stations? | Integer from 0 to 255 | No |
 | OB_LASTTIMEACTIVE | Last time this device sent a measurement? | String showing date in YYYY-MM-DD hh:mm:ss format | No |
-| OB_ENDOFOPERATION | ? | String showing date in YYYY-MM-DD hh:mm:ss format | No |
 | OB_ACTIVE | ? | Integer from 0 to 9 | No |
 | OB_IP | ? | String, up to 20 bytes in size | No |
 | OB_VOLUME | ? | Decimal number, with a precision of 10 and a scale of 4 | No |
@@ -240,6 +239,7 @@ Between the GAM_OBJECT and GAM_DISPLAYFORMAT tables there are 5 optional many-to
 | OB_DF_ID_3| ID of the third display format of this object. | Number ? | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
 | OB_DF_ID_4 | ID of the fourth display format of this object. | Number ? | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
 | OB_DF_ID_5 | ID of the fifth display format of this object. | Number ? | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. | 
+| OB_ENDOFOPERATION | Date when this ibject is no longer being used | String showing date in YYYY-MM-DD hh:mm:ss format | No |
 
 ## Measurements
 
