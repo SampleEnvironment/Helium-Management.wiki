@@ -82,7 +82,7 @@ The class of an object is important as it defines the meanings of the measuremen
 
 ### Icon attributes
 
-The OC_ICONX attributes, where X is 0, 20, 40, 60 or 80, represent icons that are meant to be used for displaying object of this class depending on their current fill level. The current level of the object would be approximated to 0, 20, 40, 60 or 80 per cent, and the corresponding icon would be used. These attributes are not actually used by the web client made by HZB, but have been left it as an option if other facilities want to use it.
+The OC_ICONX attributes, where X is 0, 20, 40, 60 or 80, represent icons that are meant to be used for displaying object of this class depending on their current fill level. The current level of the object would be approximated to 0, 20, 40, 60 or 80 per cent, and the corresponding icon would be used. These attributes are not actually used by the web client made by HZB, but have been left it as an option if other facilities want to use it. These icons are meant to be used for object classes that hold Helium, or for gas counters.
 
 ### Display Priority
 
@@ -100,12 +100,12 @@ The web client made at the HZB displays floor plans of a facility, with various 
 | OC_MEASURETYPE3 | What the third value of a measurement represents, and its units of measurement | String, up to 100 bytes in size | No |
 | OC_MEASURETYPE4 | What the fourth value of a measurement represents, and its units of measurement | String, up to 100 bytes in size | No |
 | OC_MEASURETYPE5 | What the fifth value of a measurement represents, and its units of measurement | String, up to 100 bytes in size |  No |
-| OC_ICON0 | File path to the icon for representing the device when it is at 0% capacity. | String, up to 500 bytes in size ? | No |
-| OC_ICON20 | File path to the icon for representing the device when it is at 20% capacity. | String, up to 500 bytes in size ? | No |
-| OC_ICON40 | File path to the icon for representing the device when it is at 40% capacity. | String, up to 500 bytes in size ? | No |
-| OC_ICON60 | File path to the icon for representing the device when it is at 60% capacity. | String, up to 500 bytes in size ? | No |
-| OC_ICON80 | File path to the icon for representing the device when it is at 80% capacity. | String, up to 500 bytes in size ? | No |
-| OC_ICON_ALARM | ? | String, up to 500 bytes in size ? | No |
+| OC_ICON0 | File path to the icon for representing the device when it is at 0% capacity. | String, up to 500 bytes in size | No |
+| OC_ICON20 | File path to the icon for representing the device when it is at 20% capacity. | String, up to 500 bytes in size | No |
+| OC_ICON40 | File path to the icon for representing the device when it is at 40% capacity. | String, up to 500 bytes in size | No |
+| OC_ICON60 | File path to the icon for representing the device when it is at 60% capacity. | String, up to 500 bytes in size | No |
+| OC_ICON80 | File path to the icon for representing the device when it is at 80% capacity. | String, up to 500 bytes in size | No |
+| OC_ICON_ALARM | File path to the icon for representing the device in an alarm state | String, up to 500 bytes in size | No |
 | OC_DSPLAYPRIORITY | Determines if objects of this class are prioritised when multiple objects are in the same position on a floor plan in the web client | Integer from 0 to 9| No |
 | OC_DF_ID_1 | ID of the first display format of this class. | Number ? | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
 | OC_DF_ID_2 | ID of the second display format of this class. | Number ? | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
