@@ -228,9 +228,9 @@ Between the GAM_OBJECT and GAM_DISPLAYFORMAT tables there are 5 optional many-to
 | OB_CELLCOUNT | ? | Integer from 0 to 9 | No |
 | OB_INSTALLED | Date this device was installed? | String showing date in YYYY-MM-DD hh:mm:ss format | No |
 | OB_SERNO | Serial number of this device? | String, up to 50 bytes in size | No |
-| OB_OFFSET_VALUE | ? | Decimal number, with a precision of 10 and a scale of 3 | No |
-| OB_OFFSET_VOLUME | ? | Decimal number, with a precision of 10 and a scale of 3 | No |
-| OB_OFFSET_CORRVOLUME | ? | Decimal number, with a precision of 10 and a scale of 3 | No |
+| OB_OFFSET_VALUE | The offset value for measurements | Decimal number, with a precision of 10 and a scale of 3 | No | It is used for gas counter modules, so that when a new gas counter module connects to its gas counter, it takes into account the amount of gas measured before the gas counter was installed.
+| OB_OFFSET_VOLUME | The offset volume for when a gas counter is replaced | Decimal number, with a precision of 10 and a scale of 3 | No | It is only used for positions where a gas counter is replaced. The offset makes sure that the measurement continues on from the last value of the old gas counter.
+| OB_OFFSET_CORRVOLUME | The offset corrected volume for when a gas counter is replaced | Decimal number, with a precision of 10 and a scale of 3 | No | It is only used for positions where a gas counter is replaced. The offset is similar to OB_OFFSET_VOLUME, but is instead for volume corrected to take into account pressure and temperature.
 | OB_SEND_DELTA_V | ? | Decimal number, with a precision of 10 and a scale of 3 | No |
 | OB_SEND_DELTA_P | ? | Integer with up to 4 digits | No |
 | OB_DISPLAYGROUP_ID  | ID of the display group this object belongs to | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYGROUP table | 
