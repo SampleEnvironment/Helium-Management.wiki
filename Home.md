@@ -36,6 +36,8 @@ The following document gives a complete introduction to the GAM database, its st
 
 ## Overview of the database
 
+The latest version of the database is written in MySQL and runs under MySQL version 8.0.19 .
+
 The main table in the database is the GAM_OBJECT table. This table represents an object, which is an individual piece of equipment used for helium management: an individual level meter, an individual cryostat, and so on.
 
 Objects are classified into object types, which are themselves classified into object classes, which are classified into functions. There are many attributes in the GAM_OBJECT table, and many have their exact meaning determined by the class the object belongs to. 
