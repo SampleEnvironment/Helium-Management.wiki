@@ -72,7 +72,7 @@ Thus, for the storage function, it has the classes: dewar, cryostat, gas bladder
 
 Between the GAM_OBJECTCLASS and GAM_FUNCTION tables there is a many to one relationship with total participation, each function has one or more classes and each class must belong to a function. 
 
-Between the GAM_OBJECTCLASS and GAM_DISPLAYFORMAT tables there are 5 optional many-to one relationships. A displayformat can be applied to multiple classes, and each can have up to 5 display formats.
+Between the GAM_OBJECTCLASS and GAM_DISPLAYFORMAT tables there are 5 optional many-to-one relationships. A displayformat can be applied to multiple classes, and each can have up to 5 display formats.
 
 Classes are further divided into object types, and therefore between the GAM_OBJECTCLASS and GAM_OBJECTTYPE there is a one to many relationship with total participation, each class has one or more object types.
 
@@ -121,7 +121,7 @@ There is a many to one relationship with total participation between the GAM_OBJ
 
 Between the GAM_OBJECTTYPE and GAM_OBJECT tables there is a one to many relationship with total participation, each object type has one or more objects.
 
-Between the GAM_OBJECTTYPE and GAM_DISPLAYFORMAT tables there are 5 optional many-to one relationships. A displayformat can be applied to multiple types, and each can have up to 5 display formats.
+Between the GAM_OBJECTTYPE and GAM_DISPLAYFORMAT tables there are 5 optional many-to-one relationships. A displayformat can be applied to multiple types, and each can have up to 5 display formats.
 
 ### Calibrations
 
@@ -174,7 +174,7 @@ There is a one to many relationship between the GAM_OBJECT and the GAM_COORDINAT
 
 There is a many to one relationship between the GAM_OBJECT and GAM_DISPLAYGROUP tables. Each display group must have one or objects, and an object may or may not belong to a display group.
 
-Between the GAM_OBJECT and GAM_DISPLAYFORMAT tables there are 5 optional many-to one relationships. A displayformat can be applied to multiples objects, and each can have up to 5 display formats.
+Between the GAM_OBJECT and GAM_DISPLAYFORMAT tables there are 5 optional many-to-one relationships. A displayformat can be applied to multiple objects, and each can have up to 5 display formats.
 
 
 | Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
@@ -277,6 +277,12 @@ We would like to know when the values stored in the GAM_MEASUREMENT table are to
 This table stores an alarm display format independent of the object, its type or class. For example, different cryostats can have different alarm display formats.
 
 The table has 5 attributes called DF_ALARMLOWx and 5 attributes called DF_ALARMHIGHx, where x is an integer from 1 to 5. Each pair represents the low and high thresholds for the corresponding parameter specified in the OC_MEASURETYPEx attributes of the GAM_OBJECTCLASS table. When the value of that parameters is measured and it is lower than DF_ALARMLOWx, an alarm will be displayed. When the value is measured and it is higher than DF_ALARMHIGHx, an alarm will be displayed. The alarms are specified in percentages?
+
+Between the GAM_DISPLAYFORMAT and GAM_OBJECTCLASS tables there are 5 optional one-to-many relationships. A display format can be applied to multiple objects classes, and each class can have up to 5 display formats.
+
+Between the GAM_DISPLAYFORMAT and GAM_OBJECTTYPE tables there are 5 optional one-to-many relationships. A display format can be applied to multiple objects types, and each type can have up to 5 display formats.
+
+Between the GAM_DISPLAYFORMAT and GAM_OBJECT tables there are 5 optional one-to-many relationships. A display format can be applied to multiple objects, and each object can have up to 5 display formats.
 
 Document rate type after I see updated ERD!!!
 
