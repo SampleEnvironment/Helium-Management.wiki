@@ -109,11 +109,11 @@ The web client made at the HZB displays floor plans of a facility, with various 
 | OC_ICON80 | File path to the icon for representing the device when it is at 80% capacity. | String, up to 500 bytes in size | No |
 | OC_ICON_ALARM | File path to the icon for representing the device in an alarm state | String, up to 500 bytes in size | No |
 | OC_DSPLAYPRIORITY | Determines if objects of this class are prioritised when multiple objects are in the same position on a floor plan in the web client | Integer from 0 to 9 | No | Value is 1 for the highest priority, 2 for less priority, 3 for even less priority, and 0 for when the object is not prioritised. |
-| OC_DF_ID_1 | ID of the first display format of this class. | Number ? | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
-| OC_DF_ID_2 | ID of the second display format of this class. | Number ? | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
-| OC_DF_ID_3| ID of the third display format of this class. | Number ? | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
-| OC_DF_ID_4 | ID of the fourth display format of this class. | Number ? | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
-| OC_DF_ID_5 | ID of the fifth display format of this class. | Number ? | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. | 
+| OC_DF_ID_1 | ID of the first display format of this class. | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
+| OC_DF_ID_2 | ID of the second display format of this class. | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
+| OC_DF_ID_3| ID of the third display format of this class. | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
+| OC_DF_ID_4 | ID of the fourth display format of this class. | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
+| OC_DF_ID_5 | ID of the fifth display format of this class. | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. | 
 
 ## Object types
 
@@ -156,11 +156,11 @@ Another reason you want to have a calibration for helium vessels is that they do
 | OT_CALIB_X | A string representing the array of coordinates on the x axis of each calibration point | String, up to 1000 bytes in size | No |
 | OT_CALIB_Y | A string representing the array of coordinates on the y axis of each calibration point | String, up to 1000 bytes in size | No |
 | OT_CALIB_NAME | Name you give to your calibration | String, up to 200 bytes in size | No |
-| OT_DF_ID_1 | ID of the first display format of this type. | Number ? | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
-| OT_DF_ID_2 | ID of the second display format of this type. | Number ? | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
-| OT_DF_ID_3| ID of the third display format of this type. | Number ? | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
-| OT_DF_ID_4 | ID of the fourth display format of this type. | Number ? | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
-| OT_DF_ID_5 | ID of the fifth display format of this type. | Number ? | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. | 
+| OT_DF_ID_1 | ID of the first display format of this type. | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
+| OT_DF_ID_2 | ID of the second display format of this type. | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
+| OT_DF_ID_3| ID of the third display format of this type. | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
+| OT_DF_ID_4 | ID of the fourth display format of this type. | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
+| OT_DF_ID_5 | ID of the fifth display format of this type. | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. | 
 
 ## Objects
 
@@ -236,11 +236,11 @@ Between the GAM_OBJECT and GAM_DISPLAYFORMAT tables there are 5 optional many-to
 | OB_DISPLAYGROUP_ID  | ID of the display group this object belongs to | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYGROUP table | 
 | OB_NW_ID  | ID of the network this object is on | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_NETWORK table | 
 | OB_ALIASNAME  | ? | String, up to 10 bytes in size| No |
-| OB_DF_ID_1 | ID of the first display format of this object. | Number ? | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
-| OB_DF_ID_2 | ID of the second display format of this object. | Number ? | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
-| OB_DF_ID_3| ID of the third display format of this object. | Number ? | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
-| OB_DF_ID_4 | ID of the fourth display format of this object. | Number ? | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
-| OB_DF_ID_5 | ID of the fifth display format of this object. | Number ? | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. | 
+| OB_DF_ID_1 | ID of the first display format of this object. | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
+| OB_DF_ID_2 | ID of the second display format of this object. | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
+| OB_DF_ID_3| ID of the third display format of this object. | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
+| OB_DF_ID_4 | ID of the fourth display format of this object. | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
+| OB_DF_ID_5 | ID of the fifth display format of this object. | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. | 
 | OB_ENDOFOPERATION | Date when this ibject is no longer being used | String showing date in YYYY-MM-DD hh:mm:ss format | No |
 
 ## Measurements
