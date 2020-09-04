@@ -100,11 +100,11 @@ The web client made at the HZB displays floor plans of a facility, with various 
 | OC_MEASURETYPE3 | What the third value of a measurement represents, and its units of measurement | String, up to 100 bytes in size | No |
 | OC_MEASURETYPE4 | What the fourth value of a measurement represents, and its units of measurement | String, up to 100 bytes in size | No |
 | OC_MEASURETYPE5 | What the fifth value of a measurement represents, and its units of measurement | String, up to 100 bytes in size |  No |
-| OC_ICON0 | The icon for representing the device when it is at 0% capacity ? | String, up to 500 bytes in size ? | No |
-| OC_ICON20 | The icon for representing the device when it is at 20% capacity ? | String, up to 500 bytes in size ? | No |
-| OC_ICON40 | The icon for representing the device when it is at 40% capacity ? | String, up to 500 bytes in size ? | No |
-| OC_ICON60 | The icon for representing the device when it is at 60% capacity ? | String, up to 500 bytes in size ? | No |
-| OC_ICON80 | The icon for representing the device when it is at 80% capacity ? | String, up to 500 bytes in size ? | No |
+| OC_ICON0 | File path to the icon for representing the device when it is at 0% capacity. | String, up to 500 bytes in size ? | No |
+| OC_ICON20 | File path to the icon for representing the device when it is at 20% capacity. | String, up to 500 bytes in size ? | No |
+| OC_ICON40 | File path to the icon for representing the device when it is at 40% capacity. | String, up to 500 bytes in size ? | No |
+| OC_ICON60 | File path to the icon for representing the device when it is at 60% capacity. | String, up to 500 bytes in size ? | No |
+| OC_ICON80 | File path to the icon for representing the device when it is at 80% capacity. | String, up to 500 bytes in size ? | No |
 | OC_ICON_ALARM | ? | String, up to 500 bytes in size ? | No |
 | OC_DSPLAYPRIORITY | Determines if objects of this class are prioritised when multiple objects are in the same position on a floor plan in the web client | Integer from 0 to 9| No |
 | OC_DF_ID_1 | ID of the first display format of this class. | Number ? | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
