@@ -261,7 +261,18 @@ Document rate type after I see updated ERD!!!
 
 ## Object relationships
 
-The GAM_OBJECTRELATION table is meant to represent the relationship between objects. Here, a relationship between two objects refers to objects are connected by the flow of Helium through the system. When Helium moves from one object to another, there is a relationship between two. The information stored by this table is used for the representation of the system in the web client used at HZB.
+The GAM_OBJECTRELATION table is meant to represent the relationship between objects. Here, a relationship between two objects usually refers to objects are connected by the flow of Helium through the system. When Helium moves from one object to another, there is a relationship between the two. The information stored by this table is used for the representation of the system in the web client used at HZB.
+
+Some examples of relationships and the devices connected by them are:
+* Vessels are assigned to level meters through relationships
+* Level meters are assigned to positions through relationships
+* Level meters are assigned to base stations through relationships
+* Base stations are assigned to positions through relationships
+* Vessels are assigned to balance devices using relationships
+
+Some objects such as positions or base stations are (most of the time) static. Other things such as level meters and vessels are not. This reflects on the status of relationships, which can be permanent or temporary. When a vessel moves around, a relationship between the level meter and a coordinator is ended and a new relationship is made with the corrdinator that is now the closest.
+
+In order for a balance measurement to be made and thus for a vessels to be checked in or out, a relationships needs to be created between the vessel and the balance device. This relationship is only active while the vessel is being weighed, and as a result it ends in only a couple of seconds.
 
 The OR_OUTFLOW attribute is used to specify if one of the objects in the relationship drains or feeds the system with Helium. The value of it is 0 for feeding the system, and 1 for draining the system. It is not used for positions inside the system ???
 
@@ -274,7 +285,7 @@ There are two many to one relationships between this table and the GAM_OBJECT ta
 | OR_OBJECT_ID  | ID of one of the objects in the relationship | 24-bit integer | Yes | It is a foreign key to the primary key of the GAM_OBJECT table. |
 | OR_OBJECT_ID_ASSIGNED  | ID of the other objects in the relationship | 24-bit integer | Yes | It is a foreign key to the primary key of the GAM_OBJECT table. |
 | OR_DATE_ASSIGNMENT | Date this relationship was created | String showing date in YYYY-MM-DD hh:mm:ss format | Yes |
-| OR_DATE_REMOVAl | Date this relationship was ended| String showing date in YYYY-MM-DD hh:mm:ss format | No |
+| OR_DATE_REMOVAl | Date this relationship was ended | String showing date in YYYY-MM-DD hh:mm:ss format | No |
 | OR_OUTFLOW | Code that specifies if the object in the relationship feeds or drains the system | Integer can be 1 or 2 | No | It is 0 for an object that feeds the system, 1 for an object that drains the system |
 
 ## Networks
