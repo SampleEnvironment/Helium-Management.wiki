@@ -10,7 +10,7 @@ This is an example of a gas counter module:
 
 ### Comments
 
-Helium content is measured based on corrected volume in liquid litres (meaning amount of Helium gas equivalent to that volume of Helium liquid).
+Helium content is measured based on the corrected volume in liquid litres (meaning amount of Helium gas equivalent to that volume of Helium liquid).
 
 ### Measurements
 
