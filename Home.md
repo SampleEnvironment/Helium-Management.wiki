@@ -276,7 +276,9 @@ We would like to know when the values stored in the GAM_MEASUREMENT table are to
 
 This table stores an alarm display format independent of the object, its type or class. For example, different cryostats can have different alarm display formats.
 
-The table has 5 attributes called DF_ALARMLOWx and 5 attributes called DF_ALARMHIGHx, where x is an integer from 1 to 5. Each pair represents the low and high thresholds for the corresponding parameter specified in the OC_MEASURETYPEx attributes of the GAM_OBJECTCLASS table. When the value of that parameters is measured and it is lower than DF_ALARMLOWx, an alarm will be displayed. When the value is measured and it is higher than DF_ALARMHIGHx, an alarm will be displayed. The alarms are specified in percentages?
+The table has an attribute called DF_ALARMLOW and an attribute called DF_ALARMHIGH. They represent the low and high thresholds for the corresponding parameter specified in the OC_MEASURETYPEx attributes of the GAM_OBJECTCLASS table, where x is a number from 1 to 5 that corresponds to one of 5 display format foreign keys in either the GAM_OBJECT, GAM_OBJECTTYPE or GAM_OBJECTCLASS tables. A display format is defined for one of the five possible measurements devices can have.
+
+When the value of a parameter is measured and it is lower than DF_ALARMLOW, an alarm will be displayed. When the value is measured and it is higher than DF_ALARMHIGH, an alarm will be displayed. The alarms are specified in percentages. In the display format, table lower and upper limits for the possible values of a measurement are defined. Based on these limits, the alarm percentage is specified, which correspondes to a measurement value between the lower and upper limtis.
 
 Between the GAM_DISPLAYFORMAT and GAM_OBJECTCLASS tables there are 5 optional one-to-many relationships. A display format can be applied to multiple objects classes, and each class can have up to 5 display formats.
 
@@ -284,7 +286,15 @@ Between the GAM_DISPLAYFORMAT and GAM_OBJECTTYPE tables there are 5 optional one
 
 Between the GAM_DISPLAYFORMAT and GAM_OBJECT tables there are 5 optional one-to-many relationships. A display format can be applied to multiple objects, and each object can have up to 5 display formats.
 
-Document rate type after I see updated ERD!!!
+| Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
+| ------------- | ------------- | ------------- | ------------- |------------- |
+| DF_ID  | ID of display format  | Number ? | Yes | It is the primary key. | 
+| DF_UPPERLIMIT | The maximum possible value of the measurement | Decimal number, with a precision of 10 and a scale of 4 | No |
+| DF_LOWERLIMIT | The minimum possible value of the measurement | Decimal number, with a precision of 10 and a scale of 4 | No |
+| DF_ALARMHIGH | The percentage corresponding to a value that, if the measurement is greater, means an alarm will be triggered | Decimal number, with a precision of 10 and a scale of 4 | No |
+| DF_ALARMLOW | The percentage corresponding to a value that, if the measurement is smaller, means an alarm will be triggered | Decimal number, with a precision of 10 and a scale of 4 | No |
+| DF_RATETYPE | The type of rate used for calculating flow rate | Integer from 0 to 9 ? | No | Rate type can be per second, per hour, etc. It is only used for gas counters.
+| DF_DECIMALPLACES | How many decimal places are displayed for the corresponding measurement | Integer from 0 to 9 ? | No |
 
 ## Object relationships
 
