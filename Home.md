@@ -86,7 +86,7 @@ The OC_ICONX attributes, where X is 0, 20, 40, 60 or 80, represent icons that ar
 
 ### Display Priority
 
-The web client made at the HZB displays floor plans of a facility, with various fixed positions in it. Multiple objects can be located in the same position, and the fixed position itself is also an object. Therefore, the OC_DISPLAYPRIORITY attribute is used to prioritise objects of a certain class so that they are more likely to be displayed on the floor plan.
+The web client made at the HZB displays floor plans of a facility, with various fixed positions in it. Multiple objects can be located in the same position, and the fixed position itself is also an object. Therefore, the OC_DISPLAYPRIORITY attribute is used to prioritise objects of a certain class so that they are more likely to be displayed on the floor plan.  The lower the value of OC_DISPLAYPRIORITY is, the display priority is higher and the object with the lowest value will be displayed. Positions themselves never overlay anything.
 
 | Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
 | ------------- | ------------- | ------------- | ------------- |------------- |
