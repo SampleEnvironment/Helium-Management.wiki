@@ -124,8 +124,15 @@ Between the GAM_OBJECTTYPE and GAM_OBJECT tables there is a one to many relation
 Between the GAM_OBJECTTYPE and GAM_DISPLAYFORMAT tables there are 5 optional many-to-one relationships. A displayformat can be applied to multiple types, and each can have up to 5 display formats.
 
 ### Calibrations
+A calibration refers to a translation between a measured value and the actual value, defined using a function. This function is captured in the table with the OT_CALIB_X, OT_CALIB_Y and OT_CALIB_NPOINTS attributes. 
 
-For objects that store liquids, we want to measure their level. But these objects are not always perfect cylinders, and as a result the function from the level to the current volume of liquid is not a linear one. For example, if a vessel is more narrow in its middle portion, a 1 cm increase in the level will result in a smaller increase in liquid volume compared to if the 1 cm increase occured in the wider base of the object. In order to account for this, we have the optional OT_CALIB_X and OT_CALIB_Y FIELDS, which represent arrays of x and y coordinates, respectively. Each pair of values at the same index represent a breakpoint on the graph of the piecewise linear function between the level and the volume. 
+The optional OT_CALIB_X and OT_CALIB_Y attributes represent arrays of x and y coordinates, respectively. Each pair of values at the same index represent a breakpoint on the graph of the piecewise linear function between the level and the volume. The OT_CALIB_NPOINTS attribute defines how many elements are in each array.
+
+The x axis of the function represents the measured value, and the y axis represents the actual values. These are generic and can be anything depending on the situation.
+
+One such situations is for objects that store liquids,  where we want to measure their level. But these objects are not always perfect cylinders, and as a result the function from the level to the current volume of liquid is not a linear one. For example, if a vessel is more narrow in its middle portion, a 1 cm increase in the level will result in a smaller increase in liquid volume compared to if the 1 cm increase occured in the wider base of the object. In order to account for this, we have the optional OT_CALIB_X and OT_CALIB_Y FIELDS, which represent arrays of x and y coordinates, respectively. Each pair of values at the same index represent a breakpoint on the graph of the piecewise linear function between the level and the volume. 
+
+Another reason you want to have a calibration for helium vessels is that they do not only store liquid Helium, they also store some gas Helium because due to evaporation. The level of helium reported takes into account the helium gas as well, but we are only intersted in liquid Helium.
 
 | Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
 | ------------- | ------------- | ------------- | ------------- |------------- |
