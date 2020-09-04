@@ -4,13 +4,13 @@ The Vessel object class is for vessels, also called dewars, which mobile tanks s
 
 The vessel class has a position type of 2.
 
-## Comments
-
-The amount of gas in vessels is measured in liquid litres. 
-
 An example of a vessel:
 
 ![vessel](dewar.PNG)
+
+### Comments
+
+The amount of gas in vessels is measured in liquid litres. 
 
 ## Vessel object types
 
