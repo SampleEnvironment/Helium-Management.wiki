@@ -287,7 +287,7 @@ This table stores an alarm display format independent of the object, its type or
 
 The table has an attribute called DF_ALARMLOW and an attribute called DF_ALARMHIGH. They represent the low and high thresholds for the corresponding parameter specified in the OC_MEASURETYPEx attributes of the GAM_OBJECTCLASS table, where x is a number from 1 to 5 that corresponds to one of 5 display format foreign keys in either the GAM_OBJECT, GAM_OBJECTTYPE or GAM_OBJECTCLASS tables. A display format is defined for one of the five possible measurements devices can have.
 
-When the value of a parameter is measured and it is lower than DF_ALARMLOW, an alarm will be displayed. When the value is measured and it is higher than DF_ALARMHIGH, an alarm will be displayed. The alarms are specified in percentages. In the display format, table lower and upper limits for the possible values of a measurement are defined. Based on these limits, the alarm percentage is specified, which correspondes to a measurement value between the lower and upper limtis.
+When the value of a parameter is measured and it is lower than DF_ALARMLOW, an alarm will be displayed. When the value is measured and it is higher than DF_ALARMHIGH, an alarm will be displayed. The alarms are specified in percentages. In the display format table, lower and upper limits for the possible values of a measurement are defined. Based on these limits, the alarm percentage is specified, which correspondes to a measurement value between the lower and upper limtis.
 
 Between the GAM_DISPLAYFORMAT and GAM_OBJECTCLASS tables there are 5 optional one-to-many relationships. A display format can be applied to multiple objects classes, and each class can have up to 5 display formats.
 
