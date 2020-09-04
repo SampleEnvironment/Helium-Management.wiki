@@ -95,7 +95,7 @@ The web client made at the HZB displays floor plans of a facility, with various 
 | OC_ID  | ID of class  | 24-bit Integer | Yes | It is the primary key. | 
 | OC_FUNCTION_ID  | ID of the function of this class | 24-bit Integer | Yes | It is a foreign key to the primary key of the GAM_FUNCTION table. |
 | OC_NAME | Name of this class | String, up to 50 bytes in size | Yes |
-| OC_POSITIONTYPE | ? | Integer, with 2 digits at most | Yes | 
+| OC_POSITIONTYPE | Defines how objects are displayed on floor plans | Integer, with 2 digits at most | Yes | Says if  if they are mobile or not, if they can dragged and dropped, and so on. More information to come later.
 | OC_COMMENT | Comments related to this class | String, up to 1000 bytes in size | No |
 | OC_MEASURETYPE1 | What the first value of a measurement represents, and its units of measurement | String, up to 100 bytes in size | No |
 | OC_MEASURETYPE2 | What the second value of a measurement represents, and its units of measurement | String, up to 100 bytes in size | No |
