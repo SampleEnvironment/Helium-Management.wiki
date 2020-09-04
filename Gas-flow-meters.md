@@ -14,7 +14,7 @@ Here is what a gas counter looks like:
 
 ### Comments
 
-Gas counters measure the volume of gas in litres, and the flow in litres/hour.
+Gas counters measure the volume of gas in liquid litres, and the flow in liquid litres/hour.
 
 ## Gas counter object type
 
