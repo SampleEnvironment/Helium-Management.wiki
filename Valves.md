@@ -16,7 +16,7 @@ The measurements taken from valves indicate their status. The value is 1 if the 
 
 | Measurement number  | Parameter being measured | Unit |
 | ------------- | ------------- | ------------- |
-| 1 | Valve open | none |
+| 1 | Valve status | none |
 
 ## Valve object type
 
