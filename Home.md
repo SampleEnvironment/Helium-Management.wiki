@@ -50,7 +50,7 @@ Finally, the database has the GAM_COORDINATE, GAM_DISPLAYGROUP, GAM_IMAGE and GA
 
 Below you can see the Entity Relationship Diagarm of the database:
 
-![ERD](updated_GAM_ERD.jpg)
+![ERD](ERD.PNG)
 
 ## Functions
 
