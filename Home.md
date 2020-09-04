@@ -106,7 +106,7 @@ The web client made at the HZB displays floor plans of a facility, with various 
 | OC_ICON60 | File path to the icon for representing the device when it is at 60% capacity. | String, up to 500 bytes in size | No |
 | OC_ICON80 | File path to the icon for representing the device when it is at 80% capacity. | String, up to 500 bytes in size | No |
 | OC_ICON_ALARM | File path to the icon for representing the device in an alarm state | String, up to 500 bytes in size | No |
-| OC_DSPLAYPRIORITY | Determines if objects of this class are prioritised when multiple objects are in the same position on a floor plan in the web client | Integer from 0 to 9| No |
+| OC_DSPLAYPRIORITY | Determines if objects of this class are prioritised when multiple objects are in the same position on a floor plan in the web client | Integer from 0 to 9 | No | Value is 1 for the highest priority, 2 for less priority, 3 for even less priority, and 0 for when the object is not prioritised. |
 | OC_DF_ID_1 | ID of the first display format of this class. | Number ? | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
 | OC_DF_ID_2 | ID of the second display format of this class. | Number ? | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
 | OC_DF_ID_3| ID of the third display format of this class. | Number ? | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
