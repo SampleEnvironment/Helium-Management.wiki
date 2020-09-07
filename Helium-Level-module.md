@@ -1,4 +1,4 @@
-> [Wiki](Home) > [Measurement devices](Measurement-devices) > [Readout modules for third party level meters](Readout-modules-for-third-party-level-meters)
+> [Wiki](Home) > [Measurement devices](Measurement-devices) > [Helium Level module](Helium-Level-module)
 
 The ILM module class is used for the communications devices that are used to transmit the data from the cryostats to the HLM server through the base stations. The modules are connected to the cryostat through a wired connection and communicate with the base stations wirelessly.
 
