@@ -4,7 +4,7 @@ The Measdevice function is made for devices used to take measurements of paramet
 
 They are devices attached to other devices such as gas counters or vessels, that send the data to the server through the communications network, and can also take the measurement in the first place.
 
-For example, level meters are attached to vessels and they measure how much Helium the vessel has, and then send that data wirelesly to the base stations which then send it to the server.
+For example, level meters are attached to vessels and they measure how much Helium the vessel has, and then send that data wirelessly to the base stations which then send it to the server.
 
 ## Measurement device object classes
 
