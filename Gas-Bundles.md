@@ -24,4 +24,4 @@ The amount of gas in gas bundles is measured in liquid litres. A liquid litre re
 
 ## Gas Tank object types
 
-By default, the Gas Bundle object class has one object type, called Gas bundle default. Its value of OT_VOLUME is 0. **Note:** In the SQL code for the database and in other places, this object typer might also be called Gasbündel.
+By default, the Gas Bundle object class has one object type, called Gas bundle default. Its value of OT_VOLUME is 0. **Note:** In the SQL code for the database and in other places, this object type might also be called Gasbündel.
