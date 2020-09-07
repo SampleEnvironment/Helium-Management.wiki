@@ -132,7 +132,7 @@ The optional OT_CALIB_X and OT_CALIB_Y attributes represent arrays of x and y co
 
 The x axis of the function represents the measured value, and the y axis represents the actual values. These are generic and can be anything depending on the situation.
 
-One such situations is for objects that store liquids,  where we want to measure their level. But these objects are not always perfect cylinders, and as a result the function from the level to the current volume of liquid is not a linear one. For example, if a vessel is more narrow in its middle portion, a 1 cm increase in the level will result in a smaller increase in liquid volume compared to if the 1 cm increase occured in the wider base of the object.
+One such situations is for objects that store liquids,  where we want to measure their level. But these objects are not always perfect cylinders, and as a result the function from the level to the current volume of liquid is not a linear one. For example, if a vessel is more narrow in its middle portion, a 1 cm increase in the level will result in a smaller increase in liquid volume compared to if the 1 cm increase occurred in the wider base of the object.
 
 Another reason you want to have a calibration for helium vessels is that they do not only store liquid Helium, they also store some gas Helium because due to evaporation. Depending on what you want to measure, you need to take this into account.
 
@@ -353,7 +353,7 @@ There are two many to one relationships between this table and the GAM_OBJECT ta
 
 The GAM_NETWORK table stores information about the individual Helium network of a facility.
 
-Here, network refers to an individual physical circuit where liquid and gas Helium circulates and is used. There is ususally one network for each location of a facility. For example, at HZB there is one network for the site in Wannsee and there is a separate network for the site in Adlershof.
+Here, network refers to an individual physical circuit where liquid and gas Helium circulates and is used. There is usually one network for each location of a facility. For example, at HZB there is one network for the site in Wannsee and there is a separate network for the site in Adlershof.
 
 There is a one to many relationship between the GAM_NETWORK and GAM_OBJECT tables. A network has multiple objects in it, or none at all. An object can be in one network, but does not have to. An object can not be in multiple networks. Usually , only positions, gas counters, balance devices and coordinators. Positions, balance devices and base stations must always belong to a network. Vessels do not usually have a network foreign key, but you find out their network by looking at their level meter, then at the meter's position, then at the position's network.
 
