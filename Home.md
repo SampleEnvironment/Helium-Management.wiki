@@ -17,7 +17,7 @@
 
 ## Introduction
 
-The Helium Management (HM) project is concerned with developing software and hardware for the management of helium for reseach facilities. The project was started by the Helmholtz-Zentrum Berlin (HZB) and is now a collaboration of the HZB, the Institut Laue Langevin (ILL), the ISIS Neutron and Myon Sorce and the European Spallation Source (ESS) under the umbrella of the International Society for Sample Environment (ISSE).
+The Helium Management (HM) project is concerned with developing software and hardware for the management of helium for research facilities. The project was started by the Helmholtz-Zentrum Berlin (HZB) and is now a collaboration of the HZB, the Institut Laue Langevin (ILL), the ISIS Neutron and Muon Source and the European Spallation Source (ESS) under the umbrella of the International Society for Sample Environment (ISSE).
 
 Helium is becoming increasingly rare and expensive. Therefore, smart management is needed in order to minimise losses, track expenses, and localise and fix leaks.
 
@@ -27,7 +27,7 @@ The data is collected by various independent measurement devices and programs an
 
 - The **GAM database** is the backbone of the HM. The database stores the information to all of the measurements taken from devices, as well as information about every device, their model, type and display properties. It was developed by the HZB and currently runs on Oracle and MySQL.
 - A **balance** is needed to book-in the helium vessels when they arrive to the facility (normally full) and to book-out the vessels when they leave the facility. The events of booking-in and -out have to be written to the GAM database for example by a software directly controlling the balance.
-- A book-in/out software is also needed to monitor the **gas inputs** to the system (gas cylinders/bundles) and in most cases to monitor the the bundles for compressed (warm) helium sent to the liquification plant.
+- A book-in/out software is also needed to monitor the **gas inputs** to the system (gas cylinders/bundles) and in most cases to monitor the the bundles for compressed (warm) helium sent to the liquefaction plant.
 - All wireless devices such as level meters and gas counter monitors are connected to the network of base stations (**coordinator network**) based on XBee modules (IEEE 802.15.4 protocol). As the wireless level meters are mobile, the coordinator network is used to located them in the facility.
 - All data traffic in the coordinator network is organized and collected by the **Helium Management Program** (HMP) developed by HZB. In addition, the HMP offers a set of tools for interacting with the GAM database such as creating objects or object types (see below), changing parameters or creating or ending object relations (see below).
 - The data of the **fixed installation** which is individual to a facility such as the contamination of the helium gas, filling levels of helium bladders, the pressures in the helium gas storage tanks or the respective temperatures has to be collected by software individual to each facility and written to the GAM database.
@@ -48,15 +48,15 @@ In addition, the database stores relationships between individual devices, which
 
 Finally, the database has the GAM_COORDINATE, GAM_DISPLAYGROUP, GAM_IMAGE and GAM_NETWORK tables, which provide information used for the graphical UI representation of the helium management system.
 
-Below you can see the Entity Relationship Diagarm of the database:
+Below you can see the Entity Relationship Diagram of the database:
 
 ![ERD](ERD.PNG)
 
 ## Functions
 
-The GAM_FUNCTION table  represents the highest classification of objects, and it is based on the overall function or purpose that they fulfill.
+The GAM_FUNCTION table  represents the highest classification of objects, and it is based on the overall function or purpose that they fulfil.
 
-As an example, storage represents a function, and all dewars, cryostats, gas bladders and so on belong to this category, as they all fulfill the same general purpose.
+As an example, storage represents a function, and all dewars, cryostats, gas bladders and so on belong to this category, as they all fulfil the same general purpose.
 
 Functions are further divided into classes, so between the GAM_FUNCTION and GAM_OBJECTCLASS tables there is a one to many relationship with total participation, each function has one or more classes.
 
@@ -68,19 +68,19 @@ Functions are further divided into classes, so between the GAM_FUNCTION and GAM_
 
 ## Object classes
 
-While functions represent the overall purpose a device fulfills, the class represents general type of the device, irrespective of the manufacturer of said device. 
+While functions represent the overall purpose a device fulfils, the class represents general type of the device, irrespective of the manufacturer of said device. 
 
 Thus, for the storage function, it has the classes: dewar, cryostat, gas bladder, compressed gas storage and gas bundle. For the indicator function, the classes are pressure sensor, thermometer and contamination sensor. Functions describe the overall purpose of the device, while the class describes the type of the device. The class groups all devices of the same type, regardless of the specific model and manufacturer.
 
 Between the GAM_OBJECTCLASS and GAM_FUNCTION tables there is a many to one relationship with total participation, each function has one or more classes and each class must belong to a function. 
 
-Between the GAM_OBJECTCLASS and GAM_DISPLAYFORMAT tables there are 5 optional many-to-one relationships. A displayformat can be applied to multiple classes, and each can have up to 5 display formats.
+Between the GAM_OBJECTCLASS and GAM_DISPLAYFORMAT tables there are 5 optional many-to-one relationships. A display format can be applied to multiple classes, and each can have up to 5 display formats.
 
 Classes are further divided into object types, and therefore between the GAM_OBJECTCLASS and GAM_OBJECTTYPE there is a one to many relationship with total participation, each class has one or more object types.
 
 ### Measurements and classes
 
-The class of an object is important as it defines the meanings of the measurements taken for that device. A measurement can contain up to 5 values, and the meanings of those five values are defined by five attributes in the class table. These attributes describe what the numbers in the measurement mean. Devices belonings to a certain object class may have no measurements, or may need less than 5 values for a measurement. Therefore, the OC_MEASURETYPEx attributes are optional.
+The class of an object is important as it defines the meanings of the measurements taken for that device. A measurement can contain up to 5 values, and the meanings of those five values are defined by five attributes in the class table. These attributes describe what the numbers in the measurement mean. Devices belonging to a certain object class may have no measurements, or may need less than 5 values for a measurement. Therefore, the OC_MEASURETYPEx attributes are optional.
 
 ### Icon attributes
 
@@ -241,7 +241,7 @@ Between the GAM_OBJECT and GAM_DISPLAYFORMAT tables there are 5 optional many-to
 | OB_DF_ID_3| ID of the third display format of this object. | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
 | OB_DF_ID_4 | ID of the fourth display format of this object. | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
 | OB_DF_ID_5 | ID of the fifth display format of this object. | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. | 
-| OB_ENDOFOPERATION | Date when this ibject is no longer being used | String showing date in YYYY-MM-DD hh:mm:ss format | No |
+| OB_ENDOFOPERATION | Date when this object is no longer being used | String showing date in YYYY-MM-DD hh:mm:ss format | No |
 
 ## Measurements
 
@@ -287,7 +287,7 @@ This table stores an alarm display format independent of the object, its type or
 
 The table has an attribute called DF_ALARMLOW and an attribute called DF_ALARMHIGH. They represent the low and high thresholds for the corresponding parameter specified in the OC_MEASURETYPEx attributes of the GAM_OBJECTCLASS table, where x is a number from 1 to 5 that corresponds to one of 5 display format foreign keys in either the GAM_OBJECT, GAM_OBJECTTYPE or GAM_OBJECTCLASS tables. A display format is defined for one of the five possible measurements devices can have.
 
-When the value of a parameter is measured and it is lower than DF_ALARMLOW, an alarm will be displayed. When the value is measured and it is higher than DF_ALARMHIGH, an alarm will be displayed. The alarms are specified in percentages. In the display format table, lower and upper limits for the possible values of a measurement are defined. Based on these limits, the alarm percentage is specified, which correspondes to a measurement value between the lower and upper limtis.
+When the value of a parameter is measured and it is lower than DF_ALARMLOW, an alarm will be displayed. When the value is measured and it is higher than DF_ALARMHIGH, an alarm will be displayed. The alarms are specified in percentages. In the display format table, lower and upper limits for the possible values of a measurement are defined. Based on these limits, the alarm percentage is specified, which corresponds to a measurement value between the lower and upper limtis.
 
 Between the GAM_DISPLAYFORMAT and GAM_OBJECTCLASS tables there are 5 optional one-to-many relationships. A display format can be applied to multiple objects classes, and each class can have up to 5 display formats.
 
@@ -316,7 +316,7 @@ Some examples of relationships and the devices connected by them are:
 * Base stations are assigned to positions through relationships
 * Vessels are assigned to balance devices using relationships
 
-Some objects such as positions or base stations are (most of the time) static. Other things such as level meters and vessels are not. This reflects on the status of relationships, which can be permanent or temporary. When a vessel moves around, a relationship between the level meter and a coordinator is ended and a new relationship is made with the corrdinator that is now the closest.
+Some objects such as positions or base stations are (most of the time) static. Other things such as level meters and vessels are not. This reflects on the status of relationships, which can be permanent or temporary. When a vessel moves around, a relationship between the level meter and a coordinator is ended and a new relationship is made with the coordinator that is now the closest.
 
 In order for a balance measurement to be made and thus for a vessels to be checked in or out, a relationships needs to be created between the vessel and the balance device. This relationship is only active while the vessel is being weighed, and as a result it ends in only a couple of seconds.
 
@@ -328,11 +328,11 @@ The booking request attribute is used to coordinate various programs that make u
 
 When you book in a gas bottle, the measurement program needs to tell the bottle program it is booked in. The relationship in this case is between the bottle and the position.
 
-This attribute is ususally only used for relationships between bottles and positions, but could be used for relationships between vessels and balance devices.
+This attribute is usually only used for relationships between bottles and positions, but could be used for relationships between vessels and balance devices.
 
 ### Primary relationships
 
-Primary relationships are relationships between coordinators and positions whose position is the default position of the coordinate to be given to a vessel. There is at most one primary relationship for each coordinator. A reltionship is primary if it is specified in the OR_PRIMARY attribute. This attribute is only used for relationships between coordinators and positions.
+Primary relationships are relationships between coordinators and positions whose position is the default position of the coordinate to be given to a vessel. There is at most one primary relationship for each coordinator. A relationship is primary if it is specified in the OR_PRIMARY attribute. This attribute is only used for relationships between coordinators and positions.
 
 ### Relationships
 
@@ -341,7 +341,7 @@ There are two many to one relationships between this table and the GAM_OBJECT ta
 | Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
 | ------------- | ------------- | ------------- | ------------- |------------- |
 | OR_ID  | ID of relationship  | 32-bit Integer | Yes | It is the primary key. It is automatically incremented, no need to set it manually. | 
-| OR_PRIMARY| Says wether the relationship is a primary relationship. | Integer from 0 to 9 | No | Only used for relationships between coordinators and positions. It is 1 for a primary relationshiop, and NULL otherwise. |
+| OR_PRIMARY| Says whether the relationship is a primary relationship. | Integer from 0 to 9 | No | Only used for relationships between coordinators and positions. It is 1 for a primary relationship, and NULL otherwise. |
 | OR_OBJECT_ID  | ID of one of the objects in the relationship | 24-bit integer | Yes | It is a foreign key to the primary key of the GAM_OBJECT table. |
 | OR_OBJECT_ID_ASSIGNED  | ID of the other objects in the relationship | 24-bit integer | Yes | It is a foreign key to the primary key of the GAM_OBJECT table. |
 | OR_DATE_ASSIGNMENT | Date this relationship was created | String showing date in YYYY-MM-DD hh:mm:ss format | Yes |
@@ -357,7 +357,7 @@ Here, network refers to an individual physical circuit where liquid and gas Heli
 
 There is a one to many relationship between the GAM_NETWORK and GAM_OBJECT tables. A network has multiple objects in it, or none at all. An object can be in one network, but does not have to. An object can not be in multiple networks. Usually , only positions, gas counters, balance devices and coordinators. Positions, balance devices and base stations must always belong to a network. Vessels do not usually have a network foreign key, but you find out their network by looking at their level meter, then at the meter's position, then at the position's network.
 
-There is a one to many relationship between the GAM_NETWORK and GAM_IMAGE tables. A network is associated with multiple images or floorplans, and cannot have 0 images. Each image must belong to one network.
+There is a one to many relationship between the GAM_NETWORK and GAM_IMAGE tables. A network is associated with multiple images or floor plans, and cannot have 0 images. Each image must belong to one network.
 
 | Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
 | ------------- | ------------- | ------------- | ------------- |------------- |
@@ -393,7 +393,7 @@ There is a one to many relationship between the GAM_IMAGE and GAM_COORDINATE tab
 
 The GAM_COORDINATE table stores information about how objects are displayed on floor plans. It represents the physical coordinates of an object on a floor plan.
 
-The reason there is a separate table for this information is that one object can appear on multiple floor plans. Therefore, this table represents the many-to-many relationship netween images/floor plans and objects. There is one coordinate for each object for each image, so one object can only appear once on an image.  
+The reason there is a separate table for this information is that one object can appear on multiple floor plans. Therefore, this table represents the many-to-many relationship between images/floor plans and objects. There is one coordinate for each object for each image, so one object can only appear once on an image.  
 
 There is a many-to-one relationship between the GAM_COORDINATE and GAM_IMAGE tables, each images has multiple coordinates. Each coordinate must belong to an image.
 
@@ -411,12 +411,12 @@ There is a many-to-one relationship between the GAM_COORDINATE and GAM_OBJECT ta
 
 The GAM_DISPLAYGROUP table displays information about groups of objects that should be displayed together. A display group is just a grouping of objects that users would like to see in the same place.
 
-There is one to many relationship between the GAM_DISPLAYGROUP and GAM_OBJECT tables. One display groupd can have multiple objects, but objects do not need to be in any display group. An object can only be in one display group.
+There is one to many relationship between the GAM_DISPLAYGROUP and GAM_OBJECT tables. One display group can have multiple objects, but objects do not need to be in any display group. An object can only be in one display group.
 
 | Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
 | ------------- | ------------- | ------------- | ------------- |------------- |
 | DG_ID  | ID of display group | 24-bit Integer | Yes | It is the primary key. It is automatically incremented, no need to set it manually. | 
-| DG_NAME | CName of display group | String, up to 50 bytes in size | No |
+| DG_NAME | Name of display group | String, up to 50 bytes in size | No |
 | DG_OUTOFOPERATION | ? | Integer from 0 to 9 | No |
 
 ## List of devices grouped by function
