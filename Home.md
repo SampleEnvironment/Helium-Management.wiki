@@ -123,7 +123,7 @@ There is a many to one relationship with total participation between the GAM_OBJ
 
 Between the GAM_OBJECTTYPE and GAM_OBJECT tables there is a one to many relationship with total participation, each object type has one or more objects.
 
-Between the GAM_OBJECTTYPE and GAM_DISPLAYFORMAT tables there are 5 optional many-to-one relationships. A displayformat can be applied to multiple types, and each can have up to 5 display formats.
+Between the GAM_OBJECTTYPE and GAM_DISPLAYFORMAT tables there are 5 optional many-to-one relationships. A display format can be applied to multiple types, and each can have up to 5 display formats.
 
 ### Calibrations
 A calibration refers to a translation between a measured value and the actual value, defined using a function. This function is captured in the table with the OT_CALIB_X, OT_CALIB_Y and OT_CALIB_NPOINTS attributes. 
@@ -183,7 +183,7 @@ There is a one to many relationship between the GAM_OBJECT and the GAM_COORDINAT
 
 There is a many to one relationship between the GAM_OBJECT and GAM_DISPLAYGROUP tables. Each display group must have one or objects, and an object may or may not belong to a display group.
 
-Between the GAM_OBJECT and GAM_DISPLAYFORMAT tables there are 5 optional many-to-one relationships. A displayformat can be applied to multiple objects, and each can have up to 5 display formats.
+Between the GAM_OBJECT and GAM_DISPLAYFORMAT tables there are 5 optional many-to-one relationships. A display format can be applied to multiple objects, and each can have up to 5 display formats.
 
 
 | Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
