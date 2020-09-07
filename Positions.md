@@ -4,13 +4,13 @@ The Position function is made so that the HLM software can track and manage impo
 
 For example, locations where experiments can be done and that would use liquid Helium taken from vessels is a position used for feeding the system.
 
-Positions are important because they are fixed locations where feeding or draining of the system happens. For this reason, they are represented on the web client developed at HZB in the network diagram. Because positions and other objects such as vessels can be physically in the same place, thay are also displayed in the same place in the network overview. For this reason the OC_DISPLAYPRIORITY was created so that you can specify what object you want to display above others on the network overview.
+Positions are important because they are fixed locations where feeding or draining of the system happens. For this reason, they are represented on the web client developed at HZB in the network diagram. Because positions and other objects such as vessels can be physically in the same place, they are also displayed in the same place in the network overview. For this reason the OC_DISPLAYPRIORITY was created so that you can specify what object you want to display above others on the network overview.
 
 ## Position class
 
 Because the position function was made solely for pre-determined locations where equipment can be used, it currently only has one object class. The object class is called Position. 
 
-The Postion class has a position type of 3.
+The Position class has a position type of 3.
 
 ## Position object types
 
