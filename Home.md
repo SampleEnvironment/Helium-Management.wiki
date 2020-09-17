@@ -191,13 +191,13 @@ Between the `GAM_OBJECT` and `GAM_DISPLAYFORMAT` tables there are 5 optional man
 | OB_ID | ID of object  | 24-bit Integer | Yes | It is the primary key. It is automatically incremented, no need to set it manually. | 
 | OB_OBJECTTYPE_ID  | ID of the type of this object  | 24-bit Integer | Yes | It is a foreign key to the primary key of the GAM_OBJECTTYPE table | 
 | OB_NAME | Name of object  | String, up to 50 bytes in size | Yes | 
-| OB_ADDRESS | ?  | String, up to 20 bytes in size | No |
+| OB_ADDRESS | The [XBee Address](https://learn.sparkfun.com/tutorials/exploring-xbees-and-xctu/configuring-networks#:~:text=Each%20XBee%20in%20a%20network,XBee%20can%20send%20data%20to.) (or IP for LAN Gascount. Mod.)  | String, up to 20 bytes in size | No |
 | OB_COMMENT | Comments regarding this object  | String, up to 1000 bytes in size | No |
-| OB_POSINFORMATION | ? | String, up to 1000 bytes in size | No |
+| OB_POSINFORMATION | Descripton on the physical position of the device `e.g. "Cryogenic Lab Upstairs"` | String, up to 1000 bytes in size | No |
 | OB_STATUS | Is this related to what measurements it sent to the base stations? | Integer from 0 to 255 | No |
 | OB_LASTTIMEACTIVE | Last time this device sent a measurement? | String showing date in YYYY-MM-DD hh:mm:ss format | No |
 | OB_ACTIVE | ? | Integer from 0 to 9 | No |
-| OB_IP | ? | String, up to 20 bytes in size | No |
+| OB_IP | The IP address of the object | String, up to 20 bytes in size | No |
 | OB_VOLUME | ? | Decimal number, with a precision of 10 and a scale of 4 | No |
 | OB_VALUE | ? | Decimal number, with a precision of 10 and a scale of 4 | No |
 | OB_MINVALUE | ? | Decimal number, with a precision of 10 and a scale of 4 | No |
@@ -206,7 +206,7 @@ Between the `GAM_OBJECT` and `GAM_DISPLAYFORMAT` tables there are 5 optional man
 | OB_COMPORT | ? | String, up to 10 bytes in size | No |
 | OB_TARE | ? | Decimal number, with a precision of 7 and a scale of 3 | No |
 | OB_ENABLED1 | ? | Integer, from 0 to 9 | No |
-| OB_SUBSTANCE1 | ? | String, up to 20 bytes in size | No |
+| OB_SUBSTANCE1 | The substance of the device `e.g. He` | String, up to 20 bytes in size | No |
 | OB_SPAN1 | ? | Decimal number, with a precision of 10 and a scale of 4 | No |
 | OB_ZERO1 | ? | Decimal number, with a precision of 10 and a scale of 4 | No |
 | OB_ENABLED2 | ? | Integer, from 0 to 9 | No |
@@ -226,8 +226,8 @@ Between the `GAM_OBJECT` and `GAM_DISPLAYFORMAT` tables there are 5 optional man
 | OB_ADCLOOP | ? | 32-bit Integer | No |
 | OB_FILLTIMEOUT | ? | 32-bit Integer | No |
 | OB_CELLCOUNT | ? | Integer from 0 to 9 | No |
-| OB_INSTALLED | Date this device was installed? | String showing date in YYYY-MM-DD hh:mm:ss format | No |
-| OB_SERNO | Serial number of this device? | String, up to 50 bytes in size | No |
+| OB_INSTALLED | Date this device was installed | String showing date in YYYY-MM-DD hh:mm:ss format | No |
+| OB_SERNO | Serial number of this device | String, up to 50 bytes in size | No |
 | OB_OFFSET_VALUE | The offset value for measurements | Decimal number, with a precision of 10 and a scale of 3 | No | It is used for gas counter modules, so that when a new gas counter module connects to its gas counter, it takes into account the amount of gas measured before the gas counter was installed.
 | OB_OFFSET_VOLUME | The offset volume for when a gas counter is replaced | Decimal number, with a precision of 10 and a scale of 3 | No | It is only used for a gas counter module when its gas counter is replaced by a newer one. The offset makes sure that the measurement continues on from the last value of the old gas counter.
 | OB_OFFSET_CORRVOLUME | The offset corrected volume for when a gas counter is replaced | Decimal number, with a precision of 10 and a scale of 3 | No | It is only used for positions where a gas counter is replaced. The offset is similar to OB_OFFSET_VOLUME, but is instead for volume corrected to take into account pressure and temperature.
