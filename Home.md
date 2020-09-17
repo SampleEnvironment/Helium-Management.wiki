@@ -193,20 +193,20 @@ Between the `GAM_OBJECT` and `GAM_DISPLAYFORMAT` tables there are 5 optional man
 | OB_NAME | Name of object  | String, up to 50 bytes in size | Yes | 
 | OB_ADDRESS | The [XBee Address](https://learn.sparkfun.com/tutorials/exploring-xbees-and-xctu/configuring-networks#:~:text=Each%20XBee%20in%20a%20network,XBee%20can%20send%20data%20to.) (or IP for LAN Gascount. Mod.)  | String, up to 20 bytes in size | No |
 | OB_COMMENT | Comments regarding this object  | String, up to 1000 bytes in size | No |
-| OB_POSINFORMATION | Descripton on the physical position of the coordinator `e.g. "Cryogenic Lab Upstairs"` | String, up to 1000 bytes in size | No |
+| OB_POSINFORMATION | Physical position of the device` | String, up to 1000 bytes in size | No | `e.g. "Cryogenic Lab Upstairs"
 | OB_STATUS | Is this related to what measurements it sent to the base stations? | Integer from 0 to 255 | No |
 | OB_LASTTIMEACTIVE | Last time this device sent a measurement? | String showing date in YYYY-MM-DD hh:mm:ss format | No |
 | OB_ACTIVE | Whether the vessel is on campus/booked-in (1), or not (0) | Integer from 0 to 9 | No |
-| OB_IP | The IP address of the object | String, up to 20 bytes in size | No |
-| OB_VOLUME | Litre volume of the vessel type | Decimal number, with a precision of 10 and a scale of 4 | No |
+| OB_IP | The IP address of the device | String, up to 20 bytes in size | No |
+| OB_VOLUME | Vessel Type litre volume | Decimal number, with a precision of 10 and a scale of 4 | No |
 | OB_VALUE | ? | Decimal number, with a precision of 10 and a scale of 4 | No |
-| OB_MINVALUE | Minimum resistance (ohm) of the vessel | Decimal number, with a precision of 10 and a scale of 4 | No |
-| OB_MAXVALUE | Maximum resistance (ohm) of the vessel | Decimal number, with a precision of 10 and a scale of 4 | No |
-| OB_CRITVALUE | Minimum per cent value for vessel AutoFill  | Decimal number, with a precision of 10 and a scale of 4 | No |
-| OB_COMPORT | ? | String, up to 10 bytes in size | No |
+| OB_MINVALUE | Device Minimum value | Decimal number, with a precision of 10 and a scale of 4 | No | `vessel resistance (ohm)`, `levelmeter battery voltage (volt)` 
+| OB_MAXVALUE | Device Maximum value | Decimal number, with a precision of 10 and a scale of 4 | No | `vessel resistance (ohm)`, `levelmeter battery voltage (volt)`
+| OB_CRITVALUE | Device Critical value | Decimal number, with a precision of 10 and a scale of 4 | No | `Vessel AutoFill Min. Level %`, `Level Meter Critical Battery Capacity %`
+| OB_COMPORT | Device COM Port | String, up to 10 bytes in size | No | For coordinators
 | OB_TARE | Tare/unladen weight of the vessel in kg | Decimal number, with a precision of 7 and a scale of 3 | No |
-| OB_ENABLED1 | Whether the first checkbox "Vessel is on campus (booked in)" within the HM app in the Vessel dialog is ticked (1), or not (0) | Integer, from 0 to 9 | No |
-| OB_SUBSTANCE1 | The substance in the vessel `e.g. He` | String, up to 20 bytes in size | No |
+| OB_ENABLED1 | ? | Integer, from 0 to 9 | No |
+| OB_SUBSTANCE1 | Cryostat substance, e.g. `He` | String, up to 20 bytes in size | No |
 | OB_SPAN1 | mbar? | Decimal number, with a precision of 10 and a scale of 4 | No |
 | OB_ZERO1 | mbar? | Decimal number, with a precision of 10 and a scale of 4 | No |
 | OB_ENABLED2 | Whether the second checkbox "Level Meter Properties are valid" within the HM app in the Vessel dialog is ticked (1), or not (0) | Integer, from 0 to 9 | No |
