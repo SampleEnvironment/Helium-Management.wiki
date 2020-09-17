@@ -34,4 +34,4 @@ This is an example of an ILM module:
 
 ### Software Level Device
 
-What is this type???
+Software level device is a program that reads out the helium or nitrogen levels and stores them into the database in the same way as an ILMmodule. 
