@@ -70,7 +70,7 @@ Functions are further divided into classes, so between the `GAM_FUNCTION` and `G
 
 While functions represent the overall purpose a device fulfils, the class represents general type of the device, irrespective of the manufacturer of said device. 
 
-Thus, for the storage function, it has the classes: dewar, cryostat, gas bladder, compressed gas storage and gas bundle. For the indicator function, the classes are: pressure sensor, thermometer and contamination sensor. **Functions describe the overall purpose of the device**, while **the class describes the type of the device**. The class groups all devices of the same type, regardless of the specific model and manufacturer.
+Thus, for the storage function, it has the classes: dewar, cryostat, gas bladder, compressed gas storage and gas bundle. For the indicator function, the classes are: pressure sensor, thermometer and contamination sensor. **Functions describe the overall purpose of the device**, while **the class groups all devices of the same type, regardless of the specific model and manufacturer**.
 
 Between the `GAM_OBJECTCLASS` and `GAM_FUNCTION` tables there is a many to one relationship with total participation, each function has one or more classes and each class must belong to a function. 
 
