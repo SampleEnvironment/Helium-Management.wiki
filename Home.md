@@ -193,40 +193,40 @@ Between the `GAM_OBJECT` and `GAM_DISPLAYFORMAT` tables there are 5 optional man
 | OB_NAME | Name of object  | String, up to 50 bytes in size | Yes | 
 | OB_ADDRESS | The [XBee Address](https://learn.sparkfun.com/tutorials/exploring-xbees-and-xctu/configuring-networks#:~:text=Each%20XBee%20in%20a%20network,XBee%20can%20send%20data%20to.) (or IP for LAN Gascount. Mod.)  | String, up to 20 bytes in size | No |
 | OB_COMMENT | Comments regarding this object  | String, up to 1000 bytes in size | No |
-| OB_POSINFORMATION | Descripton on the physical position of the device `e.g. "Cryogenic Lab Upstairs"` | String, up to 1000 bytes in size | No |
+| OB_POSINFORMATION | Descripton on the physical position of the coordinator `e.g. "Cryogenic Lab Upstairs"` | String, up to 1000 bytes in size | No |
 | OB_STATUS | Is this related to what measurements it sent to the base stations? | Integer from 0 to 255 | No |
 | OB_LASTTIMEACTIVE | Last time this device sent a measurement? | String showing date in YYYY-MM-DD hh:mm:ss format | No |
-| OB_ACTIVE | ? | Integer from 0 to 9 | No |
+| OB_ACTIVE | Whether the vessel is on campus/booked-in (1), or not (0) | Integer from 0 to 9 | No |
 | OB_IP | The IP address of the object | String, up to 20 bytes in size | No |
-| OB_VOLUME | ? | Decimal number, with a precision of 10 and a scale of 4 | No |
+| OB_VOLUME | Litre volume of the vessel type | Decimal number, with a precision of 10 and a scale of 4 | No |
 | OB_VALUE | ? | Decimal number, with a precision of 10 and a scale of 4 | No |
-| OB_MINVALUE | ? | Decimal number, with a precision of 10 and a scale of 4 | No |
-| OB_MAXVALUE | ? | Decimal number, with a precision of 10 and a scale of 4 | No |
-| OB_CRITVALUE | ? | Decimal number, with a precision of 10 and a scale of 4 | No |
+| OB_MINVALUE | Minimum resistance (ohm) of the vessel | Decimal number, with a precision of 10 and a scale of 4 | No |
+| OB_MAXVALUE | Maximum resistance (ohm) of the vessel | Decimal number, with a precision of 10 and a scale of 4 | No |
+| OB_CRITVALUE | Minimum per cent value for vessel AutoFill  | Decimal number, with a precision of 10 and a scale of 4 | No |
 | OB_COMPORT | ? | String, up to 10 bytes in size | No |
-| OB_TARE | ? | Decimal number, with a precision of 7 and a scale of 3 | No |
-| OB_ENABLED1 | ? | Integer, from 0 to 9 | No |
-| OB_SUBSTANCE1 | The substance of the device `e.g. He` | String, up to 20 bytes in size | No |
-| OB_SPAN1 | ? | Decimal number, with a precision of 10 and a scale of 4 | No |
-| OB_ZERO1 | ? | Decimal number, with a precision of 10 and a scale of 4 | No |
-| OB_ENABLED2 | ? | Integer, from 0 to 9 | No |
+| OB_TARE | Tare/unladen weight of the vessel in kg | Decimal number, with a precision of 7 and a scale of 3 | No |
+| OB_ENABLED1 | Whether the first checkbox "Vessel is on campus (booked in)" within the HM app in the Vessel dialog is ticked (1), or not (0) | Integer, from 0 to 9 | No |
+| OB_SUBSTANCE1 | The substance in the vessel `e.g. He` | String, up to 20 bytes in size | No |
+| OB_SPAN1 | mbar? | Decimal number, with a precision of 10 and a scale of 4 | No |
+| OB_ZERO1 | mbar? | Decimal number, with a precision of 10 and a scale of 4 | No |
+| OB_ENABLED2 | Whether the second checkbox "Level Meter Properties are valid" within the HM app in the Vessel dialog is ticked (1), or not (0) | Integer, from 0 to 9 | No |
 | OB_SUBSTANCE2 | ? | String, up to 20 bytes in size | No |
 | OB_SPAN2 | ? | Decimal number, with a precision of 10 and a scale of 4 | No |
 | OB_ZERO2 | ? | Decimal number, with a precision of 10 and a scale of 4 | No |
-| OB_ENABLED3 | ? | Integer, from 0 to 9 | No |
+| OB_ENABLED3 | Whether the third checkbox "Display reversed" within the HM app in the Vessel dialog is ticked (1), or not (0) | Integer, from 0 to 9 | No |
 | OB_SUBSTANCE3 | ? | String, up to 20 bytes in size | No |
 | OB_SPAN3 | ? | Decimal number, with a precision of 10 and a scale of 4 | No |
 | OB_ZERO3 | ? | Decimal number, with a precision of 10 and a scale of 4 | No |
-| OB_SHORTINTERVAL | ? | 32-bit Integer | No |
-| OB_LONGINTERVAL | ? | 32-bit Integer | No |
-| OB_QUENCHTIME | ? | 32-bit Integer | No |
-| OB_QUENCHCURRENT | ? | 32-bit Integer | No |
-| OB_WAITTIME | ? | 32-bit Integer | No |
-| OB_MEASCURRENT | ? | 32-bit Integer | No |
-| OB_ADCLOOP | ? | 32-bit Integer | No |
-| OB_FILLTIMEOUT | ? | 32-bit Integer | No |
+| OB_SHORTINTERVAL | Vessel short interval in seconds `HM: Minimum 30 seconds, Maximum 10 minutes`| 32-bit Integer | No |
+| OB_LONGINTERVAL | Vessel long interval in minutes `HM: Minimum 10 minutes, Maximum 24 hours` | 32-bit Integer | No |
+| OB_QUENCHTIME | Vessel quench time in milliseconds | 32-bit Integer | No |
+| OB_QUENCHCURRENT | Vessel quench current in milliamperes (mA) | 32-bit Integer | No |
+| OB_WAITTIME | Vessel wait time in milliseconds | 32-bit Integer | No |
+| OB_MEASCURRENT | Vessel measurement current in milliamperes (mA) | 32-bit Integer | No |
+| OB_ADCLOOP | Vessel number of cycles (ADC loop) | 32-bit Integer | No |
+| OB_FILLTIMEOUT | Vessel fill timeout in minutes | 32-bit Integer | No |
 | OB_CELLCOUNT | ? | Integer from 0 to 9 | No |
-| OB_INSTALLED | Date this device was installed | String showing date in YYYY-MM-DD hh:mm:ss format | No |
+| OB_INSTALLED | Date this device was created | String showing date in YYYY-MM-DD hh:mm:ss format | No |
 | OB_SERNO | Serial number of this device | String, up to 50 bytes in size | No |
 | OB_OFFSET_VALUE | The offset value for measurements | Decimal number, with a precision of 10 and a scale of 3 | No | It is used for gas counter modules, so that when a new gas counter module connects to its gas counter, it takes into account the amount of gas measured before the gas counter was installed.
 | OB_OFFSET_VOLUME | The offset volume for when a gas counter is replaced | Decimal number, with a precision of 10 and a scale of 3 | No | It is only used for a gas counter module when its gas counter is replaced by a newer one. The offset makes sure that the measurement continues on from the last value of the old gas counter.
