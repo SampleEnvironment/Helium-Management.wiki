@@ -203,20 +203,20 @@ Between the `GAM_OBJECT` and `GAM_DISPLAYFORMAT` tables there are 5 optional man
 | OB_MINVALUE | Device Minimum value | Decimal number, with a precision of 10 and a scale of 4 | No | `vessel resistance (ohm)`, `levelmeter battery voltage (volt)` 
 | OB_MAXVALUE | Device Maximum value | Decimal number, with a precision of 10 and a scale of 4 | No | `vessel resistance (ohm)`, `levelmeter battery voltage (volt)`
 | OB_CRITVALUE | Device Critical value | Decimal number, with a precision of 10 and a scale of 4 | No | `Vessel AutoFill Min. Level %`, `Level Meter Critical Battery Capacity %`
-| OB_COMPORT | Device COM Port | String, up to 10 bytes in size | No | For coordinators
+| OB_COMPORT | Device COM Port | String, up to 10 bytes in size | No | Coordinators use this
 | OB_TARE | Tare/unladen weight of the vessel in kg | Decimal number, with a precision of 7 and a scale of 3 | No |
-| OB_ENABLED1 | ? | Integer, from 0 to 9 | No |
-| OB_SUBSTANCE1 | Cryostat substance, e.g. `He` | String, up to 20 bytes in size | No |
-| OB_SPAN1 | mbar? | Decimal number, with a precision of 10 and a scale of 4 | No |
-| OB_ZERO1 | mbar? | Decimal number, with a precision of 10 and a scale of 4 | No |
-| OB_ENABLED2 | Whether the second checkbox "Level Meter Properties are valid" within the HM app in the Vessel dialog is ticked (1), or not (0) | Integer, from 0 to 9 | No |
-| OB_SUBSTANCE2 | ? | String, up to 20 bytes in size | No |
-| OB_SPAN2 | ? | Decimal number, with a precision of 10 and a scale of 4 | No |
-| OB_ZERO2 | ? | Decimal number, with a precision of 10 and a scale of 4 | No |
-| OB_ENABLED3 | Whether the third checkbox "Display reversed" within the HM app in the Vessel dialog is ticked (1), or not (0) | Integer, from 0 to 9 | No |
-| OB_SUBSTANCE3 | ? | String, up to 20 bytes in size | No |
-| OB_SPAN3 | ? | Decimal number, with a precision of 10 and a scale of 4 | No |
-| OB_ZERO3 | ? | Decimal number, with a precision of 10 and a scale of 4 | No |
+| OB_ENABLED1 | Whether device specific setting #1 is enabled or not (see notes) | Integer, from 0 to 9 | No | `ILM Module: Channel 1`
+| OB_SUBSTANCE1 | Device substance #1 (see notes) | String, up to 20 bytes in size | No | `ILM Module: Channel 1 Gas`
+| OB_SPAN1 | Device specific span #1 (see notes) | Decimal number, with a precision of 10 and a scale of 4 | No | `ILM Module: Channel 1 Span`
+| OB_ZERO1 | Device specific zero #1 (see notes) | Decimal number, with a precision of 10 and a scale of 4 | No | `ILM Module: Channel 1 Zero`
+| OB_ENABLED2 | Whether device specific setting #2 is enabled or not (see notes) | Integer, from 0 to 9 | No | `ILM Module: Channel 2`, `Vessel: "Level Meter Properties are valid"`
+| OB_SUBSTANCE2 | Device substance #2 (see notes) | String, up to 20 bytes in size | No | `ILM Module: Channel 2 Gas`
+| OB_SPAN2 | Device specific span #2 (see notes) | Decimal number, with a precision of 10 and a scale of 4 | No | `ILM Module: Channel 2 Span`
+| OB_ZERO2 | Device specific zero #2 (see notes) | Decimal number, with a precision of 10 and a scale of 4 | No | `ILM Module: Channel 2 Zero`
+| OB_ENABLED3 | Whether device specific setting #3 is enabled or not (see notes) | Integer, from 0 to 9 | No | `ILM Module: Channel 3`, `Vessel: "Display reversed"`
+| OB_SUBSTANCE3 | Device substance #3 (see notes) | String, up to 20 bytes in size | No | `ILM Module: Channel 3 Gas`
+| OB_SPAN3 | Device specific span #3 (see notes) | Decimal number, with a precision of 10 and a scale of 4 | No | `ILM Module: Channel 3 Span`
+| OB_ZERO3 | Device specific zero #3 (see notes) | Decimal number, with a precision of 10 and a scale of 4 | No | `ILM Module: Channel 3 Zero`
 | OB_SHORTINTERVAL | Vessel short interval in seconds `HM: Minimum 30 seconds, Maximum 10 minutes`| 32-bit Integer | No |
 | OB_LONGINTERVAL | Vessel long interval in minutes `HM: Minimum 10 minutes, Maximum 24 hours` | 32-bit Integer | No |
 | OB_QUENCHTIME | Vessel quench time in milliseconds | 32-bit Integer | No |
