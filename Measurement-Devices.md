@@ -1,5 +1,7 @@
 > [Wiki](Home) > [Measurement Devices](Measurement-Devices)
 
+## Description
+
 The Measdevice function is made for devices used to take measurements of parameters related to other devices and then send the data to the HLM server. 
 
 They are devices attached to other devices such as gas counters or vessels, that send the data to the server through the communications network, and can also take the measurement in the first place.
