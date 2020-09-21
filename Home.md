@@ -205,15 +205,15 @@ Between the `GAM_OBJECT` and `GAM_DISPLAYFORMAT` tables there are 5 optional man
 | OB_CRITVALUE | Device Critical value | Decimal number, with a precision of 10 and a scale of 4 | No | `Vessel AutoFill Min. Level %`, `Level Meter Critical Battery Capacity %`
 | OB_COMPORT | Device COM Port | String, up to 10 bytes in size | No | Coordinators use this
 | OB_TARE | Tare/unladen weight of the vessel in kg | Decimal number, with a precision of 7 and a scale of 3 | No |
-| OB_ENABLED1 | Whether device type specific setting #1 is enabled or not (see notes) | Integer, from 0 to 9 | No | `ILM Module, Software Level Device: Channel 1`, `Position: "Display on floorplan for drag&drop"`
+| OB_ENABLED1 | Device type specific setting #1 (see notes) | Integer, from 0 to 9 | No | `ILM Module, Software Level Device: Channel 1`, `Position: "Display on floorplan for drag&drop"`
 | OB_SUBSTANCE1 | Device substance #1 (see notes) | String, up to 20 bytes in size | No | `ILM Module, Software Level Device: Channel 1 Gas`
 | OB_SPAN1 | Device type specific span #1 (see notes) | Decimal number, with a precision of 10 and a scale of 4 | No | `ILM Module: Channel 1 Span`
 | OB_ZERO1 | Device type specific zero #1 (see notes) | Decimal number, with a precision of 10 and a scale of 4 | No | `ILM Module: Channel 1 Zero`
-| OB_ENABLED2 | Whether device type specific setting #2 is enabled or not (see notes) | Integer, from 0 to 9 | No | `ILM Module, Software Level Device: Channel 2`, `Vessel: "Level Meter Properties are valid"`, `Position: "Include in levelmeter position list"`
+| OB_ENABLED2 | Device type specific setting #2 (see notes) | Integer, from 0 to 9 | No | `ILM Module, Software Level Device: Channel 2`, `Vessel: "Level Meter Properties are valid"`, `Position: "Include in levelmeter position list"`
 | OB_SUBSTANCE2 | Device substance #2 (see notes) | String, up to 20 bytes in size | No | `ILM Module, Software Level Device: Channel 2 Gas`
 | OB_SPAN2 | Device specific span #2 (see notes) | Decimal number, with a precision of 10 and a scale of 4 | No | `ILM Module: Channel 2 Span`
 | OB_ZERO2 | Device specific zero #2 (see notes) | Decimal number, with a precision of 10 and a scale of 4 | No | `ILM Module: Channel 2 Zero`
-| OB_ENABLED3 | Whether device type specific setting #3 is enabled or not (see notes) | Integer, from 0 to 9 | No | `ILM Module, Software Level Device: Channel 3`, `Vessel: "Display reversed"`
+| OB_ENABLED3 | Device type specific setting #3 (see notes) | Integer, from 0 to 9 | No | `ILM Module, Software Level Device: Channel 3`, `Vessel: "Display reversed"`
 | OB_SUBSTANCE3 | Device substance #3 (see notes) | String, up to 20 bytes in size | No | `ILM Module, Software Level Device: Channel 3 Gas`
 | OB_SPAN3 | Device specific span #3 (see notes) | Decimal number, with a precision of 10 and a scale of 4 | No | `ILM Module: Channel 3 Span`
 | OB_ZERO3 | Device specific zero #3 (see notes) | Decimal number, with a precision of 10 and a scale of 4 | No | `ILM Module: Channel 3 Zero`
