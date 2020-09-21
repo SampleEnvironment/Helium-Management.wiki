@@ -1,10 +1,12 @@
 > [Wiki](Home) > [Measurement devices](Measurement-devices) > [Level meters](Level-meters)
 
+## Description
+
 The Level Meter object class is for devices that are mounted on a vessel that are used to measure various things regarding the contents of the dewar, which is usually liquid Helium.
 
-The Level meter class has a position type of 2.
+The Level meter class has a **position type** of 2.
 
-An example of a level meter:
+_Example of a level meter:_
 
 ![level meter](level_meter.PNG)
 
@@ -25,4 +27,4 @@ Helium content is measured in liquid litres (meaning amount of Helium gas equiva
 
 ## Level Meter object types
 
-By default, the Level Meter object class has one object type, called Level meter default.
+By default, the Level Meter object class has one object type, called **Level meter default**.
