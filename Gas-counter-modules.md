@@ -1,10 +1,14 @@
 > [Wiki](Home) > [Measurement devices](Measurement-devices) > [Gas counter modules](Gas-counter-modules)
 
+## Description
+
 The Gas Counter module class is used for the communications devices that are used to transmit the data from the gas counters to the HLM server through the base stations. The modules can be wireless or LAN_based.
 
-The Gas Counter module class has a position type of 1. It also has a display priority of 1.
+| Position type | Display priority |
+| ------------- | ------------- |
+| 1 | 1 |
 
-This is an example of a gas counter module:
+_This is an example of a gas counter module:_
 
 ![gas counter module](gas_counter_module.PNG)
 
@@ -24,4 +28,4 @@ Helium content is measured based on the corrected volume in liquid litres (meani
 
 ## Gas counter module object types
 
-By default, the Gas counter module object class has one object type, called Gas counter module default.
+By default, the Gas counter module object class has one object type, called **Gas counter module default**.
