@@ -1,8 +1,12 @@
 > [Wiki](Home) > [Indicators](Indicators) > [Contamination sensors](Contamination-sensors)
 
-The Contamination object class is for contamination sensors. These are sensors used to measure the purity of substances in various devices. For the HLM system, they mostly measure the purity of Helium to detect any contaminations.
+### Description
 
-The pressure sensor class has a position type of 1. It also has a display priority of 3.
+The Contamination object class is for contamination sensors. These are sensors used to measure the purity of substances in various devices. For the HLM system, they mostly measure the purity of Helium to detect contamination.
+
+| Position type  | Display priority |
+| ------------- | ------------- |
+| 1 | 3 |
 
 ### Measurements
 
@@ -12,4 +16,4 @@ The pressure sensor class has a position type of 1. It also has a display priori
 
 ## Contamination object types
 
-By default, the Contamination object class has one object type, called Contamination default.
+By default, the Contamination object class has one object type, called **Contamination default**.
