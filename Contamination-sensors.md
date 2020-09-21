@@ -1,6 +1,6 @@
 > [Wiki](Home) > [Indicators](Indicators) > [Contamination sensors](Contamination-sensors)
 
-### Description
+## Description
 
 The Contamination object class is for contamination sensors. These are sensors used to measure the purity of substances in various devices. For the HLM system, they mostly measure the purity of Helium to detect contamination.
 
