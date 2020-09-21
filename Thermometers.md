@@ -2,7 +2,7 @@
 
 Thermometers are sensors used to measure temperature in various places or devices.
 
-The pressure sensor class has a position type of 1.
+The pressure sensor class has a **position type** of 1.
 
 ### Measurements
 
@@ -12,4 +12,4 @@ The pressure sensor class has a position type of 1.
 
 ## Thermometer object types
 
-By default, the Thermometer object class has one object type, called Thermometer default.
+By default, the Thermometer object class has one object type, called **Thermometer default**.
