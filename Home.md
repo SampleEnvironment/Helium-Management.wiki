@@ -141,7 +141,7 @@ Another reason you want to have a calibration for helium vessels is that they do
 | OT_ID  | ID of type | 24-bit Integer | Yes | It is the primary key. | 
 | OT_OBJECTCLASS_ID  | ID of the class of this type | 24-bit Integer | Yes | It is a foreign key to the GAM_OBJECTCLASS table. |
 | OT_NAME | Name of this type | String, up to 50 bytes in size | Yes |
-| OT_OUTOFOPERATION | For things you will not use, you can not delete things from the database? | 0 or 1, o for not out of operation, 1 for out of operation, should not tolerate null | No |
+| OT_OUTOFOPERATION | ? | 0 or 1, o for not out of operation, 1 for out of operation, should not tolerate null | No |
 | OT_VOLUME | Volume of objects of this type | Number with a precision of 10 digits, and a scale of 4 | No |
 | OT_SUBSTANCE | Substance stored or used by objects of this type | String, up to 20 bytes in size | No |
 | OT_COMMENT | Comment regarding this object type | String, up to 1000 bytes in size | No |
@@ -191,7 +191,7 @@ Between the `GAM_OBJECT` and `GAM_DISPLAYFORMAT` tables there are 5 optional man
 | OB_ID | ID of object  | 24-bit Integer | Yes | It is the primary key. It is automatically incremented, no need to set it manually. | 
 | OB_OBJECTTYPE_ID  | ID of the type of this object  | 24-bit Integer | Yes | It is a foreign key to the GAM_OBJECTTYPE table | 
 | OB_NAME | Name of object  | String, up to 50 bytes in size | Yes | 
-| OB_ADDRESS | The [XBee Address](https://learn.sparkfun.com/tutorials/exploring-xbees-and-xctu/configuring-networks#:~:text=Each%20XBee%20in%20a%20network,XBee%20can%20send%20data%20to.) (or IP for LAN Gascount. Mod.)  | String, up to 20 bytes in size | No |
+| OB_ADDRESS | The XBee Address (or IP for LAN Gascount. Mod.)  | String, up to 20 bytes in size | No |
 | OB_COMMENT | Comments regarding this object  | String, up to 1000 bytes in size | No |
 | OB_POSINFORMATION | Physical position of the device | String, up to 1000 bytes in size | No | `e.g. "Cryogenic Lab Upstairs"`
 | OB_STATUS | ? | Integer from 0 to 255 | No | **Is this related to what measurements it sent to the base stations?**
@@ -297,13 +297,13 @@ Between the `GAM_DISPLAYFORMAT` and `GAM_OBJECT` tables there are 5 optional one
 
 | Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
 | ------------- | ------------- | ------------- | ------------- |------------- |
-| DF_ID  | ID of display format  | Number ? | Yes | It is the primary key. | 
+| DF_ID  | ID of display format  | Number | Yes | It is the primary key. | 
 | DF_UPPERLIMIT | The maximum possible value of the measurement | Decimal number, with a precision of 10 and a scale of 4 | No |
 | DF_LOWERLIMIT | The minimum possible value of the measurement | Decimal number, with a precision of 10 and a scale of 4 | No |
 | DF_ALARMHIGH | The percentage corresponding to a value that, if the measurement is greater, means an alarm will be triggered | Decimal number, with a precision of 10 and a scale of 4 | No |
 | DF_ALARMLOW | The percentage corresponding to a value that, if the measurement is smaller, means an alarm will be triggered | Decimal number, with a precision of 10 and a scale of 4 | No |
-| DF_RATETYPE | The type of rate used for calculating flow rate | Integer from 0 to 9 ? | No | Rate type can be per second, per hour, etc. It is only used for gas counters. The value is 0 for no rate, 1 for per second, 2 for per minute, 3 for per hour, 4 for per day, 5 for per month (30.5 days) and 6 for per year.
-| DF_DECIMALPLACES | How many decimal places are displayed for the corresponding measurement | Integer from 0 to 9 ? | No |
+| DF_RATETYPE | The type of rate used for calculating flow rate | Integer from 0 to 9 | No | Rate type can be per second, per hour, etc. It is only used for gas counters. The value is 0 for no rate, 1 for per second, 2 for per minute, 3 for per hour, 4 for per day, 5 for per month (30.5 days) and 6 for per year.
+| DF_DECIMALPLACES | How many decimal places are displayed for the corresponding measurement | Integer from 0 to 9 | No |
 
 ## Object Relationships
 
@@ -341,7 +341,7 @@ There are two many to one relationships between this table and the `GAM_OBJECT` 
 | Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
 | ------------- | ------------- | ------------- | ------------- |------------- |
 | OR_ID  | ID of relationship  | 32-bit Integer | Yes | It is the primary key. It is automatically incremented, no need to set it manually. | 
-| OR_PRIMARY| Says whether the relationship is a primary relationship. | Integer from 0 to 9 | No | Only used for relationships between coordinators and positions. It is 1 for a primary relationship, and NULL otherwise. |
+| OR_PRIMARY| Whether the relationship is a primary relationship. | Integer from 0 to 9 | No | Only used for relationships between coordinators and positions. It is 1 for a primary relationship, and NULL otherwise. |
 | OR_OBJECT_ID  | ID of one of the objects in the relationship | 24-bit integer | Yes | It is a foreign key to the primary key of the GAM_OBJECT table. |
 | OR_OBJECT_ID_ASSIGNED  | ID of the other objects in the relationship | 24-bit integer | Yes | It is a foreign key to the primary key of the GAM_OBJECT table. |
 | OR_DATE_ASSIGNMENT | Date this relationship was created | String showing date in YYYY-MM-DD hh:mm:ss format | Yes |
@@ -382,7 +382,7 @@ There is a one to many relationship between the `GAM_IMAGE` and `GAM_COORDINATE`
 | Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
 | ------------- | ------------- | ------------- | ------------- |------------- |
 | IMG_ID  | ID of image | 24-bit Integer | Yes | It is the primary key. It is automatically incremented, no need to set it manually. | 
-| IMG_BLOB | I assume this is the image for the network ? | Byte string up to 65,638 bytes in size | No | Represents the actual image file of the floor plan |
+| IMG_BLOB | ? | Byte string up to 65,638 bytes in size | No | Represents the actual image file of the floor plan | I assume this is the image for the network ?
 | IMG_NAME | Name of this floor plan | String, up to 50 bytes in size | Yes |
 | IMG_COMMENT | Comments regarding this floor plan | String, up to 1000 bytes in size | Yes |
 | IMG_DIAMETER | ? | 32-bit Integer | No |
