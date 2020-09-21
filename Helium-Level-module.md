@@ -1,8 +1,10 @@
 > [Wiki](Home) > [Measurement devices](Measurement-devices) > [Helium Level module](Helium-Level-module)
 
+## Description
+
 The Helium Level module class is a generic class for all readout modules used for any third party level meter. These modules are the communications devices that are used to transmit the data from the devices such as the cryostats to the HLM server through the base stations.
 
-The Helium Level module class has a position type of 2.
+The Helium Level module class has a **position type** of 2.
 
 ### Comments
 
@@ -20,7 +22,7 @@ Helium content is measured in liquid litres (meaning amount of Helium gas equiva
 
 ## Helium Level Module object types
 
-By default, the Helium Level MODULE object class has two object types, ILM module default and Software Level Device.
+By default, the Helium Level MODULE object class has two object types, **ILM module default** and **Software Level Device**.
 
 ### ILM Module Default
 
@@ -28,7 +30,7 @@ By default, the Helium Level MODULE object class has two object types, ILM modul
 The ILM module default type is the default type used for the communications devices that are used to transmit the data from the cryostats to the HLM server through the base stations. The modules are connected to the cryostat through a wired connection and communicate with the base stations wirelessly.
 
 
-This is an example of an ILM module:
+_Example of an ILM module:_
 
 ![ilm](ilm.PNG)
 
