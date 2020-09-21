@@ -141,7 +141,7 @@ Another reason you want to have a calibration for helium vessels is that they do
 | OT_ID  | ID of type | 24-bit Integer | Yes | It is the primary key. | 
 | OT_OBJECTCLASS_ID  | ID of the class of this type | 24-bit Integer | Yes | It is a foreign key to the GAM_OBJECTCLASS table. |
 | OT_NAME | Name of this type | String, up to 50 bytes in size | Yes |
-| OT_OUTOFOPERATION | ? | 0 or 1, o for not out of operation, 1 for out of operation, should not tolerate null | No |
+| OT_OUTOFOPERATION | ? | 0 or 1, 1 for out of operation, should not tolerate null | No |
 | OT_VOLUME | Volume of objects of this type | Number with a precision of 10 digits, and a scale of 4 | No |
 | OT_SUBSTANCE | Substance stored or used by objects of this type | String, up to 20 bytes in size | No |
 | OT_COMMENT | Comment regarding this object type | String, up to 1000 bytes in size | No |
