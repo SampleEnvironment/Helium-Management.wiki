@@ -40,7 +40,7 @@ The latest version of the database is written in MySQL and runs under MySQL vers
 
 The main table in the database is the `GAM_OBJECT` table. This table represents an object, which is an individual piece of equipment used for helium management: an individual level meter, an individual cryostat, and so on.
 
-**Objects are classified** into **object types**, which are themselves classified into **object classes**, which are classified into **functions**. There are many attributes in the `GAM_OBJECT` table, and many have their exact meaning determined by the class the object belongs to. 
+Objects are classified into **object types**, which are themselves classified into **object classes**, which are classified into **functions**. There are many attributes in the `GAM_OBJECT` table, and many have their exact meaning determined by the class the object belongs to. 
 
 For each object, the database can store measurements whose meaning is again defined by the object class. Each object can have its own display format, which specifies the levels at which alarms are activated for the values in the measurements.
 
@@ -108,12 +108,12 @@ The web client made at the HZB displays floor plans of a facility, with various 
 | OC_ICON60 | File path to the icon for representing the device when it is at 60% capacity. | String, up to 500 bytes in size | No |
 | OC_ICON80 | File path to the icon for representing the device when it is at 80% capacity. | String, up to 500 bytes in size | No |
 | OC_ICON_ALARM | File path to the icon for representing the device in an alarm state | String, up to 500 bytes in size | No |
-| OC_DSPLAYPRIORITY | Determines if objects of this class are prioritised when multiple objects are in the same position on a floor plan in the web client | Integer from 0 to 9 | No | Value is 1 for the highest priority, 2 for less priority, 3 for even less priority, and 0 for when the object is not prioritised. |
-| OC_DF_ID_1 | ID of the first display format of this class. | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
-| OC_DF_ID_2 | ID of the second display format of this class. | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
-| OC_DF_ID_3| ID of the third display format of this class. | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
-| OC_DF_ID_4 | ID of the fourth display format of this class. | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
-| OC_DF_ID_5 | ID of the fifth display format of this class. | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. | 
+| OC_DISPLAYPRIORITY | Determines if objects of this class are prioritised when multiple objects are in the same position on a floor plan in the web client | Integer from 0 to 9 | No | Value is 1 for high priority, 2 for medium priority, 3 for low priority, and 0 for when the object is not prioritised. |
+| OC_DF_ID_1 | ID of the first display format of this class. | 24-bit Integer | No | It is a foreign key to the GAM_DISPLAYFORMAT table. |
+| OC_DF_ID_2 | ID of the second display format of this class. | 24-bit Integer | No | It is a foreign key to the GAM_DISPLAYFORMAT table. |
+| OC_DF_ID_3 | ID of the third display format of this class. | 24-bit Integer | No | It is a foreign key to the GAM_DISPLAYFORMAT table. |
+| OC_DF_ID_4 | ID of the fourth display format of this class. | 24-bit Integer | No | It is a foreign key to the GAM_DISPLAYFORMAT table. |
+| OC_DF_ID_5 | ID of the fifth display format of this class. | 24-bit Integer | No | It is a foreign key to the GAM_DISPLAYFORMAT table. | 
 
 ## Object types
 
@@ -139,7 +139,7 @@ Another reason you want to have a calibration for helium vessels is that they do
 | Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
 | ------------- | ------------- | ------------- | ------------- |------------- |
 | OT_ID  | ID of type | 24-bit Integer | Yes | It is the primary key. | 
-| OT_OBJECTCLASS_ID  | ID of the class of this type | 24-bit Integer | Yes | It is a foreign key to the primary key of the GAM_OBJECTCLASS table. |
+| OT_OBJECTCLASS_ID  | ID of the class of this type | 24-bit Integer | Yes | It is a foreign key to the GAM_OBJECTCLASS table. |
 | OT_NAME | Name of this type | String, up to 50 bytes in size | Yes |
 | OT_OUTOFOPERATION | For things you will not use, you can not delete things from the database? | 0 or 1, o for not out of operation, 1 for out of operation, should not tolerate null | No |
 | OT_VOLUME | Volume of objects of this type | Number with a precision of 10 digits, and a scale of 4 | No |
@@ -147,20 +147,20 @@ Another reason you want to have a calibration for helium vessels is that they do
 | OT_COMMENT | Comment regarding this object type | String, up to 1000 bytes in size | No |
 | OT_PRODUCER | The manufacturer of this type of device | String, up to 200 bytes in size | No |
 | OT_MODEL | The model of this type of device | String, up to 200 bytes in size | No |
-| OT_INTERNAL_TCOMP | For gas counters, which have internal temperature compensation | Integer from 0 to 9 | No | `GasCounter`
+| OT_INTERNAL_TCOMP | For gas counters, which have internal temperature compensation | Integer from 0 to 9 | No | For `GasCounter`
 | OT_TEMP_NORM | Temp normal, know which temp this is compensating, for gas counters | Number with a precision of 10 digits, and a scale of 4 | No | `GasCounter`
-| OT_INTERNAL_PCOMP | For gas counters, which have internal pressure compensation | Integer from 0 to 9 | No | `GasCounter`
-| OT_PRESS_NORM | Pressure normal, know which pressure this is compensating, for gas counters | Number with a precision of 10 digits, and a scale of 4 | No | `GasCounter`
-| OT_STEP | Incremental step meant for gas counters, gas counters operate in steps | Number with a precision of 6 digits, and a scale of 4 | No | `GasCounter`
+| OT_INTERNAL_PCOMP | For gas counters, which have internal pressure compensation | Integer from 0 to 9 | No | For `GasCounter`
+| OT_PRESS_NORM | Pressure normal, know which pressure this is compensating, for gas counters | Number with a precision of 10 digits, and a scale of 4 | No | For `GasCounter`
+| OT_STEP | Incremental step meant for gas counters, gas counters operate in steps | Number with a precision of 6 digits, and a scale of 4 | No | For `GasCounter`
 | OT_CALIB_NPOINTS | The number of calibration points on the defining the calibration function | 24-bit Integer | No |
 | OT_CALIB_X | A string representing the array of coordinates on the x axis of each calibration point | String, up to 1000 bytes in size | No |
 | OT_CALIB_Y | A string representing the array of coordinates on the y axis of each calibration point | String, up to 1000 bytes in size | No |
 | OT_CALIB_NAME | Name you give to your calibration | String, up to 200 bytes in size | No |
-| OT_DF_ID_1 | ID of the first display format of this type. | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
-| OT_DF_ID_2 | ID of the second display format of this type. | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
-| OT_DF_ID_3| ID of the third display format of this type. | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
-| OT_DF_ID_4 | ID of the fourth display format of this type. | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
-| OT_DF_ID_5 | ID of the fifth display format of this type. | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. | 
+| OT_DF_ID_1 | ID of the first display format of this type. | 24-bit Integer | No | It is a foreign key to the GAM_DISPLAYFORMAT table. |
+| OT_DF_ID_2 | ID of the second display format of this type. | 24-bit Integer | No | It is a foreign key to the GAM_DISPLAYFORMAT table. |
+| OT_DF_ID_3| ID of the third display format of this type. | 24-bit Integer | No | It is a foreign key to the GAM_DISPLAYFORMAT table. |
+| OT_DF_ID_4 | ID of the fourth display format of this type. | 24-bit Integer | No | It is a foreign key to the GAM_DISPLAYFORMAT table. |
+| OT_DF_ID_5 | ID of the fifth display format of this type. | 24-bit Integer | No | It is a foreign key to the GAM_DISPLAYFORMAT table. | 
 
 ## Objects
 
@@ -189,42 +189,42 @@ Between the `GAM_OBJECT` and `GAM_DISPLAYFORMAT` tables there are 5 optional man
 | Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
 | ------------- | ------------- | ------------- | ------------- |------------- |
 | OB_ID | ID of object  | 24-bit Integer | Yes | It is the primary key. It is automatically incremented, no need to set it manually. | 
-| OB_OBJECTTYPE_ID  | ID of the type of this object  | 24-bit Integer | Yes | It is a foreign key to the primary key of the GAM_OBJECTTYPE table | 
+| OB_OBJECTTYPE_ID  | ID of the type of this object  | 24-bit Integer | Yes | It is a foreign key to the GAM_OBJECTTYPE table | 
 | OB_NAME | Name of object  | String, up to 50 bytes in size | Yes | 
 | OB_ADDRESS | The [XBee Address](https://learn.sparkfun.com/tutorials/exploring-xbees-and-xctu/configuring-networks#:~:text=Each%20XBee%20in%20a%20network,XBee%20can%20send%20data%20to.) (or IP for LAN Gascount. Mod.)  | String, up to 20 bytes in size | No |
 | OB_COMMENT | Comments regarding this object  | String, up to 1000 bytes in size | No |
-| OB_POSINFORMATION | Physical position of the device` | String, up to 1000 bytes in size | No | `e.g. "Cryogenic Lab Upstairs"
-| OB_STATUS | Is this related to what measurements it sent to the base stations? | Integer from 0 to 255 | No |
-| OB_LASTTIMEACTIVE | Last time this device was active | String showing date in YYYY-MM-DD hh:mm:ss format | No | Active = sent a measurement?
-| OB_ACTIVE | Whether the device is active | Integer from 0 to 9 | No | `Vessel: is on campus/booked-in`
+| OB_POSINFORMATION | Physical position of the device | String, up to 1000 bytes in size | No | `e.g. "Cryogenic Lab Upstairs"`
+| OB_STATUS | ? | Integer from 0 to 255 | No | **Is this related to what measurements it sent to the base stations?**
+| OB_LASTTIMEACTIVE | Last time this device was active | String showing date in YYYY-MM-DD hh:mm:ss format | No | **Active = sent a measurement?**
+| OB_ACTIVE | Whether the device is active | Integer from 0 to 9 | No | `Vessel`: is on campus/booked-in
 | OB_IP | The IP address of the device | String, up to 20 bytes in size | No |
 | OB_VOLUME | Vessel Type litre volume | Decimal number, with a precision of 10 and a scale of 4 | No |
 | OB_VALUE | ? | Decimal number, with a precision of 10 and a scale of 4 | No |
-| OB_MINVALUE | Device type-specific minimum value | Decimal number, with a precision of 10 and a scale of 4 | No | `vessel resistance (ohm)`, `levelmeter battery voltage (volt)` 
-| OB_MAXVALUE | Device type-specific maximum value | Decimal number, with a precision of 10 and a scale of 4 | No | `vessel resistance (ohm)`, `levelmeter battery voltage (volt)`
+| OB_MINVALUE | Device type-specific minimum value | Decimal number, with a precision of 10 and a scale of 4 | No | `Vessel resistance (ohm)`, `Level Meter battery voltage (volt)` 
+| OB_MAXVALUE | Device type-specific maximum value | Decimal number, with a precision of 10 and a scale of 4 | No | `Vessel resistance (ohm)`, `Level Meter battery voltage (volt)`
 | OB_CRITVALUE | Device Critical value | Decimal number, with a precision of 10 and a scale of 4 | No | `Vessel AutoFill Min. Level %`, `Level Meter Critical Battery Capacity %`
-| OB_COMPORT | Device COM Port | String, up to 10 bytes in size | No | Coordinators use this
+| OB_COMPORT | Device COM Port | String, up to 10 bytes in size | No | For `Coordinator`
 | OB_TARE | Tare/unladen weight of the vessel in kg | Decimal number, with a precision of 7 and a scale of 3 | No |
-| OB_ENABLED1 | Device type specific setting #1 (see notes) | Integer, from 0 to 9 | No | `ILM Module, Software Level Device: Channel 1`, `Position: "Display on floorplan for drag&drop"`
-| OB_SUBSTANCE1 | Device substance #1 (see notes) | String, up to 20 bytes in size | No | `ILM Module, Software Level Device: Channel 1 Gas`
-| OB_SPAN1 | Device type specific span #1 (see notes) | Decimal number, with a precision of 10 and a scale of 4 | No | `ILM Module: Channel 1 Span`
-| OB_ZERO1 | Device type specific zero #1 (see notes) | Decimal number, with a precision of 10 and a scale of 4 | No | `ILM Module: Channel 1 Zero`
-| OB_ENABLED2 | Device type specific setting #2 (see notes) | Integer, from 0 to 9 | No | `ILM Module, Software Level Device: Channel 2`, `Vessel: "Level Meter Properties are valid"`, `Position: "Include in levelmeter position list"`
-| OB_SUBSTANCE2 | Device substance #2 (see notes) | String, up to 20 bytes in size | No | `ILM Module, Software Level Device: Channel 2 Gas`
-| OB_SPAN2 | Device specific span #2 (see notes) | Decimal number, with a precision of 10 and a scale of 4 | No | `ILM Module: Channel 2 Span`
-| OB_ZERO2 | Device specific zero #2 (see notes) | Decimal number, with a precision of 10 and a scale of 4 | No | `ILM Module: Channel 2 Zero`
-| OB_ENABLED3 | Device type specific setting #3 (see notes) | Integer, from 0 to 9 | No | `ILM Module, Software Level Device: Channel 3`, `Vessel: "Display reversed"`
-| OB_SUBSTANCE3 | Device substance #3 (see notes) | String, up to 20 bytes in size | No | `ILM Module, Software Level Device: Channel 3 Gas`
-| OB_SPAN3 | Device specific span #3 (see notes) | Decimal number, with a precision of 10 and a scale of 4 | No | `ILM Module: Channel 3 Span`
-| OB_ZERO3 | Device specific zero #3 (see notes) | Decimal number, with a precision of 10 and a scale of 4 | No | `ILM Module: Channel 3 Zero`
-| OB_SHORTINTERVAL | Vessel short interval in seconds | 32-bit Integer | No | `Vessel: Minimum 30 seconds, Maximum 10 minutes`
-| OB_LONGINTERVAL | Vessel long interval in minutes | 32-bit Integer | No | `Vessel: Minimum 10 minutes, Maximum 24 hours`
-| OB_QUENCHTIME | Vessel quench time in milliseconds | 32-bit Integer | No |
-| OB_QUENCHCURRENT | Vessel quench current in milliamperes (mA) | 32-bit Integer | No |
-| OB_WAITTIME | Vessel wait time in milliseconds | 32-bit Integer | No |
-| OB_MEASCURRENT | Vessel measurement current in milliamperes (mA) | 32-bit Integer | No |
-| OB_ADCLOOP | Vessel number of cycles (ADC loop) | 32-bit Integer | No |
-| OB_FILLTIMEOUT | Vessel fill timeout in minutes | 32-bit Integer | No |
+| OB_ENABLED1 | Object class-specific setting #1 (see notes) | Integer, from 0 to 9 | No | `ILM Module, Software Level Device`: Channel 1 on/off,<br> `Position`: "Display on floorplan for drag&drop"
+| OB_SUBSTANCE1 | Object substance #1 (see notes) | String, up to 20 bytes in size | No | `ILM Module, Software Level Device`: Channel 1 Gas
+| OB_SPAN1 | Object class-specific span #1 (see notes) | Decimal number, with a precision of 10 and a scale of 4 | No | `ILM Module`: Channel 1 Span
+| OB_ZERO1 | Object class-specific zero #1 (see notes) | Decimal number, with a precision of 10 and a scale of 4 | No | `ILM Module`: Channel 1 Zero
+| OB_ENABLED2 | Object class-specific setting #2 (see notes) | Integer, from 0 to 9 | No | `ILM Module, Software Level Device`: Channel 2 on/off,<br> `Vessel`: "Level Meter Properties are valid",<br> `Position`: "Include in levelmeter position list"
+| OB_SUBSTANCE2 | Object substance #2 (see notes) | String, up to 20 bytes in size | No | `ILM Module, Software Level Device`: Channel 2 Gas
+| OB_SPAN2 | Object class-specific span #2 (see notes) | Decimal number, with a precision of 10 and a scale of 4 | No | `ILM Module`: Channel 2 Span
+| OB_ZERO2 | Object class-specific zero #2 (see notes) | Decimal number, with a precision of 10 and a scale of 4 | No | `ILM Module`: Channel 2 Zero
+| OB_ENABLED3 | Object class-specific setting #3 (see notes) | Integer, from 0 to 9 | No | `ILM Module, Software Level Device`: Channel 3 on/off, <br> `Vessel`: "Display reversed"
+| OB_SUBSTANCE3 | Object substance #3 (see notes) | String, up to 20 bytes in size | No | `ILM Module, Software Level Device`: Channel 3 Gas
+| OB_SPAN3 | Object class-specific span #3 (see notes) | Decimal number, with a precision of 10 and a scale of 4 | No | `ILM Module`: Channel 3 Span
+| OB_ZERO3 | Object class-specific zero #3 (see notes) | Decimal number, with a precision of 10 and a scale of 4 | No | `ILM Module`: Channel 3 Zero
+| OB_SHORTINTERVAL | Vessel short interval in seconds | 32-bit Integer | No | `Vessel`: Minimum 30 seconds, Maximum 10 minutes
+| OB_LONGINTERVAL | Vessel long interval in minutes | 32-bit Integer | No | `Vessel`: Minimum 10 minutes, Maximum 24 hours
+| OB_QUENCHTIME | Vessel quench time in milliseconds | 32-bit Integer | No | For `Vessel`
+| OB_QUENCHCURRENT | Vessel quench current in milliamperes (mA) | 32-bit Integer | No | For `Vessel`
+| OB_WAITTIME | Vessel wait time in milliseconds | 32-bit Integer | No | For `Vessel`
+| OB_MEASCURRENT | Vessel measurement current in milliamperes (mA) | 32-bit Integer | No | For `Vessel`
+| OB_ADCLOOP | Vessel number of cycles (ADC loop) | 32-bit Integer | No | For `Vessel`
+| OB_FILLTIMEOUT | Vessel fill timeout in minutes | 32-bit Integer | No | For `Vessel`
 | OB_CELLCOUNT | ? | Integer from 0 to 9 | No |
 | OB_INSTALLED | Date this device was created | String showing date in YYYY-MM-DD hh:mm:ss format | No |
 | OB_SERNO | Serial number of this device | String, up to 50 bytes in size | No |
@@ -235,7 +235,7 @@ Between the `GAM_OBJECT` and `GAM_DISPLAYFORMAT` tables there are 5 optional man
 | OB_SEND_DELTA_P | ? | Integer with up to 4 digits | No |
 | OB_DISPLAYGROUP_ID  | ID of the display group this object belongs to | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYGROUP table | 
 | OB_NW_ID  | ID of the network this object is on | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_NETWORK table | 
-| OB_ALIASNAME  | Object alias name | String, up to 10 bytes in size| No | For `GasCounter, Position, ...?`
+| OB_ALIASNAME  | Object alias name | String, up to 10 bytes in size| No | For `GasCounter`, `Position`, ...?
 | OB_DF_ID_1 | ID of the first display format of this object. | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
 | OB_DF_ID_2 | ID of the second display format of this object. | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
 | OB_DF_ID_3| ID of the third display format of this object. | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
