@@ -28,3 +28,23 @@ Helium content is measured in liquid litres (meaning amount of Helium gas equiva
 ## Level Meter object types
 
 By default, the Level Meter object class has one object type, called **Level meter default**.
+
+## Level meter object attributes
+
+| Attribute  | Type | Note |
+| ------------- | ------------- | ------------- |
+| OB_ID | Integer | 
+| OB_OBJECTTYPEID | Integer | 13 |
+| OB_NAME | String
+| OB_ADDRESS | String | XBee address
+| OB_COMMENT | String
+| OB_POSINFORMATION | String
+| OB_STATUS | Integer | currently not used?
+| OB_LASTTIMEACTIVE | TDateTime
+| OB_OUTOFOPERATION | boolean
+| OB_ACTIVE | boolean
+| OB_MINVALUE | double | battery in Volt
+| OB_MAXVALUE | double | battery in Volt
+| OB_CRITVALUE | double | battery in %
+| OB_INSTALLED | TDateTime
+| OB_SERNO | String
