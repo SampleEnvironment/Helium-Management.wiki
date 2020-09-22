@@ -24,3 +24,21 @@ No measurements types are defined for the Coordinator class.
 ## Coordinator object types
 
 For the same reason the coordinator function has only one class, the Coordinator object class only has one object type, called **Coordinator default**.
+
+## Coordinator object attributes
+
+| Attribute | Type | Note|
+|-|-|-|
+| OB_ID | integer
+| OB_OBJECTTYPE_ID | integer 
+| OB_NAME | string
+|OB_ADDRESS|string|XBee address
+|OB_COMMENT|string
+|OB_POSINFORMATION | string | displayed in HeliumManagement List
+|OB_LASTTIMEACTIVE| TDateTime
+|OB_OUTOFOPERATION|boolean
+|OB_ACTIVE| boolean
+|OB_IP|string|IP of Xport (Lantronix)
+|OB_COMPORT|string|com-port mapped to IP (Lantronix)
+|OB_INSTALLED|TDateTime
+|OB_SERNO|String
