@@ -34,7 +34,7 @@ By default, the Level Meter object class has one object type, called **Level met
 | Attribute  | Type | Note |
 | ------------- | ------------- | ------------- |
 | OB_ID | Integer | 
-| OB_OBJECTTYPEID | Integer | 13 |
+| OB_OBJECTTYPE_ID | Integer | 13 |
 | OB_NAME | String
 | OB_ADDRESS | String | XBee address
 | OB_COMMENT | String
