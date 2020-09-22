@@ -202,13 +202,13 @@ Between the `GAM_OBJECT` and `GAM_DISPLAYFORMAT` tables there are 5 optional man
 | OB_VALUE | ? | Decimal number, with a precision of 10 and a scale of 4 | No |
 | OB_MINVALUE | Device type-specific minimum value | Decimal number, with a precision of 10 and a scale of 4 | No | `Vessel resistance (ohm)`, `Level Meter battery voltage (volt)` 
 | OB_MAXVALUE | Device type-specific maximum value | Decimal number, with a precision of 10 and a scale of 4 | No | `Vessel resistance (ohm)`, `Level Meter battery voltage (volt)`
-| OB_CRITVALUE | Device Critical value | Decimal number, with a precision of 10 and a scale of 4 | No | `Vessel AutoFill Min. Level %`, `Level Meter Critical Battery Capacity %`
+| OB_CRITVALUE | Device Critical value | Decimal number, with a precision of 10 and a scale of 4 | No | `Vessel Min. Level % required for Autofill`, `Level Meter Critical Battery Capacity %`
 | OB_COMPORT | Device COM Port | String, up to 10 bytes in size | No | For `Coordinator`
 | OB_TARE | Tare/unladen weight of the vessel in kg | Decimal number, with a precision of 7 and a scale of 3 | No |
 | OB_ENABLED1 | Object class-specific setting #1 (see notes) | Integer, from 0 to 9 | No | `ILM Module, Software Level Device`: Channel 1 on/off,<br> `Position`: "Display on floorplan for drag&drop"
 | OB_SUBSTANCE1 | Object substance #1 (see notes) | String, up to 20 bytes in size | No | `ILM Module, Software Level Device`: Channel 1 Gas
-| OB_SPAN1 | Object class-specific span #1 (see notes) | Decimal number, with a precision of 10 and a scale of 4 | No | `ILM Module`: Channel 1 Span
-| OB_ZERO1 | Object class-specific zero #1 (see notes) | Decimal number, with a precision of 10 and a scale of 4 | No | `ILM Module`: Channel 1 Zero
+| OB_SPAN1 | Object class-specific span #1 (see notes) | Decimal number, with a precision of 10 and a scale of 4 | No | `ILM Module`: Channel 1 Span, <br>`Vessel`: analog pressure sensor
+| OB_ZERO1 | Object class-specific zero #1 (see notes) | Decimal number, with a precision of 10 and a scale of 4 | No | `ILM Module`: Channel 1 Zero, <br>`Vessel`: analog pressure sensor
 | OB_ENABLED2 | Object class-specific setting #2 (see notes) | Integer, from 0 to 9 | No | `ILM Module, Software Level Device`: Channel 2 on/off,<br> `Vessel`: "Level Meter Properties are valid",<br> `Position`: "Include in levelmeter position list"
 | OB_SUBSTANCE2 | Object substance #2 (see notes) | String, up to 20 bytes in size | No | `ILM Module, Software Level Device`: Channel 2 Gas
 | OB_SPAN2 | Object class-specific span #2 (see notes) | Decimal number, with a precision of 10 and a scale of 4 | No | `ILM Module`: Channel 2 Span
@@ -217,13 +217,13 @@ Between the `GAM_OBJECT` and `GAM_DISPLAYFORMAT` tables there are 5 optional man
 | OB_SUBSTANCE3 | Object substance #3 (see notes) | String, up to 20 bytes in size | No | `ILM Module, Software Level Device`: Channel 3 Gas
 | OB_SPAN3 | Object class-specific span #3 (see notes) | Decimal number, with a precision of 10 and a scale of 4 | No | `ILM Module`: Channel 3 Span
 | OB_ZERO3 | Object class-specific zero #3 (see notes) | Decimal number, with a precision of 10 and a scale of 4 | No | `ILM Module`: Channel 3 Zero
-| OB_SHORTINTERVAL | Vessel short interval in seconds | 32-bit Integer | No | `Vessel`: Minimum 30 seconds, Maximum 10 minutes
-| OB_LONGINTERVAL | Vessel long interval in minutes | 32-bit Integer | No | `Vessel`: Minimum 10 minutes, Maximum 24 hours
+| OB_SHORTINTERVAL | Vessel short measurement interval in seconds (filling) | 32-bit Integer | No | `Vessel`: Minimum 30 seconds, Maximum 10 minutes
+| OB_LONGINTERVAL | Vessel long measurement interval in minutes (normal) | 32-bit Integer | No | `Vessel`: Minimum 10 minutes, Maximum 24 hours
 | OB_QUENCHTIME | Vessel quench time in milliseconds | 32-bit Integer | No | For `Vessel`
 | OB_QUENCHCURRENT | Vessel quench current in milliamperes (mA) | 32-bit Integer | No | For `Vessel`
 | OB_WAITTIME | Vessel wait time in milliseconds | 32-bit Integer | No | For `Vessel`
 | OB_MEASCURRENT | Vessel measurement current in milliamperes (mA) | 32-bit Integer | No | For `Vessel`
-| OB_ADCLOOP | Vessel number of cycles (ADC loop) | 32-bit Integer | No | For `Vessel`
+| OB_ADCLOOP | Vessel number of cycles for integrations | 32-bit Integer | No | For `Vessel` 40 is ok
 | OB_FILLTIMEOUT | Vessel fill timeout in minutes | 32-bit Integer | No | For `Vessel`
 | OB_CELLCOUNT | ? | Integer from 0 to 9 | No |
 | OB_INSTALLED | Date this device was created | String showing date in YYYY-MM-DD hh:mm:ss format | No |
