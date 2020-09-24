@@ -30,3 +30,7 @@ They both have an `OT_VOLUME` value of 0.
 |Gas	|He
 |Span|	Start with 0.1, if the current level is known, or once a level is known, calculate what the Span should be using the following equation: displayed value = (Span x read value) + Zero
 |Zero	|Generally leave at 0, this is the 0 point to provide an offset to the equation detailed alongside Span
+
+Check the list of categories, if you need a category that is not listed there are various options, creating a new category should work, although to access for later additions may need to close the screen, if not the whole HeliumManagement software to see it added to the list. If this does not work they need to be added manually to the database.
+Save when all information is correct for a cryostat.
+
