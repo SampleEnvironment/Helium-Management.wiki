@@ -31,14 +31,14 @@ For the same reason the coordinator function has only one class, the Coordinator
 |-|-|-|
 | OB_ID | integer
 | OB_OBJECTTYPE_ID | integer 
-| OB_NAME | string
-|OB_ADDRESS|string|XBee address
-|OB_COMMENT|string
-|OB_POSINFORMATION | string | displayed in HeliumManagement List
+| OB_NAME | string | The DH Name from the front of the LAN-XBEE box, or other appropriate name
+|OB_ADDRESS|string|XBee address, this is listed on a sticker on the more recent devices
+|OB_COMMENT|string | Whatever notes are deemed necessary
+|OB_POSINFORMATION | string | displayed in HeliumManagement List, this should relate to the physical location of the LAN_XBEE, for example the nearest instrument
 |OB_LASTTIMEACTIVE| TDateTime
 |OB_OUTOFOPERATION|boolean
 |OB_ACTIVE| boolean
-|OB_IP|string|IP of Xport (Lantronix)
-|OB_COMPORT|string|com-port mapped to IP (Lantronix)
+|OB_IP|string| The IP Address for that coordinator – should match the one listed against the given COM Port
+|OB_COMPORT|string| The Com Port associated with the IP address for that coordinator
 |OB_INSTALLED|TDateTime
 |OB_SERNO|String
