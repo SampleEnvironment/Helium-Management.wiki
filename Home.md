@@ -199,7 +199,7 @@ Between the `GAM_OBJECT` and `GAM_DISPLAYFORMAT` tables there are 5 optional man
 | OB_ACTIVE | Whether the device is active | Integer from 0 to 9 | No | `Vessel`: is on campus/booked-in
 | OB_IP | The IP address of the device | String, up to 20 bytes in size | No |
 | OB_VOLUME | Vessel Type litre volume | Decimal number, with a precision of 10 and a scale of 4 | No |
-| OB_VALUE | ? | Decimal number, with a precision of 10 and a scale of 4 | No |
+| OB_VALUE | Value of the object. | Decimal number, with a precision of 10 and a scale of 4 | No |
 | OB_MINVALUE | Device type-specific minimum value | Decimal number, with a precision of 10 and a scale of 4 | No | `Vessel resistance (ohm)`, `Level Meter battery voltage (volt)` 
 | OB_MAXVALUE | Device type-specific maximum value | Decimal number, with a precision of 10 and a scale of 4 | No | `Vessel resistance (ohm)`, `Level Meter battery voltage (volt)`
 | OB_CRITVALUE | Device Critical value | Decimal number, with a precision of 10 and a scale of 4 | No | `Vessel Min. Level % required for Autofill`, `Level Meter Critical Battery Capacity %`
@@ -421,10 +421,10 @@ There is a one to many relationship between the `GAM_IMAGE` and `GAM_COORDINATE`
 | Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
 | ------------- | ------------- | ------------- | ------------- |------------- |
 | IMG_ID  | ID of image | 24-bit Integer | Yes | It is the primary key. It is automatically incremented, no need to set it manually. | 
-| IMG_BLOB | ? | Byte string up to 65,638 bytes in size | No | Represents the actual image file of the floor plan | I assume this is the image for the network ?
+| IMG_BLOB | Represents the actual image file of the floor plan | Byte string up to 65,638 bytes in size | No |
 | IMG_NAME | Name of this floor plan | String, up to 50 bytes in size | Yes |
 | IMG_COMMENT | Comments regarding this floor plan | String, up to 1000 bytes in size | Yes |
-| IMG_DIAMETER | ? | 32-bit Integer | No |
+| IMG_DIAMETER | **To be decided later (2-3 months).** | 32-bit Integer | No |
 | IMG_OUTOFOPERATION | If the image is out of operation, 0 by default. | Integer from 0 to 9 | Yes | You never should clear objects, object types or object classes (or anything else) from the database as old measurements will reference to it. 
 | IMG_NW_ID  | ID of the network the floor plan belongs to | 24-bit Integer | Yes | It is a foreign key to the primary key of the GAM_NETWORK table. |
 
