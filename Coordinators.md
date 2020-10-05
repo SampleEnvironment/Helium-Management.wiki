@@ -16,6 +16,11 @@ Because the coordinator function was made just for the base stations, this funct
 
 The coordinator object class has a **position type** of 1.
 
+| Status | Meaning|
+|-|-|
+|0|inactive|
+|1|open|
+|2|not connected|
 
 ### Measurements
 
