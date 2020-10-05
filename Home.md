@@ -95,7 +95,7 @@ The web client made at the HZB displays floor plans of a facility, with various 
 | OC_ID  | ID of class  | 24-bit Integer | Yes | It is the primary key. | 
 | OC_FUNCTION_ID  | ID of the function of this class | 24-bit Integer | Yes | It is a foreign key to the primary key of the GAM_FUNCTION table. |
 | OC_NAME | Name of this class | String, up to 50 bytes in size | Yes |
-| OC_POSITIONTYPE | Defines how objects are displayed on floor plans | Integer, with 2 digits at most | Yes | Says if  if they are mobile or not, if they can dragged and dropped, and so on. More information to come later.
+| OC_POSITIONTYPE | Defines how objects are displayed on floor plans | Integer, with 2 digits at most | Yes | Meaning of each integer not yet decided, more information to come later.
 | OC_COMMENT | Comments related to this class | String, up to 1000 bytes in size | No |
 | OC_MEASURETYPE1 | What the first value of a measurement represents, and its units of measurement | String, up to 100 bytes in size | No |
 | OC_MEASURETYPE2 | What the second value of a measurement represents, and its units of measurement | String, up to 100 bytes in size | No |
@@ -194,7 +194,7 @@ Between the `GAM_OBJECT` and `GAM_DISPLAYFORMAT` tables there are 5 optional man
 | OB_ADDRESS | The XBee Address (or IP for LAN Gascount. Mod.)  | String, up to 20 bytes in size | No |
 | OB_COMMENT | Comments regarding this object  | String, up to 1000 bytes in size | No |
 | OB_POSINFORMATION | Physical position of the device | String, up to 1000 bytes in size | No | `e.g. "Cryogenic Lab Upstairs"`
-| OB_STATUS | ? | Integer from 0 to 255 | No | **Is this related to what measurements it sent to the base stations?**
+| OB_STATUS | Behaves differently for each object class, see [OB_STATUS](https://github.com/SampleEnvironment/He-Management/wiki#ob_status). | Integer from 0 to 255 | No | _Currently used mainly for gas counter monitors (0, 1, 3).
 | OB_LASTTIMEACTIVE | Last time this device was active | String showing date in YYYY-MM-DD hh:mm:ss format | No | **Active = sent a measurement?**
 | OB_ACTIVE | Whether the device is active | Integer from 0 to 9 | No | `Vessel`: is on campus/booked-in
 | OB_IP | The IP address of the device | String, up to 20 bytes in size | No |
@@ -205,15 +205,15 @@ Between the `GAM_OBJECT` and `GAM_DISPLAYFORMAT` tables there are 5 optional man
 | OB_CRITVALUE | Device Critical value | Decimal number, with a precision of 10 and a scale of 4 | No | `Vessel Min. Level % required for Autofill`, `Level Meter Critical Battery Capacity %`
 | OB_COMPORT | Device COM Port | String, up to 10 bytes in size | No | For `Coordinator`
 | OB_TARE | Tare/unladen weight of the vessel in kg | Decimal number, with a precision of 7 and a scale of 3 | No |
-| OB_ENABLED1 | Object class-specific setting #1 (see notes) | Integer, from 0 to 9 | No | `ILM Module, Software Level Device`: Channel 1 on/off,<br> `Position`: "Display on floorplan for drag&drop"
+| OB_ENABLED1 | Object class-specific setting #1 (see notes) | Integer, from 0 to 9 | No | **ILM Module, Software Level Device**: <br> Channel 1 (on/off)<br><br> **Position**:<br> "Display on floorplan for drag&drop"<br><br>**Gas Counter Module**:<br> Temperature compensation<br><br> **Vessels**:<br> _N/A_
 | OB_SUBSTANCE1 | Object substance #1 (see notes) | String, up to 20 bytes in size | No | `ILM Module, Software Level Device`: Channel 1 Gas
 | OB_SPAN1 | Object class-specific span #1 (see notes) | Decimal number, with a precision of 10 and a scale of 4 | No | `ILM Module`: Channel 1 Span, <br>`Vessel`: analog pressure sensor
 | OB_ZERO1 | Object class-specific zero #1 (see notes) | Decimal number, with a precision of 10 and a scale of 4 | No | `ILM Module`: Channel 1 Zero, <br>`Vessel`: analog pressure sensor
-| OB_ENABLED2 | Object class-specific setting #2 (see notes) | Integer, from 0 to 9 | No | `ILM Module, Software Level Device`: Channel 2 on/off,<br> `Vessel`: "Level Meter Properties are valid",<br> `Position`: "Include in levelmeter position list"
+| OB_ENABLED2 | Object class-specific setting #2 (see notes) | Integer, from 0 to 9 | No | **ILM Module, Software Level Device**:<br> Channel 2 (on/off)<br><br> **Position**:<br> Display level meters - "Include in levelmeter position list"<br><br> **Gas Counter Module**:<br> Pressure compensation<br><br> **Vessel**:<br> "Level Meter Properties are valid"
 | OB_SUBSTANCE2 | Object substance #2 (see notes) | String, up to 20 bytes in size | No | `ILM Module, Software Level Device`: Channel 2 Gas
 | OB_SPAN2 | Object class-specific span #2 (see notes) | Decimal number, with a precision of 10 and a scale of 4 | No | `ILM Module`: Channel 2 Span
 | OB_ZERO2 | Object class-specific zero #2 (see notes) | Decimal number, with a precision of 10 and a scale of 4 | No | `ILM Module`: Channel 2 Zero
-| OB_ENABLED3 | Object class-specific setting #3 (see notes) | Integer, from 0 to 9 | No | `ILM Module, Software Level Device`: Channel 3 on/off, <br> `Vessel`: "Display reversed"
+| OB_ENABLED3 | Object class-specific setting #3 (see notes) | Integer, from 0 to 9 | No | **ILM Module, Software Level Device**:<br> Channel 3 (on/off) <br><br> **Position**:<br> _N/A_<br><br> **Gas Counter Module**:<br> _N/A_<br><br> **Vessel**:<br> "Display reversed"
 | OB_SUBSTANCE3 | Object substance #3 (see notes) | String, up to 20 bytes in size | No | `ILM Module, Software Level Device`: Channel 3 Gas
 | OB_SPAN3 | Object class-specific span #3 (see notes) | Decimal number, with a precision of 10 and a scale of 4 | No | `ILM Module`: Channel 3 Span
 | OB_ZERO3 | Object class-specific zero #3 (see notes) | Decimal number, with a precision of 10 and a scale of 4 | No | `ILM Module`: Channel 3 Zero
@@ -225,23 +225,39 @@ Between the `GAM_OBJECT` and `GAM_DISPLAYFORMAT` tables there are 5 optional man
 | OB_MEASCURRENT | Vessel measurement current in milliamperes (mA) | 32-bit Integer | No | For `Vessel`
 | OB_ADCLOOP | Vessel number of cycles for integrations | 32-bit Integer | No | For `Vessel` 40 is ok
 | OB_FILLTIMEOUT | Vessel fill timeout in minutes | 32-bit Integer | No | For `Vessel`
-| OB_CELLCOUNT | ? | Integer from 0 to 9 | No |
+| OB_CELLCOUNT | Not presently used (see notes). | Integer from 0 to 9 | No | This was for an application that monitors the loading cycles of the batteries. 
 | OB_INSTALLED | Date this device was created | String showing date in YYYY-MM-DD hh:mm:ss format | No |
 | OB_SERNO | Serial number of this device | String, up to 50 bytes in size | No |
 | OB_OFFSET_VALUE | The offset value for measurements | Decimal number, with a precision of 10 and a scale of 3 | No | It is used for gas counter modules, so that when a new gas counter module connects to its gas counter, it takes into account the amount of gas measured before the gas counter was installed.
 | OB_OFFSET_VOLUME | The offset volume for when a gas counter is replaced | Decimal number, with a precision of 10 and a scale of 3 | No | It is only used for a gas counter module when its gas counter is replaced by a newer one. The offset makes sure that the measurement continues on from the last value of the old gas counter.
 | OB_OFFSET_CORRVOLUME | The offset corrected volume for when a gas counter is replaced | Decimal number, with a precision of 10 and a scale of 3 | No | It is only used for positions where a gas counter is replaced. The offset is similar to OB_OFFSET_VOLUME, but is instead for volume corrected to take into account pressure and temperature.
-| OB_SEND_DELTA_V | ? | Decimal number, with a precision of 10 and a scale of 3 | No |
-| OB_SEND_DELTA_P | ? | Integer with up to 4 digits | No |
+| OB_SEND_DELTA_V | A gas counter monitor will send data when the difference of the measured volume to the last transmitted message is larger than this value. | Decimal number, with a precision of 10 and a scale of 3 | No |
+| OB_SEND_DELTA_P | A gas counter monitor will send data when the difference of the measured pressure to the last transmitted message is larger than this value. | Integer with up to 4 digits | No |
 | OB_DISPLAYGROUP_ID  | ID of the display group this object belongs to | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYGROUP table | 
 | OB_NW_ID  | ID of the network this object is on | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_NETWORK table | 
-| OB_ALIASNAME  | Object alias name | String, up to 10 bytes in size| No | For `GasCounter`, `Position`, ...?
+| OB_ALIASNAME  | Object alias, as the name itself can be quite cryptic. | String, up to 10 bytes in size| No | For `GasCounter`, `Position`, ... <br> In addition the `Levelmeters` need a 4 letters/digits name for the position to be transmitted to the next level meter.
 | OB_DF_ID_1 | ID of the first display format of this object. | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
 | OB_DF_ID_2 | ID of the second display format of this object. | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
 | OB_DF_ID_3| ID of the third display format of this object. | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
 | OB_DF_ID_4 | ID of the fourth display format of this object. | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
 | OB_DF_ID_5 | ID of the fifth display format of this object. | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. | 
 | OB_ENDOFOPERATION | Date when this object is no longer being used | String showing date in YYYY-MM-DD hh:mm:ss format | No |
+
+
+### OB_STATUS
+
+|Status|Level Meter|Gas Counter Module|Coordinator|
+|-|-|-|-|
+|0|inactive|inactive|inactive|
+|1|connecting|new login|open|
+|2|connected|connected|not connected|
+|3|fill begin|login confirmed| |
+|4|filling| | |
+|5|timeout|timeout| |
+|6| | | |
+|7|req. meas.| | |
+
+
 
 ## Measurements
 
