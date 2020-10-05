@@ -6,6 +6,17 @@ The Level Meter object class is for devices that are mounted on a vessel that ar
 
 The Level meter class has a **position type** of 2.
 
+| Status | Meaning|
+|-|-|
+|0|inactive|
+|1|connecting|
+|2|connected|
+|3|fill begin|
+|4|filling|
+|5|timeout|
+|6| |
+|7| req. meas.|
+
 _Example of a level meter:_
 
 ![level meter](level_meter.PNG)
