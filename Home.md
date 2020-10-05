@@ -60,6 +60,8 @@ As an example, storage represents a function, and all dewars, cryostats, gas bla
 
 Functions are further divided into classes, so between the `GAM_FUNCTION` and `GAM_OBJECTCLASS` tables there is a one to many relationship with total participation, each function has one or more classes.
 
+#### Object function table
+
 | Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
 | ------------- | ------------- | ------------- | ------------- |------------- |
 | OF_ID  | ID of function  | 24-bit Integer | Yes | It is the primary key. It is automatically incremented, no need to set it manually. | 
@@ -95,7 +97,7 @@ The web client made at the HZB displays floor plans of a facility, with various 
 | Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
 | ------------- | ------------- | ------------- | ------------- |------------- |
 | OC_ID  | ID of class  | 24-bit Integer | Yes | It is the primary key. | 
-| OC_FUNCTION_ID  | ID of the function of this class | 24-bit Integer | Yes | It is a foreign key to the primary key of the GAM_FUNCTION table. |
+| OC_FUNCTION_ID  | ID of the function of this class | 24-bit Integer | Yes | It is a foreign key to the primary key of the [GAM_FUNCTION table](https://github.com/SampleEnvironment/He-Management/wiki#object-function-table). |
 | OC_NAME | Name of this class | String, up to 50 bytes in size | Yes |
 | OC_POSITIONTYPE | Defines how objects are displayed on floor plans | Integer, with 2 digits at most | Yes | Meaning of each integer not yet decided, more information to come later.
 | OC_COMMENT | Comments related to this class | String, up to 1000 bytes in size | No |
@@ -111,7 +113,7 @@ The web client made at the HZB displays floor plans of a facility, with various 
 | OC_ICON80 | File path to the icon for representing the device when it is at 80% capacity. | String, up to 500 bytes in size | No |
 | OC_ICON_ALARM | File path to the icon for representing the device in an alarm state | String, up to 500 bytes in size | No |
 | OC_DISPLAYPRIORITY | Determines if objects of this class are prioritised when multiple objects are in the same position on a floor plan in the web client | Integer from 0 to 9 | No | Value is 1 for high priority, 2 for medium priority, 3 for low priority, and 0 for when the object is not prioritised. |
-| OC_DF_ID_1 | ID of the first display format of this class. | 24-bit Integer | No | It is a foreign key to the GAM_DISPLAYFORMAT table. |
+| OC_DF_ID_1 | ID of the first display format of this class. | 24-bit Integer | No | It is a foreign key to the [GAM_DISPLAYFORMAT table](https://github.com/SampleEnvironment/He-Management/wiki#display-formats-table). |
 | OC_DF_ID_2 | ID of the second display format of this class. | 24-bit Integer | No | It is a foreign key to the GAM_DISPLAYFORMAT table. |
 | OC_DF_ID_3 | ID of the third display format of this class. | 24-bit Integer | No | It is a foreign key to the GAM_DISPLAYFORMAT table. |
 | OC_DF_ID_4 | ID of the fourth display format of this class. | 24-bit Integer | No | It is a foreign key to the GAM_DISPLAYFORMAT table. |
@@ -143,7 +145,7 @@ Another reason you want to have a calibration for helium vessels is that they do
 | Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
 | ------------- | ------------- | ------------- | ------------- |------------- |
 | OT_ID  | ID of type | 24-bit Integer | Yes | It is the primary key. | 
-| OT_OBJECTCLASS_ID  | ID of the class of this type | 24-bit Integer | Yes | It is a foreign key to the GAM_OBJECTCLASS table. |
+| OT_OBJECTCLASS_ID  | ID of the class of this type | 24-bit Integer | Yes | It is a foreign key to the [GAM_OBJECTCLASS table](https://github.com/SampleEnvironment/He-Management/wiki#object-class-table). |
 | OT_NAME | Name of this type | String, up to 50 bytes in size | Yes |
 | OT_OUTOFOPERATION | If the object is out of operation, 0 by default. | 0 or 1, 1 for out of operation, should not tolerate null | No | You never should clear objects, object types or object classes (or anything else) from the database as old measurements will reference to it. 
 | OT_VOLUME | Volume of objects of this type | Number with a precision of 10 digits, and a scale of 4 | No |
@@ -160,7 +162,7 @@ Another reason you want to have a calibration for helium vessels is that they do
 | OT_CALIB_X | A string representing the array of coordinates on the x axis of each calibration point | String, up to 1000 bytes in size | No |
 | OT_CALIB_Y | A string representing the array of coordinates on the y axis of each calibration point | String, up to 1000 bytes in size | No |
 | OT_CALIB_NAME | Name you give to your calibration | String, up to 200 bytes in size | No |
-| OT_DF_ID_1 | ID of the first display format of this type. | 24-bit Integer | No | It is a foreign key to the GAM_DISPLAYFORMAT table. |
+| OT_DF_ID_1 | ID of the first display format of this type. | 24-bit Integer | No | It is a foreign key to the [GAM_DISPLAYFORMAT table](https://github.com/SampleEnvironment/He-Management/wiki#display-formats-table). |
 | OT_DF_ID_2 | ID of the second display format of this type. | 24-bit Integer | No | It is a foreign key to the GAM_DISPLAYFORMAT table. |
 | OT_DF_ID_3| ID of the third display format of this type. | 24-bit Integer | No | It is a foreign key to the GAM_DISPLAYFORMAT table. |
 | OT_DF_ID_4 | ID of the fourth display format of this type. | 24-bit Integer | No | It is a foreign key to the GAM_DISPLAYFORMAT table. |
@@ -194,7 +196,7 @@ Between the `GAM_OBJECT` and `GAM_DISPLAYFORMAT` tables there are 5 optional man
 | Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
 | ------------- | ------------- | ------------- | ------------- |------------- |
 | OB_ID | ID of object  | 24-bit Integer | Yes | It is the primary key. It is automatically incremented, no need to set it manually. | 
-| OB_OBJECTTYPE_ID  | ID of the type of this object  | 24-bit Integer | Yes | It is a foreign key to the GAM_OBJECTTYPE table | 
+| OB_OBJECTTYPE_ID  | ID of the type of this object  | 24-bit Integer | Yes | It is a foreign key to the [GAM_OBJECTTYPE table](https://github.com/SampleEnvironment/He-Management/wiki#object-type-table) | 
 | OB_NAME | Name of object  | String, up to 50 bytes in size | Yes | 
 | OB_ADDRESS | The XBee Address (or IP for LAN Gascount. Mod.)  | String, up to 20 bytes in size | No |
 | OB_COMMENT | Comments regarding this object  | String, up to 1000 bytes in size | No |
@@ -238,10 +240,10 @@ Between the `GAM_OBJECT` and `GAM_DISPLAYFORMAT` tables there are 5 optional man
 | OB_OFFSET_CORRVOLUME | The offset corrected volume for when a gas counter is replaced | Decimal number, with a precision of 10 and a scale of 3 | No | It is only used for positions where a gas counter is replaced. The offset is similar to OB_OFFSET_VOLUME, but is instead for volume corrected to take into account pressure and temperature.
 | OB_SEND_DELTA_V | A gas counter monitor will send data when the difference of the measured volume to the last transmitted message is larger than this value. | Decimal number, with a precision of 10 and a scale of 3 | No |
 | OB_SEND_DELTA_P | A gas counter monitor will send data when the difference of the measured pressure to the last transmitted message is larger than this value. | Integer with up to 4 digits | No |
-| OB_DISPLAYGROUP_ID  | ID of the display group this object belongs to | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYGROUP table | 
-| OB_NW_ID  | ID of the network this object is on | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_NETWORK table | 
+| OB_DISPLAYGROUP_ID  | ID of the display group this object belongs to | 24-bit Integer | No | It is a foreign key to the primary key of the [GAM_DISPLAYGROUP table](https://github.com/SampleEnvironment/He-Management/wiki#display-group-table) | 
+| OB_NW_ID  | ID of the network this object is on | 24-bit Integer | No | It is a foreign key to the primary key of the [GAM_NETWORK table](https://github.com/SampleEnvironment/He-Management/wiki#network-table) | 
 | OB_ALIASNAME  | Object alias, as the name itself can be quite cryptic. | String, up to 10 bytes in size| No | For `GasCounter`, `Position`, ... <br> In addition the `Levelmeters` need a 4 letters/digits name for the position to be transmitted to the next level meter.
-| OB_DF_ID_1 | ID of the first display format of this object. | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
+| OB_DF_ID_1 | ID of the first display format of this object. | 24-bit Integer | No | It is a foreign key to the primary key of the [GAM_DISPLAYFORMAT table](https://github.com/SampleEnvironment/He-Management/wiki#display-formats-table). |
 | OB_DF_ID_2 | ID of the second display format of this object. | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
 | OB_DF_ID_3| ID of the third display format of this object. | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
 | OB_DF_ID_4 | ID of the fourth display format of this object. | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
@@ -294,7 +296,7 @@ Since the weight sent by the scale represents a measurement, we need to know whi
 | Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
 | ------------- | ------------- | ------------- | ------------- |------------- |
 | MEA_ID  | ID of measurement  | 32-bit Integer | Yes | It is the primary key. It is automatically incremented, no need to set it manually. | 
-| MEA_OBJECT_ID  | ID of the object from which this measurement comes from | 24-bit Integer | Yes | It is a foreign key to the primary key of the GAM_OBJECT table. |
+| MEA_OBJECT_ID  | ID of the object from which this measurement comes from | 24-bit Integer | Yes | It is a foreign key to the primary key of the [GAM_OBJECT table](https://github.com/SampleEnvironment/He-Management/wiki#object-table). |
 | MEA_DATE  | Date when the measurement was taken | String showing date in YYYY-MM-DD hh:mm:ss format | Yes |
 | MEA_DATE2  | Date when the measurement was received by the server. | String showing date in YYYY-MM-DD hh:mm:ss format | No | `MEA_DATE` and `MEA_DATE2` can differ a lot when there is no wireless connection due to network problems.
 | MEA_STATUS  | See [MEA_STATUS](https://github.com/SampleEnvironment/He-Management/wiki#mea_status) | Integer with up to 3 digits | No | In most cases `MEA_STATUS` is always NULL or 0. This is true at the moment when the measurement is on the object of interest itself like the bladder, a pressure, a cylinder when no exchangeable “module” is needed.
@@ -392,7 +394,7 @@ There are two many to one relationships between this table and the `GAM_OBJECT` 
 | ------------- | ------------- | ------------- | ------------- |------------- |
 | OR_ID  | ID of relationship  | 32-bit Integer | Yes | It is the primary key. It is automatically incremented, no need to set it manually. | 
 | OR_PRIMARY| Whether the relationship is a primary relationship. | Integer from 0 to 9 | No | Only used for relationships between coordinators and positions. It is 1 for a primary relationship, and NULL otherwise. |
-| OR_OBJECT_ID  | ID of one of the objects in the relationship | 24-bit integer | Yes | It is a foreign key to the primary key of the GAM_OBJECT table. |
+| OR_OBJECT_ID  | ID of one of the objects in the relationship | 24-bit integer | Yes | It is a foreign key to the primary key of the [GAM_OBJECT table](https://github.com/SampleEnvironment/He-Management/wiki#object-table). |
 | OR_OBJECT_ID_ASSIGNED  | ID of the other objects in the relationship | 24-bit integer | Yes | It is a foreign key to the primary key of the GAM_OBJECT table. |
 | OR_DATE_ASSIGNMENT | Date this relationship was created | String showing date in YYYY-MM-DD hh:mm:ss format | Yes |
 | OR_DATE_REMOVAl | Date this relationship was ended | String showing date in YYYY-MM-DD hh:mm:ss format | No |
@@ -440,7 +442,7 @@ There is a one to many relationship between the `GAM_IMAGE` and `GAM_COORDINATE`
 | IMG_COMMENT | Comments regarding this floor plan | String, up to 1000 bytes in size | Yes |
 | IMG_DIAMETER | **To be decided later (2-3 months).** | 32-bit Integer | No |
 | IMG_OUTOFOPERATION | If the image is out of operation, 0 by default. | Integer from 0 to 9 | Yes | You never should clear objects, object types or object classes (or anything else) from the database as old measurements will reference to it. 
-| IMG_NW_ID  | ID of the network the floor plan belongs to | 24-bit Integer | Yes | It is a foreign key to the primary key of the GAM_NETWORK table. |
+| IMG_NW_ID  | ID of the network the floor plan belongs to | 24-bit Integer | Yes | It is a foreign key to the primary key of the [GAM_NETWORK table](https://github.com/SampleEnvironment/He-Management/wiki#network-table). |
 
 ## Coordinates
 
@@ -459,8 +461,8 @@ There is a many-to-one relationship between the `GAM_COORDINATE` and `GAM_OBJECT
 | COO_ID  | ID of coordinate | 24-bit Integer | Yes | It is the primary key. It is automatically incremented, no need to set it manually. | 
 | COO_X | Coordinate on the x axis of the object on the floor plan | Integer with up to 5 digits | No |
 | COO_Y | Coordinate on the y axis of the object on the floor plan | Integer with up to 5 digits | No |
-| COO_OB_ID  | ID of the object of this coordinate | 24-bit Integer | Yes | It is a foreign key to the primary key of the GAM_OBJECT table. |
-| COO_IMG_ID  | ID of the image of this coordinate | 24-bit Integer | Yes | It is a foreign key to the primary key of the GAM_IMAGE table. |
+| COO_OB_ID  | ID of the object of this coordinate | 24-bit Integer | Yes | It is a foreign key to the primary key of the [GAM_OBJECT table](https://github.com/SampleEnvironment/He-Management/wiki#object-table). |
+| COO_IMG_ID  | ID of the image of this coordinate | 24-bit Integer | Yes | It is a foreign key to the primary key of the [GAM_IMAGE table](https://github.com/SampleEnvironment/He-Management/wiki#images-table). |
 
 ## Display groups
 
