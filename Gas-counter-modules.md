@@ -8,6 +8,15 @@ The Gas Counter module class is used for the communications devices that are use
 | ------------- | ------------- |
 | 1 | 1 |
 
+| Status | Meaning|
+|-|-|
+|0|inactive|
+|1|new login|
+|2|connected|
+|3|login confirmed|
+|4| |
+|5|timeout|
+
 _This is an example of a gas counter module:_
 
 ![gas counter module](gas_counter_module.PNG)
