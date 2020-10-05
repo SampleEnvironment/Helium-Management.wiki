@@ -141,7 +141,7 @@ Another reason you want to have a calibration for helium vessels is that they do
 | OT_ID  | ID of type | 24-bit Integer | Yes | It is the primary key. | 
 | OT_OBJECTCLASS_ID  | ID of the class of this type | 24-bit Integer | Yes | It is a foreign key to the GAM_OBJECTCLASS table. |
 | OT_NAME | Name of this type | String, up to 50 bytes in size | Yes |
-| OT_OUTOFOPERATION | ? | 0 or 1, 1 for out of operation, should not tolerate null | No |
+| OT_OUTOFOPERATION | If the object is out of operation, 0 by default. | 0 or 1, 1 for out of operation, should not tolerate null | No | You never should clear objects, object types or object classes (or anything else) from the database as old measurements will reference to it. 
 | OT_VOLUME | Volume of objects of this type | Number with a precision of 10 digits, and a scale of 4 | No |
 | OT_SUBSTANCE | Substance stored or used by objects of this type | String, up to 20 bytes in size | No |
 | OT_COMMENT | Comment regarding this object type | String, up to 1000 bytes in size | No |
@@ -194,8 +194,8 @@ Between the `GAM_OBJECT` and `GAM_DISPLAYFORMAT` tables there are 5 optional man
 | OB_ADDRESS | The XBee Address (or IP for LAN Gascount. Mod.)  | String, up to 20 bytes in size | No |
 | OB_COMMENT | Comments regarding this object  | String, up to 1000 bytes in size | No |
 | OB_POSINFORMATION | Physical position of the device | String, up to 1000 bytes in size | No | `e.g. "Cryogenic Lab Upstairs"`
-| OB_STATUS | Behaves differently for each object class, see [OB_STATUS](https://github.com/SampleEnvironment/He-Management/wiki#ob_status). | Integer from 0 to 255 | No | _Currently used mainly for gas counter monitors (0, 1, 3).
-| OB_LASTTIMEACTIVE | Last time this device was active | String showing date in YYYY-MM-DD hh:mm:ss format | No | **Active = sent a measurement?**
+| OB_STATUS | Behaves differently for each object class, see [OB_STATUS](https://github.com/SampleEnvironment/He-Management/wiki#ob_status). | Integer from 0 to 255 | No | Currently used mainly for gas counter monitors (0, 1, 3).
+| OB_LASTTIMEACTIVE | Last measurement, see notes. | String showing date in YYYY-MM-DD hh:mm:ss format | No | **Vessel:** book-in/book-out (last measurement by the balance) <br> **Levelmeter:** last measurement <br> **He. Level Module:** last measurement <br> **Gas Counter Module:** last measurement
 | OB_ACTIVE | Whether the device is active | Integer from 0 to 9 | No | `Vessel`: is on campus/booked-in
 | OB_IP | The IP address of the device | String, up to 20 bytes in size | No |
 | OB_VOLUME | Vessel Type litre volume | Decimal number, with a precision of 10 and a scale of 4 | No |
@@ -205,15 +205,15 @@ Between the `GAM_OBJECT` and `GAM_DISPLAYFORMAT` tables there are 5 optional man
 | OB_CRITVALUE | Device Critical value | Decimal number, with a precision of 10 and a scale of 4 | No | `Vessel Min. Level % required for Autofill`, `Level Meter Critical Battery Capacity %`
 | OB_COMPORT | Device COM Port | String, up to 10 bytes in size | No | For `Coordinator`
 | OB_TARE | Tare/unladen weight of the vessel in kg | Decimal number, with a precision of 7 and a scale of 3 | No |
-| OB_ENABLED1 | Object class-specific setting #1 (see notes) | Integer, from 0 to 9 | No | **ILM Module, Software Level Device**: <br> Channel 1 (on/off)<br><br> **Position**:<br> "Display on floorplan for drag&drop"<br><br>**Gas Counter Module**:<br> Temperature compensation<br><br> **Vessels**:<br> _N/A_
+| OB_ENABLED1 | Object class-specific setting #1, see [OB_ENABLED](https://github.com/SampleEnvironment/He-Management/wiki#ob_enabled) | Integer, from 0 to 9 | No | **ILM Module, Software Level Device**: <br> Channel 1 (on/off)<br><br> **Position**:<br> "Display on floorplan for drag&drop"<br><br>**Gas Counter Module**:<br> Temperature compensation<br><br> **Vessels**:<br> _N/A_
 | OB_SUBSTANCE1 | Object substance #1 (see notes) | String, up to 20 bytes in size | No | `ILM Module, Software Level Device`: Channel 1 Gas
 | OB_SPAN1 | Object class-specific span #1 (see notes) | Decimal number, with a precision of 10 and a scale of 4 | No | `ILM Module`: Channel 1 Span, <br>`Vessel`: analog pressure sensor
 | OB_ZERO1 | Object class-specific zero #1 (see notes) | Decimal number, with a precision of 10 and a scale of 4 | No | `ILM Module`: Channel 1 Zero, <br>`Vessel`: analog pressure sensor
-| OB_ENABLED2 | Object class-specific setting #2 (see notes) | Integer, from 0 to 9 | No | **ILM Module, Software Level Device**:<br> Channel 2 (on/off)<br><br> **Position**:<br> Display level meters - "Include in levelmeter position list"<br><br> **Gas Counter Module**:<br> Pressure compensation<br><br> **Vessel**:<br> "Level Meter Properties are valid"
+| OB_ENABLED2 | Object class-specific setting #2, see [OB_ENABLED](https://github.com/SampleEnvironment/He-Management/wiki#ob_enabled) | Integer, from 0 to 9 | No | **ILM Module, Software Level Device**:<br> Channel 2 (on/off)<br><br> **Position**:<br> Display level meters - "Include in levelmeter position list"<br><br> **Gas Counter Module**:<br> Pressure compensation<br><br> **Vessel**:<br> "Level Meter Properties are valid"
 | OB_SUBSTANCE2 | Object substance #2 (see notes) | String, up to 20 bytes in size | No | `ILM Module, Software Level Device`: Channel 2 Gas
 | OB_SPAN2 | Object class-specific span #2 (see notes) | Decimal number, with a precision of 10 and a scale of 4 | No | `ILM Module`: Channel 2 Span
 | OB_ZERO2 | Object class-specific zero #2 (see notes) | Decimal number, with a precision of 10 and a scale of 4 | No | `ILM Module`: Channel 2 Zero
-| OB_ENABLED3 | Object class-specific setting #3 (see notes) | Integer, from 0 to 9 | No | **ILM Module, Software Level Device**:<br> Channel 3 (on/off) <br><br> **Position**:<br> _N/A_<br><br> **Gas Counter Module**:<br> _N/A_<br><br> **Vessel**:<br> "Display reversed"
+| OB_ENABLED3 | Object class-specific setting #3, see [OB_ENABLED](https://github.com/SampleEnvironment/He-Management/wiki#ob_enabled) | Integer, from 0 to 9 | No | **ILM Module, Software Level Device**:<br> Channel 3 (on/off) <br><br> **Position**:<br> _N/A_<br><br> **Gas Counter Module**:<br> _N/A_<br><br> **Vessel**:<br> "Display reversed"
 | OB_SUBSTANCE3 | Object substance #3 (see notes) | String, up to 20 bytes in size | No | `ILM Module, Software Level Device`: Channel 3 Gas
 | OB_SPAN3 | Object class-specific span #3 (see notes) | Decimal number, with a precision of 10 and a scale of 4 | No | `ILM Module`: Channel 3 Span
 | OB_ZERO3 | Object class-specific zero #3 (see notes) | Decimal number, with a precision of 10 and a scale of 4 | No | `ILM Module`: Channel 3 Zero
@@ -244,7 +244,7 @@ Between the `GAM_OBJECT` and `GAM_DISPLAYFORMAT` tables there are 5 optional man
 | OB_ENDOFOPERATION | Date when this object is no longer being used | String showing date in YYYY-MM-DD hh:mm:ss format | No |
 
 
-### OB_STATUS
+#### OB_STATUS
 
 |Status|Level Meter|Gas Counter Module|Coordinator|
 |-|-|-|-|
@@ -257,7 +257,14 @@ Between the `GAM_OBJECT` and `GAM_DISPLAYFORMAT` tables there are 5 optional man
 |6| | | |
 |7|req. meas.| | |
 
+#### OB_ENABLED
 
+|Object class| ENABLED1 | ENABLED2| ENABLED3|
+|-|-|-|-|
+|Vessels| | Parameters valid| Display reversed|
+|Positions| Display floorplan| Display level meters| | 
+|Helium Level Module| Channel 1| Channel 2 | Channel 3|
+|Gas Counter Module| Temperature compensation| Pressure compensation| | 
 
 ## Measurements
 
@@ -282,16 +289,32 @@ Since the weight sent by the scale represents a measurement, we need to know whi
 | MEA_ID  | ID of measurement  | 32-bit Integer | Yes | It is the primary key. It is automatically incremented, no need to set it manually. | 
 | MEA_OBJECT_ID  | ID of the object from which this measurement comes from | 24-bit Integer | Yes | It is a foreign key to the primary key of the GAM_OBJECT table. |
 | MEA_DATE  | Date when the measurement was taken | String showing date in YYYY-MM-DD hh:mm:ss format | Yes |
-| MEA_DATE2  | ? | String showing date in YYYY-MM-DD hh:mm:ss format | No |
-| MEA_STATUS  | ? | Integer with up to 3 digits | No |
+| MEA_DATE2  | Date when the measurement was received by the server. | String showing date in YYYY-MM-DD hh:mm:ss format | No | `MEA_DATE` and `MEA_DATE2` can differ a lot when there is no wireless connection due to network problems.
+| MEA_STATUS  | See [MEA_STATUS](https://github.com/SampleEnvironment/He-Management/wiki#mea_status) | Integer with up to 3 digits | No | In most cases `MEA_STATUS` is always NULL or 0. This is true at the moment when the measurement is on the object of interest itself like the bladder, a pressure, a cylinder when no exchangeable “module” is needed.
 | MEA_COMMENT | Comments regarding this measurement | String, with up to 1000 bytes in size | No |
 | MEA_VALUE1 | First value of this measurement | Decimal number, with a precision of 12 and a scale of 3 | No |
 | MEA_VALUE2 | Second value of this measurement | Decimal number, with a precision of 12 and a scale of 3 | No |
 | MEA_VALUE3 | Third value of this measurement | Decimal number, with a precision of 12 and a scale of 3 | No |
 | MEA_VALUE4 | Fourth value of this measurement | Decimal number, with a precision of 12 and a scale of 3 | No |
 | MEA_VALUE5 | Fifth value of this measurement | Decimal number, with a precision of 12 and a scale of 3 | No |
-| MEA_VALID | ? | Integer, from 0 to 9 | No |
+| MEA_VALID | Whether the measurement is valid or not. | Integer, from 0 to 9 | No | Whoever writes the data to the database decides if the measurement is valid. Only if the measurement is complete and can really be trusted, `MEA_VALID` should be 1 (true). <br> Example: if the parameters of a vessel are not valid, the measurement of the level is marked with `MEA_VALID` = 0.
+
 | MEA_BOOKINGCODE | Code that specifies if the measurements is taken when a dewar enters the system, or leaves it. | Integer, can be 0, 1 or 2. | No | Value is 1 for book-in, 2 for book-out and 0 for measurements not from the balance program.
+
+#### MEA_STATUS
+**Level Meter** forwards the status of the levelmeter <br>
+**Gas Counter Module** forwards the bitwise defined status of the levelmeter 
+|Object class | Status| Meaning|
+|-|-|-|
+|**Level meter**| 2| normal measurement|
+| |4| filling|
+| |5| fill end|
+| |6| logout|
+| | |
+|**Helium Level Module**| 0 | o.k.|
+| | |
+|**Gas Counter Module**| 0 | o.k.|
+| | > 0| some problem| 
 
 ## Display Formats
 
@@ -380,7 +403,7 @@ There is a one to many relationship between the `GAM_NETWORK` and `GAM_IMAGE` ta
 | NW_ID  | ID of network  | 24-bit Integer | Yes | It is the primary key. It is automatically incremented, no need to set it manually. | 
 | NW_NAME | Name of network | String, up to 50 bytes in size | Yes |
 | NW_COMMENT| Comments regarding this network | String, up to 1000 bytes in size | No |
-| NW_OUTOFOPERATION | ? | Integer from 0 to 9 | Yes | It is 0 by default |
+| NW_OUTOFOPERATION | If the network is out of operation, 0 by default. | Integer from 0 to 9 | Yes | You never should clear objects, object types or object classes (or anything else) from the database as old measurements will reference to it. 
 
 ## Images
 
@@ -402,7 +425,7 @@ There is a one to many relationship between the `GAM_IMAGE` and `GAM_COORDINATE`
 | IMG_NAME | Name of this floor plan | String, up to 50 bytes in size | Yes |
 | IMG_COMMENT | Comments regarding this floor plan | String, up to 1000 bytes in size | Yes |
 | IMG_DIAMETER | ? | 32-bit Integer | No |
-| IMG_OUTOFOPERATION | ? | Integer from 0 to 9 | Yes | It is 0 by default |
+| IMG_OUTOFOPERATION | If the image is out of operation, 0 by default. | Integer from 0 to 9 | Yes | You never should clear objects, object types or object classes (or anything else) from the database as old measurements will reference to it. 
 | IMG_NW_ID  | ID of the network the floor plan belongs to | 24-bit Integer | Yes | It is a foreign key to the primary key of the GAM_NETWORK table. |
 
 ## Coordinates
@@ -433,7 +456,7 @@ There is one to many relationship between the `GAM_DISPLAYGROUP` and `GAM_OBJECT
 | ------------- | ------------- | ------------- | ------------- |------------- |
 | DG_ID  | ID of display group | 24-bit Integer | Yes | It is the primary key. It is automatically incremented, no need to set it manually. | 
 | DG_NAME | Name of display group | String, up to 50 bytes in size | No |
-| DG_OUTOFOPERATION | ? | Integer from 0 to 9 | No |
+| DG_OUTOFOPERATION | If the display group is out of operation, 0 by default. | Integer from 0 to 9 | No | You never should clear objects, object types or object classes (or anything else) from the database as old measurements will reference to it. 
 
 ## List of devices grouped by function
 
