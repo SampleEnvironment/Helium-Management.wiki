@@ -90,6 +90,8 @@ The `OC_ICONX` attributes, where X is 0, 20, 40, 60 or 80, represent icons that 
 
 The web client made at the HZB displays floor plans of a facility, with various fixed positions in it. Multiple objects can be located in the same position, and the fixed position itself is also an object. Therefore, the `OC_DISPLAYPRIORITY` attribute is used to prioritise objects of a certain class so that they are more likely to be displayed on the floor plan.  The lower the value of `OC_DISPLAYPRIORITY`, the higher the display priority, thus the object with the lowest value will be displayed. Positions themselves never overlay anything.
 
+#### Object class table
+
 | Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
 | ------------- | ------------- | ------------- | ------------- |------------- |
 | OC_ID  | ID of class  | 24-bit Integer | Yes | It is the primary key. | 
@@ -135,6 +137,8 @@ The x axis of the function represents the measured value, and the y axis represe
 One such situations is for objects that store liquids, where we want to measure their level. But these objects are not always perfect cylinders, and as a result the function from the level to the current volume of liquid is not a linear one. For example, if a vessel is more narrow in its middle portion, a 1 cm increase in the level will result in a smaller increase in liquid volume compared to if the 1 cm increase occurred in the wider base of the object.
 
 Another reason you want to have a calibration for helium vessels is that they do not only store liquid Helium, they also store some gas Helium because due to evaporation. Depending on what you want to measure, you need to take this into account.
+
+#### Object type table
 
 | Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
 | ------------- | ------------- | ------------- | ------------- |------------- |
@@ -185,6 +189,7 @@ There is a many to one relationship between the `GAM_OBJECT` and `GAM_DISPLAYGRO
 
 Between the `GAM_OBJECT` and `GAM_DISPLAYFORMAT` tables there are 5 optional many-to-one relationships. A display format can be applied to multiple objects, and each object can have up to 5 display formats.
 
+#### Object table
 
 | Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
 | ------------- | ------------- | ------------- | ------------- |------------- |
@@ -284,6 +289,8 @@ When dewars are brought to the facility, they are weighed and the scale sends th
 
 Since the weight sent by the scale represents a measurement, we need to know which of these measurements were taken for a book-in and which were taken for a book-out. This is what the `MEA_BOOKINGCODE` attribute is for. It has a value of 1 is the measurement is for a book-in, a value of 2 if a measurement is for a book-out, and 0 or NULL if this measurement is not for a vessel's balance and thus has needs no booking code. This attribute is not used for measurements that do not come from the balance program. The `MEA_BOOKINGCODE` attribute is also used for the the book-in/book-out process for gas bundles.
 
+#### Measurement table
+
 | Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
 | ------------- | ------------- | ------------- | ------------- |------------- |
 | MEA_ID  | ID of measurement  | 32-bit Integer | Yes | It is the primary key. It is automatically incremented, no need to set it manually. | 
@@ -334,6 +341,8 @@ Between the `GAM_DISPLAYFORMAT` and `GAM_OBJECTTYPE` tables there are 5 optional
 
 Between the `GAM_DISPLAYFORMAT` and `GAM_OBJECT` tables there are 5 optional one-to-many relationships. A display format can be applied to multiple objects, and each object can have up to 5 display formats.
 
+#### Display formats table
+
 | Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
 | ------------- | ------------- | ------------- | ------------- |------------- |
 | DF_ID  | ID of display format  | Number | Yes | It is the primary key. | 
@@ -377,6 +386,8 @@ Primary relationships are relationships between coordinators and positions whose
 
 There are two many to one relationships between this table and the `GAM_OBJECT` table, each relationship must be between two object, but objects do not have to participate in a relationship. These two relationships are represented by two foreign keys.
 
+#### Object relationships table
+
 | Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
 | ------------- | ------------- | ------------- | ------------- |------------- |
 | OR_ID  | ID of relationship  | 32-bit Integer | Yes | It is the primary key. It is automatically incremented, no need to set it manually. | 
@@ -398,6 +409,8 @@ There is a one to many relationship between the `GAM_NETWORK` and `GAM_OBJECT` t
 
 There is a one to many relationship between the `GAM_NETWORK` and `GAM_IMAGE` tables. A network is associated with multiple images or floor plans, and cannot have 0 images. Each image must belong to one network.
 
+#### Network table
+
 | Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
 | ------------- | ------------- | ------------- | ------------- |------------- |
 | NW_ID  | ID of network  | 24-bit Integer | Yes | It is the primary key. It is automatically incremented, no need to set it manually. | 
@@ -417,6 +430,7 @@ There is a many to one relationship between the `GAM_IMAGE` and `GAM_NETWORK` ta
 
 There is a one to many relationship between the `GAM_IMAGE` and `GAM_COORDINATE` tables, as each image/floor plan can have multiple coordinates. Each coordinate must belong to one image.
 
+#### Images table
 
 | Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
 | ------------- | ------------- | ------------- | ------------- |------------- |
@@ -438,6 +452,8 @@ There is a many-to-one relationship between the `GAM_COORDINATE` and `GAM_IMAGE`
 
 There is a many-to-one relationship between the `GAM_COORDINATE` and `GAM_OBJECT` tables, an object can appear on multiple images and thus have multiple coordinates. An object does not need to have any coordinates, but each coordinate must be associated to an object.
 
+#### Coordinates table
+
 | Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
 | ------------- | ------------- | ------------- | ------------- |------------- |
 | COO_ID  | ID of coordinate | 24-bit Integer | Yes | It is the primary key. It is automatically incremented, no need to set it manually. | 
@@ -451,6 +467,8 @@ There is a many-to-one relationship between the `GAM_COORDINATE` and `GAM_OBJECT
 The `GAM_DISPLAYGROUP` table displays information about groups of objects that should be displayed together. A display group is just a grouping of objects that users would like to see in the same place.
 
 There is one to many relationship between the `GAM_DISPLAYGROUP` and `GAM_OBJECT` tables. One display group can have multiple objects, but objects do not need to be in any display group. An object can only be in one display group.
+
+#### Display group table
 
 | Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
 | ------------- | ------------- | ------------- | ------------- |------------- |
