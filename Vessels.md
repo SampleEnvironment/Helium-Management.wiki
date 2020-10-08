@@ -35,7 +35,7 @@ The Vessel object class has two object types by default: **Helium Vessel default
 |OB_SPAN1|double|analog pressure sensor
 |OB_ZERO1|double|analog pressure sensor
 |OB_ENABLED2|boolean|parameters valid
-|OB_ENABLED3|boolean|display revered
+|OB_ENABLED3|boolean|display reversed
 |OB_SHORTINTERVAL|integer|short measurement interval in s (filling)
 |OB_LONGINTERVAL|integer|long measurement interval in minutes (normal)
 |OB_QUENCHTIME|integer|in ms
