@@ -27,7 +27,6 @@ The Vessel object class has two object types by default: **Helium Vessel default
 | OB_NAME | string
 |OB_COMMENT|string
 |OB_POSINFORMATION | string 
-|OB_OUTOFOPERATION|boolean
 |OB_ACTIVE| boolean | 1 = is on campus (changed by balance program)
 |OB_MINVALUE| double | Resistance in Ohm
 |OB_MAXVALUE| double | Resistance in Ohm
