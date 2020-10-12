@@ -300,7 +300,7 @@ Since the weight sent by the scale represents a measurement, we need to know whi
 | MEA_DATE  | Date when the measurement was taken | String showing date in YYYY-MM-DD hh:mm:ss format | Yes |
 | MEA_DATE2  | Date when the measurement was received by the server. | String showing date in YYYY-MM-DD hh:mm:ss format | No | `MEA_DATE` and `MEA_DATE2` can differ a lot when there is no wireless connection due to network problems.
 | MEA_STATUS  | See [MEA_STATUS](https://github.com/SampleEnvironment/He-Management/wiki#mea_status) | Integer with up to 3 digits | No | In most cases `MEA_STATUS` is always NULL or 0. This is true at the moment when the measurement is on the object of interest itself like the bladder, a pressure, a cylinder when no exchangeable “module” is needed.
-| MEA_COMMENT | Comments regarding this measurement | String, with up to 1000 bytes in size | No |
+| MEA_COMMENT | Information regarding this measurement | String, with up to 1000 bytes in size | No | e.g. 'ILM MODULE "HIFI VARIOX - DH2270" (Cryostat "UNKNOWN") via DH2443 - Cryolab'
 | MEA_VALUE1 | First value of this measurement | Decimal number, with a precision of 12 and a scale of 3 | No |
 | MEA_VALUE2 | Second value of this measurement | Decimal number, with a precision of 12 and a scale of 3 | No |
 | MEA_VALUE3 | Third value of this measurement | Decimal number, with a precision of 12 and a scale of 3 | No |
