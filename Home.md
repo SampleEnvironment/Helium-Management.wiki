@@ -11,9 +11,6 @@
 9. [Object relationships](#object-relationships)
 10. [Networks](#networks)
 11. [Images](#images)
-12. [Coordinates](#coordinates)
-13. [Display groups](#display-groups)
-14. [List of devices grouped by function](#list-of-devices-grouped-by-function)
 
 ## Introduction
 
