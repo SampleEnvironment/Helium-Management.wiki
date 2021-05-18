@@ -1,5 +1,3 @@
-## Coordinates
-
 The `GAM_COORDINATE` table stores information about how objects are displayed on floor plans. It represents the physical coordinates of an object on a floor plan.
 
 The reason there is a separate table for this information is that one object can appear on multiple floor plans. Therefore, this table represents the many-to-many relationship between images/floor plans and objects. There is one coordinate for each object for each image, so one object can only appear once on an image.  
