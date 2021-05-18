@@ -1,6 +1,7 @@
 ## [Coordinators](Coordinators)
 
 ## [Balance devices](Balance-devices)
+The Balance function is made for devices used to weigh the contents of vessels or other devices.
 
 ## [Storage devices](Storage-devices)
 The storage function is comprised of devices used to store Helium or Nitrogen in gas or liquid form.
