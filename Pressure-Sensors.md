@@ -1,4 +1,4 @@
-> [Wiki](Home) > [Indicators](Indicators) > [Pressure sensors](Pressure-sensors)
+> [Wiki](Home) > [Indicators](Indicators) > [Pressure Sensors](Pressure-Sensors)
 
 Pressure sensors are sensors used to measure pressure in various places or devices.
 
