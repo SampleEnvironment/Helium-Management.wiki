@@ -1,5 +1,3 @@
-## Display Groups
-
 The `GAM_DISPLAYGROUP` table displays information about groups of objects that should be displayed together. A display group is just a grouping of objects that users would like to see in the same place.
 
 There is one to many relationship between the `GAM_DISPLAYGROUP` and `GAM_OBJECT` tables. One display group can have multiple objects, but objects do not need to be in any display group. An object can only be in one display group.
