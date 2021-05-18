@@ -1,4 +1,4 @@
-> [Wiki](Home) > [Indicators](Indicators) > [Contamination sensors](Contamination-sensors)
+> [Wiki](Home) > [Indicators](Indicators) > [Contamination Sensors](Contamination-sensors)
 
 ## Description
 
