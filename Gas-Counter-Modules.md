@@ -1,4 +1,4 @@
-> [Wiki](Home) > [Measurement devices](Measurement-devices) > [Gas counter modules](Gas-counter-modules)
+> [Wiki](Home) > [Measurement devices](Measurement-devices) > [Gas Counter Modules](Gas-counter-modules)
 
 ## Description
 
