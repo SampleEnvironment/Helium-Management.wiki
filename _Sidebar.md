@@ -3,6 +3,7 @@
 * [Balance Devices](https://github.com/SampleEnvironment/Helium-Management/wiki/Balance-devices)
 * [Coordinators](https://github.com/SampleEnvironment/Helium-Management/wiki/Coordinators)
 * [Gas Flow Meters](https://github.com/SampleEnvironment/Helium-Management/wiki/Gas-Flow-Meters)
+* [Positions](https://github.com/SampleEnvironment/Helium-Management/wiki/Positions)
 
 # [Indicators](https://github.com/SampleEnvironment/Helium-Management/wiki/Indicators)
 * [Pressure sensors](https://github.com/SampleEnvironment/Helium-Management/wiki/Pressure-sensors)
