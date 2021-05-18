@@ -6,7 +6,7 @@
 * [Positions](https://github.com/SampleEnvironment/Helium-Management/wiki/Positions)
 
 # [Indicators](https://github.com/SampleEnvironment/Helium-Management/wiki/Indicators)
-* [Pressure sensors](https://github.com/SampleEnvironment/Helium-Management/wiki/Pressure-sensors)
+* [Pressure Sensors](https://github.com/SampleEnvironment/Helium-Management/wiki/Pressure-Sensors)
 * [Thermometers](https://github.com/SampleEnvironment/Helium-Management/wiki/Thermometers)
 * [Contamination sensors](https://github.com/SampleEnvironment/Helium-Management/wiki/Contamination-sensors)
 
