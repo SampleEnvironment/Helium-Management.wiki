@@ -1,4 +1,4 @@
-This installation procedure assumes that you use a freshly installed Windows computer e.g. running Windows Server 16.
+This installation procedure assumes that you use a freshly installed Windows computer e.g. running Windows Server 16. It installs the latest release of MySQL 5.7 and the Helium Management Software deployed late November 2020.
 
 1. Download the latest version of the Helium Management Software. For the moment, the binaries can only be downloaded from the HZB cloud.
 
