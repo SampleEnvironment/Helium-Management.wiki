@@ -1,3 +1,7 @@
+# How To
+* [Install](https://github.com/SampleEnvironment/Helium-Management/wiki/Install)
+* Configure (tbc)
+
 # Database
 * [Introduction](https://github.com/SampleEnvironment/Helium-Management/wiki)
 * [Overview](https://github.com/SampleEnvironment/Helium-Management/wiki/Overview-of-the-Database)
