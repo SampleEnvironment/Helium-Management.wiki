@@ -1,4 +1,4 @@
-> [Wiki](Home) > [Measurement devices](Measurement-devices) > [Level meters](Level-meters)
+> [Wiki](Home) > [Measurement devices](Measurement-devices) > [Level Meters](Level-Meters)
 
 ## Description
 
