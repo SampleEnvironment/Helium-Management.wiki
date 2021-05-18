@@ -48,4 +48,4 @@ This installation procedure assumes that you use a freshly installed Windows com
 > * Open "Windows Firewall Advanced Security" and open UDP Ports 30718, 43282, 43283
 > * Launch CPR as administrator
 > * Click on "Add/Remove" to add COM ports. In the Settings section, enter the IP address and port number 10001.
-> * Click on "Add Rx Port" to allow the traffic through the firewall (if it is enabled).
+> * Click on "Add Rx Port/Users/lelievre/Desktop/CPR-Screenshot.png" to allow the traffic through the firewall (if it is enabled).
