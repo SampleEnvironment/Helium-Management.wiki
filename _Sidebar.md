@@ -1,4 +1,5 @@
 # Database
+* [Object Classes](https://github.com/SampleEnvironment/Helium-Management/wiki/Object-Classes)
 * [Object Types](https://github.com/SampleEnvironment/Helium-Management/wiki/Object-Types)
 * [Objects](https://github.com/SampleEnvironment/Helium-Management/wiki/Objects)
 * [Measurements](https://github.com/SampleEnvironment/Helium-Management/wiki/Measurements)
