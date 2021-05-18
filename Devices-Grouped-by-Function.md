@@ -11,6 +11,9 @@ The storage function is comprised of devices used to store Helium or Nitrogen in
 Gas flow meters are devices used to measure the flow of gas.
 
 ## [Positions](Positions)
+The Position function is made so that the HLM software can track and manage important physical locations in a facility. In the HLM database, a position refers to a pre-determined physical location where you can have equipment.
+
+For example, locations where experiments can be done and that would use liquid Helium taken from vessels is a position used for feeding the system.
 
 ## [Measurement devices](Measurement-Devices)
 The Measdevice function is made for devices used to take measurements of parameters related to other devices and then send the data to the HLM server. They are devices attached to other devices such as gas counters or vessels, that send the data to the server through the communications network, and can also take the measurement in the first place.
