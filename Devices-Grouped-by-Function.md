@@ -8,6 +8,7 @@ The Balance function is made for devices used to weigh the contents of vessels o
 The storage function is comprised of devices used to store Helium or Nitrogen in gas or liquid form. The storage object classes are: [Vessels](Vessels), [Cryostats](Cryostats), [Gas Bladders](Gas-Bladders), [Gas Tanks](Gas-Tanks) and [Gas Bundles](Gas-Bundles)
 
 ## [Gas flow meters](Gas-flow-meters)
+Gas flow meters are devices used to measure the flow of gas.
 
 ## [Positions](Positions)
 
