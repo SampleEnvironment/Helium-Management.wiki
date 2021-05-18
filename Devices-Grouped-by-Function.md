@@ -16,4 +16,6 @@ The indicator function is for devices that are used to measure a single paramete
 
 An indicator can be a thermometer, pressure sensor, contamination sensor, and so on.
 
+Indicator object classes: [pressure sensors](Pressure-Sensors), [thermometers](Thermometers), [contamination sensors](Contamination-sensors)
+
 ## [Valves](Valves)
