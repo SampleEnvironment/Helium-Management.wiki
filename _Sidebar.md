@@ -14,7 +14,7 @@
 * [Display Groups](https://github.com/SampleEnvironment/Helium-Management/wiki/Display-Groups)
 * [Devices Grouped by Function](https://github.com/SampleEnvironment/Helium-Management/wiki/Devices-Grouped-by-Function)
 
-## Indicators
+### Indicators
 * [Pressure Sensors](https://github.com/SampleEnvironment/Helium-Management/wiki/Pressure-Sensors)
 * [Thermometers](https://github.com/SampleEnvironment/Helium-Management/wiki/Thermometers)
 * [Contamination sensors](https://github.com/SampleEnvironment/Helium-Management/wiki/Contamination-sensors)
