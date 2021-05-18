@@ -1,5 +1,5 @@
 # Database
-* [Display Groups]()
+* [Display Groups](https://github.com/SampleEnvironment/Helium-Management/wiki/Display-Groups)
 
 # [Indicators](https://github.com/SampleEnvironment/Helium-Management/wiki/Indicators)
 * [Pressure Sensors](https://github.com/SampleEnvironment/Helium-Management/wiki/Pressure-Sensors)
