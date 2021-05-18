@@ -14,5 +14,5 @@ For example, level meters are attached to vessels and they measure how much Heli
 
 [Gas Counter Modules](Gas-Counter-Modules)
 
-[Helium Level module](Helium-Level-module)
+[Helium Level Module](Helium-Level-Module)
 
