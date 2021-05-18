@@ -10,7 +10,7 @@ For example, level meters are attached to vessels and they measure how much Heli
 
 ## Measurement device object classes
 
-[Level meters](Level-meters)
+[Level Meters](Level-Meters)
 
 [Gas counter modules](Gas-counter-modules)
 
