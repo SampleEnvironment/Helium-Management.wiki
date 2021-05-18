@@ -49,3 +49,5 @@ This installation procedure assumes that you use a freshly installed Windows com
 > * Launch CPR as administrator
 > * Click on "Add/Remove" to add COM ports. In the Settings section, enter the IP address and port number 10001.
 > * Click on "Add Rx Port/Users/lelievre/Desktop/CPR-Screenshot.png" to allow the traffic through the firewall (if it is enabled).
+>
+>![CPR Screenshot](https://github.com/SampleEnvironment/Helium-Management/blob/master/img/CPR-Screenshot.png?raw=true)
