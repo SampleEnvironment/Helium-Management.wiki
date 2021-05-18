@@ -2,17 +2,17 @@
 * [Display Groups](https://github.com/SampleEnvironment/Helium-Management/wiki/Display-Groups)
 * [Devices Grouped by Function](https://github.com/SampleEnvironment/Helium-Management/wiki/Devices-Grouped-by-Function)
 
-# [Indicators](https://github.com/SampleEnvironment/Helium-Management/wiki/Indicators)
+# Indicators
 * [Pressure Sensors](https://github.com/SampleEnvironment/Helium-Management/wiki/Pressure-Sensors)
 * [Thermometers](https://github.com/SampleEnvironment/Helium-Management/wiki/Thermometers)
 * [Contamination sensors](https://github.com/SampleEnvironment/Helium-Management/wiki/Contamination-sensors)
 
-# [Measurement Devices](https://github.com/SampleEnvironment/Helium-Management/wiki/Measurement-devices)
+# Measurement Devices
 * [Level Meters](https://github.com/SampleEnvironment/Helium-Management/wiki/Level-Meters)
 * [Gas Counter Modules](https://github.com/SampleEnvironment/Helium-Management/wiki/Gas-counter-modules)
 * [Helium Level Module](https://github.com/SampleEnvironment/Helium-Management/wiki/Helium-Level-Module)
 
-# [Storage Devices](https://github.com/SampleEnvironment/Helium-Management/wiki/Storage-Devices)
+# Storage Devices
 * [Vessels](https://github.com/SampleEnvironment/Helium-Management/wiki/Vessels)
 * [Cryostats](https://github.com/SampleEnvironment/Helium-Management/wiki/Cryostats)
 * [Gas Bladders](https://github.com/SampleEnvironment/Helium-Management/wiki/Gas-Bladders)
