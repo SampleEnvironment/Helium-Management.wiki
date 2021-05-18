@@ -1,4 +1,5 @@
 ## [Coordinators](Coordinators)
+The coordinator function is for devices that are used to coordinate the flow information regarding the Helium Recovery System through the network so that it reaches the database.
 
 ## [Balance devices](Balance-devices)
 The Balance function is made for devices used to weigh the contents of vessels or other devices.
