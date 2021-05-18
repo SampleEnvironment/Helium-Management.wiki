@@ -4,6 +4,7 @@
 * [Coordinators](https://github.com/SampleEnvironment/Helium-Management/wiki/Coordinators)
 * [Gas Flow Meters](https://github.com/SampleEnvironment/Helium-Management/wiki/Gas-Flow-Meters)
 * [Positions](https://github.com/SampleEnvironment/Helium-Management/wiki/Positions)
+* [Valves](https://github.com/SampleEnvironment/Helium-Management/wiki/Valves)
 
 # [Indicators](https://github.com/SampleEnvironment/Helium-Management/wiki/Indicators)
 * [Pressure Sensors](https://github.com/SampleEnvironment/Helium-Management/wiki/Pressure-Sensors)
