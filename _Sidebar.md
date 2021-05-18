@@ -1,10 +1,3 @@
-# Devices
-* [Balance Devices](https://github.com/SampleEnvironment/Helium-Management/wiki/Balance-devices)
-* [Coordinators](https://github.com/SampleEnvironment/Helium-Management/wiki/Coordinators)
-* [Gas Flow Meters](https://github.com/SampleEnvironment/Helium-Management/wiki/Gas-Flow-Meters)
-* [Positions](https://github.com/SampleEnvironment/Helium-Management/wiki/Positions)
-* [Valves](https://github.com/SampleEnvironment/Helium-Management/wiki/Valves)
-
 # [Indicators](https://github.com/SampleEnvironment/Helium-Management/wiki/Indicators)
 * [Pressure Sensors](https://github.com/SampleEnvironment/Helium-Management/wiki/Pressure-Sensors)
 * [Thermometers](https://github.com/SampleEnvironment/Helium-Management/wiki/Thermometers)
@@ -21,3 +14,10 @@
 * [Gas Bladders](https://github.com/SampleEnvironment/Helium-Management/wiki/Gas-Bladders)
 * [Gas Tanks](https://github.com/SampleEnvironment/Helium-Management/wiki/Gas-Tanks)
 * [Gas Bundles](https://github.com/SampleEnvironment/Helium-Management/wiki/Gas-Bundles)
+
+# Other Devices
+* [Balance Devices](https://github.com/SampleEnvironment/Helium-Management/wiki/Balance-devices)
+* [Coordinators](https://github.com/SampleEnvironment/Helium-Management/wiki/Coordinators)
+* [Gas Flow Meters](https://github.com/SampleEnvironment/Helium-Management/wiki/Gas-Flow-Meters)
+* [Positions](https://github.com/SampleEnvironment/Helium-Management/wiki/Positions)
+* [Valves](https://github.com/SampleEnvironment/Helium-Management/wiki/Valves)
