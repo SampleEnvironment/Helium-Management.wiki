@@ -24,3 +24,4 @@ For example, level meters are attached to vessels and they measure how much Heli
 The indicator function is for devices that are used to measure a single parameter and display it, without further functionality. They are used so that values that are too low or to high are detected and alarms are activated. An indicator can be a thermometer, pressure sensor, contamination sensor, and so on. The indicator object classes are: [Pressure sensors](Pressure-Sensors), [Thermometers](Thermometers), [Contamination sensors](Contamination-sensors)
 
 ## [Valves](Valves)
+Valves are devices used to block or unblock the flow of liquids or gases, which is usually liquid or gas Helium for the HLM system.
