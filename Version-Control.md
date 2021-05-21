@@ -7,7 +7,7 @@ Version control was introduced to the GAM data base on 21 May 2021 in order
 | Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
 | ------------- | ------------- | ------------- | ------------- |------------- |
 | VER_ID  | ID of function  | 24-bit Integer | Yes | It is the primary key. It is automatically incremented, no need to set it manually. | 
-| VER_MAJOR  | main version number | Number | Yes |
-| VER_MINOR  | sub version number | Number | Yes |
-| VER_DATE  | date aand time of the installation of the version / update | DateTime | No |
+| VER_MAJOR  | main version number | 24-bit Integer | Yes |
+| VER_MINOR  | sub version number | 24-bit Integer | Yes |
+| VER_DATE  | date aand time of the installation of the version / update | String showing date in YYYY-MM-DD hh:mm:ss format | No |
 | VER_COMMENT | Comments related to this version / update | String, up to 1000 bytes in size | No |
