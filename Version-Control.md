@@ -13,4 +13,4 @@ The minor version number indicates minor changes which might not be relevant for
 | VER_MAJOR  | Major version number | 24-bit Integer | Yes | With the implementation of the version control the version is set to 1.0 |
 | VER_MINOR  | Minor version number | 24-bit Integer | Yes |
 | VER_DATE  | Date and time of the installation of the version / update | String showing date in YYYY-MM-DD hh:mm:ss format | Yes |
-| VER_COMMENT | Comments related to this version / update | String, up to 1000 bytes in size | No | Information about the version / update |
+| VER_COMMENT | Comments related to this version / update | String, up to 1000 bytes in size | No | This field may contain any information about the version / update. |
