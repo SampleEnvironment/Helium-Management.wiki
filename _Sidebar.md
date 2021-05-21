@@ -5,7 +5,7 @@
 # Database
 * [Introduction](https://github.com/SampleEnvironment/Helium-Management/wiki)
 * [Overview](https://github.com/SampleEnvironment/Helium-Management/wiki/Overview-of-the-Database)
-* [Version Control](https://github.com/SampleEnvironment/Helium-Management/wiki/VersionControl)
+* [Version Control](https://github.com/SampleEnvironment/Helium-Management/wiki/Version-Control)
 * [Functions](https://github.com/SampleEnvironment/Helium-Management/wiki/Functions)
 * [Object Classes](https://github.com/SampleEnvironment/Helium-Management/wiki/Object-Classes)
 * [Object Types](https://github.com/SampleEnvironment/Helium-Management/wiki/Object-Types)
