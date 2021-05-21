@@ -15,8 +15,8 @@ There is a one to many relationship between the `GAM_IMAGE` and `GAM_COORDINATE`
 | IMG_ID  | ID of image | 24-bit Integer | Yes | It is the primary key. It is automatically incremented, no need to set it manually. | 
 | IMG_BLOB | Represents the actual image file of the floor plan | Byte string up to 65,638 bytes in size | No |
 | IMG_NAME | Name of this floor plan | String, up to 50 bytes in size | Yes |
-| IMG_COMMENT | Comments regarding this floor plan | String, up to 1000 bytes in size | No |
+| IMG_COMMENT | Comments regarding this floor plan | String, up to 1000 bytes in size | No | Changed from mandatory to not mandatory in Version 1.0 (21 May 2021 KK) |
 | IMG_DIAMETER | **To be decided later (2-3 months).** | 32-bit Integer | No |
-| IMG_FILENAME | File name of this floor plan | String, up to 200 bytes in size | YES |
+| IMG_FILENAME | File name of this floor plan | String, up to 200 bytes in size | YES | Introduced in version 1.0 (21 May 2021 KK) |
 | IMG_OUTOFOPERATION | If the image is out of operation, 0 by default. | Integer from 0 to 9 | Yes | You never should clear objects, object types or object classes (or anything else) from the database as old measurements will reference to it. 
 | IMG_NW_ID  | ID of the network the floor plan belongs to | 24-bit Integer | Yes | It is a foreign key to the primary key of the [GAM_NETWORK table](https://github.com/SampleEnvironment/He-Management/wiki#network-table). |
