@@ -2,6 +2,9 @@ Version control was introduced to the GAM database on 21 May 2021 in order to
 * keep track of the changes to the GAM database
 * ensure the correct interplay between the GAM database and the software tools that make use of the GAM database.
 
+The major version number MUST be the same for the GAM database and any program that is using the GAM database. 
+The minor version number indicates minor changes which might not be relevant for all programs acessing the GAM database. So for most Helium Management programs there is just a minimum minor version number requested. For example the HM
+
 #### Object function table
 
 | Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
