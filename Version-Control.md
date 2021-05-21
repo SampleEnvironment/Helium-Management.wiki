@@ -9,5 +9,5 @@ Version control was introduced to the GAM data base on 21 May 2021 in order
 | VER_ID  | ID of function  | 24-bit Integer | Yes | It is the primary key. It is automatically incremented, no need to set it manually. | 
 | VER_MAJOR  | Main version number | 24-bit Integer | Yes | With the implementation of the version control the version is set to 1.0 |
 | VER_MINOR  | Sub version number | 24-bit Integer | Yes |
-| VER_DATE  | Date aand time of the installation of the version / update | String showing date in YYYY-MM-DD hh:mm:ss format | No |
+| VER_DATE  | Date and time of the installation of the version / update | String showing date in YYYY-MM-DD hh:mm:ss format | Yes |
 | VER_COMMENT | Comments related to this version / update | String, up to 1000 bytes in size | No |
