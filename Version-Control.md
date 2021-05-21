@@ -1,3 +1,13 @@
 Version control was introduced to the GAM data base on 21 May 2021 in order 
 * to keep track of the changes to the GAM data base
 * to ensure the correct interplay between the GAM data base and the software tools that make unse of the GAM data base.
+
+#### Object function table
+
+| Attribute name  | Attribute meaning | Data type | Mandatory | Notes |
+| ------------- | ------------- | ------------- | ------------- |------------- |
+| VER_ID  | ID of function  | 24-bit Integer | Yes | It is the primary key. It is automatically incremented, no need to set it manually. | 
+| VER_MAJOR  | main version number | Number | Yes |
+| VER_MINOR  | sub version number | Number | Yes |
+| VER_DATE  | date aand time of the installation of the version / update | DateTime | No |
+| VER_COMMENT | Comments related to this version / update | String, up to 1000 bytes in size | No |
