@@ -36,3 +36,5 @@ Here is an example showing how to update the main server application and the dat
 
 
 4. Restart the server and check from Help / About that its version is 2.9.14.0. You should now have a VersionControl menu from which you can check that the GAM database is in version 1.1.
+
+![Screenshot](https://github.com/SampleEnvironment/Helium-Management/blob/master/img/Database_v1.1.png)
