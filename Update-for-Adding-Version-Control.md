@@ -1,4 +1,4 @@
-Here is an example showing how to update the main server application and the database. This example assumes that the server was installed as described here i.e. from `HeliumManagement_20210420.exe`, created with `gam_create_MySQL_20201126.sql` and `gam_inserts_MySQL_20201126.sql`.
+Here is an example showing how to update the main server application and the database. This example assumes that the server was installed as described here i.e. from `HeliumManagement_20220110.exe`, created with `gam_create_MySQL_20201126.sql` and `gam_inserts_MySQL_20201126.sql`.
 
 1. Download the latest version of the Helium Management Software from the HZB cloud. The 10th of January 2022, the latest version of the binary is called `HeliumManagement_20210420.exe`. Stop the server and copy this file in place of the previous version.
 
@@ -34,4 +34,4 @@ Here is an example showing how to update the main server application and the dat
 
      INSERT INTO GAM_VERSION (VER_ID, VER_MAJOR, VER_MINOR, VER_DATE, VER_COMMENT) VALUES (2, 1, 1, SYSDATE(), '18.08.2021, KK, necessary changes for levelmeter resistance readout: added field MEA_VALUE6 in table GAM_MEASUREMENT');
 
-4. Restart the server.
+4. Restart the server and check from Help / About that its version is 2.9.14.0. You should now have a VersionControl menu from which you can check that the GAM database is in version 1.1.
