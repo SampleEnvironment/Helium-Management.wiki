@@ -30,11 +30,14 @@ Here is an example showing how to update the main server application and the dat
 
     ALTER TABLE GAM_MEASUREMENT ADD ( MEA_VALUE6 DECIMAL(12,3) );
 
-> * Add the version of the database in the GAM_VERSION table:
 
-     INSERT INTO GAM_VERSION (VER_ID, VER_MAJOR, VER_MINOR, VER_DATE, VER_COMMENT) VALUES (2, 1, 1, SYSDATE(), '18.08.2021, KK, necessary changes for levelmeter resistance readout: added field MEA_VALUE6 in table GAM_MEASUREMENT');
+4. Add a first version in the database
+
+> The first version is called 1.1 and inserted into the GAM_VERSION table with:
+
+    INSERT INTO GAM_VERSION (VER_ID, VER_MAJOR, VER_MINOR, VER_DATE, VER_COMMENT) VALUES (2, 1, 1, SYSDATE(), '18.08.2021, KK, necessary changes for levelmeter resistance readout: added field MEA_VALUE6 in table GAM_MEASUREMENT');
 
 
-4. Restart the server and check from Help / About that its version is 2.9.14.0. You should now have a VersionControl menu from which you can check that the GAM database is in version 1.1.
+5. Restart the server and check from Help / About that its version is 2.9.14.0. You should now have a VersionControl menu from which you can check that the GAM database is in version 1.1.
 
 ![Screenshot](https://github.com/SampleEnvironment/Helium-Management/blob/master/img/Database_v1.1.png)
