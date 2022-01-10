@@ -8,4 +8,23 @@ Here is an example showing how to update the main server application and the dat
 > * //21.05.2021, KK: added IMG_FILENAME in table GAM_IMAGE
 > * //18.08.2021, KK: added MEA_VALUE6 in table GAM_MEASUREMENT
 
-3. 
+3. Update the database
+> * Open the Command Prompt
+> * Enter the command `mysql -u root -p` followed by the root password
+> * Create the table GAM_VERSION as shown in the `gam_create_MySQL_20210818.sql` file:
+
+    CREATE TABLE GAM_VERSION(  
+      VER_ID	MEDIUMINT not null AUTO_INCREMENT,  
+      VER_MAJOR	MEDIUMINT not null,  
+      VER_MINOR	MEDIUMINT not null,  
+      VER_DATE	DATETIME not nulll,  
+      VER_COMMENT	VARCHAR(1000),  
+      CONSTRAINT VER_ID_PK PRIMARY KEY (VER_ID));
+
+> * Add the field IMG_FILENAME in the table GAM_IMAGE:
+
+    ALTER TABLE GAM_IMAGE ADD ( IMG_FILENAME VARCHAR(200) NOT NULL )
+
+> * Add the field MEA_VALUE6 in the table GAM_MEASUREMENT:
+
+    ALTER TABLE GAM_MEASUREMENT ADD ( MEA_VALUE6 DECIMAL(12,3) )
