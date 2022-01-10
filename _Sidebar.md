@@ -1,6 +1,6 @@
 # How To
 * [Installation](https://github.com/SampleEnvironment/Helium-Management/wiki/Installation)
-* [Update (Version Control)](https://github.com/SampleEnvironment/Helium-Management/wiki/Update)
+* [Update for Adding Version Control](https://github.com/SampleEnvironment/Helium-Management/wiki/Update)
 * Configure (tbc)
 
 # Database
