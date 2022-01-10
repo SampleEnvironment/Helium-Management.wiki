@@ -24,8 +24,8 @@ Here is an example showing how to update the main server application and the dat
 
 > * Add the field IMG_FILENAME in the table GAM_IMAGE:
 
-    ALTER TABLE GAM_IMAGE ADD ( IMG_FILENAME VARCHAR(200) NOT NULL )
+    ALTER TABLE GAM_IMAGE ADD ( IMG_FILENAME VARCHAR(200) NOT NULL );
 
 > * Add the field MEA_VALUE6 in the table GAM_MEASUREMENT:
 
-    ALTER TABLE GAM_MEASUREMENT ADD ( MEA_VALUE6 DECIMAL(12,3) )
+    ALTER TABLE GAM_MEASUREMENT ADD ( MEA_VALUE6 DECIMAL(12,3) );
