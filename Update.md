@@ -10,7 +10,7 @@ Here is an example showing how to update the main server application and the dat
 
 3. Update the database
 > * Open the Command Prompt
-> * Enter the command `mysql -u root -p` followed by the root password
+> * Enter the command `C:\Program Files\MySQL\MySQL Server 5.7\bin\mysql.exe -u root -p` followed by the root password
 > * Create the table GAM_VERSION as shown in the `gam_create_MySQL_20210818.sql` file:
 
     CREATE TABLE GAM_VERSION(  
