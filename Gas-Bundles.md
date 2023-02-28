@@ -21,6 +21,7 @@ The amount of gas in gas bundles is measured in liquid litres. A liquid litre re
 | Measurement number  | Parameter being measured | Unit |
 | ------------- | ------------- | ------------- |
 | 1 | Pressure | mbar |
+| 2 | Pressure 2 | mbar |
 | 3 | Battery | percentage |
 | 4 | Temperature | K |
 | 5 | Helium content | litres |
