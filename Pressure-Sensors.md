@@ -8,7 +8,7 @@ The pressure sensor class has a **position type** of 1.
 
 | Measurement number  | Parameter being measured | Unit |
 | ------------- | ------------- | ------------- |
-| 1 | Pressure | mbar |
+| 1 | Pressure | bar |
 
 ## Pressure sensor object types
 
