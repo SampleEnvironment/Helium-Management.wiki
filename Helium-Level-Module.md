@@ -14,9 +14,9 @@ Helium content is measured in liquid litres (meaning amount of Helium gas equiva
 
 | Measurement number  | Parameter being measured | Unit |
 | ------------- | ------------- | ------------- |
-| 1 | CH1 Level | % |
-| 2 | CH2 Level | % |
-| 3 | Ch3 Level | % |
+| 1 | CH1 Level (Helium) | % |
+| 2 | CH2 Level (optional, LN2) | % |
+| 3 | Ch3 Level (optioanl, LN2) | % |
 | 4 | not used |  |
 | 5 | Helium content | litres |
 
