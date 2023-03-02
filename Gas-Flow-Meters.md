@@ -16,7 +16,7 @@ _Image of a gas counter:_
 
 ### Comments
 
-Gas counters measure the volume of gas in liquid litres, and the flow in liquid litres/hour.
+Gas counters measure the volume of gas. The readout of a gas counter is done by gas counter modules (for more information on the measurement: see gas counter modules).
 
 ## Gas counter object type
 
