@@ -22,7 +22,7 @@ The amount of gas in gas bladders is measured in liquid litres. A liquid litre r
 | ------------- | ------------- | ------------- |
 | 1 | Level | percentage |
 | 2 | Pressure | bar |
-| 3 | Battery | percentage |
+| 3 | Battery (optional) | percentage |
 | 4 | Temperature | K |
 | 5 | Helium content | litres |
 
