@@ -20,7 +20,9 @@ Gas counters measure the volume of gas in liquid litres, and the flow in liquid 
 
 ## Gas counter object type
 
-By default, the Gas counter object class only has one object type in the database. It is called Gas counter default.
+Each gas counter type needs its own object type in the data base. 
+
+As example the settings for the default object type for gas counters "Gas counter default" is given below.
 The attribute values specific to this object type are:
 
 | Attribute name | Value |
