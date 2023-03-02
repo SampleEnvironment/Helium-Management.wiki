@@ -17,7 +17,7 @@ The amount of gas in gas tanks is measured in liquid litres. A liquid litre refe
 
 | Measurement number  | Parameter being measured | Unit |
 | ------------- | ------------- | ------------- |
-| 1 | Pressure | bar |
+| 1 | Pressure (primary reading) | bar |
 | 2 | Pressure (alternative reading, optional) | bar |
 | 3 | Battery (optional) | percentage |
 | 4 | Temperature | K |
