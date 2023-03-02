@@ -32,11 +32,11 @@ This installation procedure assumes that you use a freshly installed Windows com
 
 6. Create tables
 > * Access the created database with `USE helium;`
-> * Create tables from the provide SQL file with `SOURCE C:\Users\lelievre\Desktop\gam_create_MySQL_20201126.sql;`
+> * Create tables from the latest provided SQL file (gam_create_MySQL_********.sql) with e.g. `SOURCE C:\Users\lelievre\Desktop\gam_create_MySQL_20201126.sql;`
 > * (Replace tabs with spaces if needed in the .sql file)
 
 7. Add data required to run the server app
-> * Insert data from the provided SQL file with `SOURCE C:\"Users\lelievre\Desktop\gam_inserts_MySQL_20201126.sql;`
+> * Insert data from the latest provided SQL file (gam_inserts_MySQL_********.sql) with e.g. `SOURCE C:\"Users\lelievre\Desktop\gam_inserts_MySQL_20201126.sql;`
 
 8. Create a user 'helium' with appropriate permissions for the server application
 > * `CREATE USER IF NOT EXISTS helium IDENTIFIED BY '<PASSWORD>';`
