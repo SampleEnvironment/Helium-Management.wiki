@@ -13,7 +13,7 @@ This can be helpful to e.g.
 | OI_DATE_CHANGED  | Date and time of the last change of the entry | String showing date in YYYY-MM-DD hh:mm:ss format | No |
 | OI_USER_ID | ID of the user creating the entry | 24-bit Integer | Yes | Relates to the table GAM_USER |
 | OI_USER_CHANGED_ID  | ID of the user creating the entry | 24-bit Integer | No | Relates to the table GAM_USER |
-| OI_INFOTEXT  | Here is the information | string, max 1000 chars | Yes |
+| OI_INFOTEXT  | Here is the information | String, max 1000 chars | Yes |
 | OI_INFOTYPE  | Defines, which type of information is given | Integer, three digits | No | Values: 0: 'info' (default), 1: 'task', 2: 'warning', 3: 'error', 4: 'in processing',  5: 'completed/obsolete'|
 | OI_HIDE  | Show info or hide it | Integer, one digit  | No | Values: 0 (false, default), 1 (true, hidden) |
 
