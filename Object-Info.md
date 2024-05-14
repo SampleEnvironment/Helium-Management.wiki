@@ -1,7 +1,11 @@
 The table GAM_OBJECTINFO was introduced to the GAM database with version 1.3 end of 2023 in order to exchange information on single objects. 
-This can be helpful to e.g.
+This can be helpful to 
 * keep track of defect equipment and the necessary repair
 * remind the acting personnel to e.g. control the parameter settings for a specific vessel.
+
+An Object Info entry is created giving information on a specific object. The creator of the entry and the creation date and time is saved. The entry can be modified, the aothor and the date and time of the last change is saved. Object Infos are categorised in 6 types (see section INFOTYPE in table below). The type might change from e.g. 'task' over 'in processing' to 'completed/obsolete' representing the progress of the work on the possible problem.
+
+The information on the creator and the last author of an Object Info entry is contained in the table GAM_USER. A default user 'anonymous' is forseen as a standard.
 
 #### Object info table
 
