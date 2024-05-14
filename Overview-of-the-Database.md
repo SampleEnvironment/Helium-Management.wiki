@@ -6,10 +6,14 @@ Objects are classified into **object types**, which are themselves classified in
 
 For each object, the database can store measurements whose meaning is again defined by the object class. Each object can have its own display format, which specifies the levels at which alarms are activated for the values in the measurements.
 
-In addition, the database stores relationships between individual devices, which are used for the graphical representation of the network on the web client.
+In addition, the database stores relationships between individual objects, which are used different purposes. One example is the relation between positions which represent the network of the helium recovery system. These realtions can be used for the graphical representation of the network on the web client and for analysing the Helium gas flow through the network. A second example is the relation between a device and a position localising the device in the network. A third example is the relation between a measurement module (e.g. a levelmeter) and an object (e.g. a vessel) which defines to which object the measurement finally is related to.
 
-Finally, the database has the `GAM_COORDINATE`, `GAM_DISPLAYGROUP`, `GAM_IMAGE` and `GAM_NETWORK` tables, which provide information used for the graphical UI representation of the helium management system.
+The database has the `GAM_COORDINATE`, `GAM_DISPLAYGROUP`, and `GAM_IMAGE` tables, which provide information used for the graphical UI representation of the helium management system and the and `GAM_NETWORK` table which allow for separate analysis and graphical representation of closed helium recovery systems.
 
-Below you can see the Entity Relationship Diagram of the database:
+In the GAM_VERSION table we keep track of the updates to the GAM database.
+
+The GAM_USER table allows together with the GAM_OBJECTINFO table for the exchange of information concerning individual objects (e.g. when a vessel has to be repaired or the parameters of a vessel have to be checked). 
+
+Below you can see the Entity Relationship Diagram of the database (unfortunately outdated, has to be replaced):
 
 ![ERD](ERD.PNG)
