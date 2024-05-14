@@ -10,11 +10,11 @@ This can be helpful to e.g.
 | OI_ID  | ID of object info  | 24-bit Integer | Yes | It is the primary key. It is automatically incremented, no need to set it manually. | 
 | OI_OBJECT_ID  | ID of the object to which the object info is related to | 24-bit Integer | Yes |  
 | OI_DATE  | Date and time of the creation of the entry  | String showing date in YYYY-MM-DD hh:mm:ss format | Yes |
-| OI_DATE_CHANGED  | Date and time of the installation of the version / update | String showing date in YYYY-MM-DD hh:mm:ss format | Yes |
-| OI_USER_ID | Comments related to this version / update | String, up to 1000 bytes in size | No | This field may contain any information about the version / update and possibly who installed the version / update. |
-| OI_USER_CHANGED_ID  | Minor version number | 24-bit Integer | Yes |
-| OI_INFOTEXT  | Minor version number | 24-bit Integer | Yes |
-| OI_INFOTYPE  | Minor version number | 24-bit Integer | Yes |
-| OI_HIDE  | Minor version number | 24-bit Integer | Yes |
+| OI_DATE_CHANGED  | Date and time of the last change of the entry | String showing date in YYYY-MM-DD hh:mm:ss format | No |
+| OI_USER_ID | ID of the user creating the entry | 24-bit Integer | Yes | Relates to the table GAM_USER |
+| OI_USER_CHANGED_ID  | ID of the user creating the entry | 24-bit Integer | No | Relates to the table GAM_USER |
+| OI_INFOTEXT  | Here is the information | string, max 1000 chars | Yes |
+| OI_INFOTYPE  | Minor version number | Integer, three digits | No | default 0 |
+| OI_HIDE  | Show info or hide it | Integer, one digit  | No | Values: 0 (false, default), 1 (true, hidden) |
 
 
