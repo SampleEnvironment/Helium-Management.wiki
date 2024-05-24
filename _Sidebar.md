@@ -12,6 +12,7 @@
 * [Object Types](https://github.com/SampleEnvironment/Helium-Management/wiki/Object-Types)
 * [Objects](https://github.com/SampleEnvironment/Helium-Management/wiki/Objects)
 * [Object Info](https://github.com/SampleEnvironment/Helium-Management/wiki/Object-Info)
+* [User](https://github.com/SampleEnvironment/Helium-Management/wiki/User)
 * [Measurements](https://github.com/SampleEnvironment/Helium-Management/wiki/Measurements)
 * [Display Formats](https://github.com/SampleEnvironment/Helium-Management/wiki/Display-Formats)
 * [Object Relationships](https://github.com/SampleEnvironment/Helium-Management/wiki/Object-Relationships)
