@@ -13,8 +13,8 @@ The information on the creator and the last author of an Object Info entry is co
 | ------------- | ------------- | ------------- | ------------- |------------- |
 | OI_ID  | ID of object info  | 24-bit Integer | Yes | It is the primary key. It is automatically incremented, no need to set it manually. | 
 | OI_OBJECT_ID  | ID of the object to which the object info is related to | 24-bit Integer | Yes |  
-| OI_DATE  | Date and time of the creation of the entry  | String showing date in YYYY-MM-DD hh:mm:ss format | Yes |
-| OI_DATE_CHANGED  | Date and time of the last change of the entry | String showing date in YYYY-MM-DD hh:mm:ss format | No |
+| OI_DATE  | Date and time of the creation of the entry  | Date/Time format | Yes |
+| OI_DATE_CHANGED  | Date and time of the last change of the entry | Date/Time format | No |
 | OI_USER_ID | ID of the user creating the entry | 24-bit Integer | Yes | Relates to the table GAM_USER |
 | OI_USER_CHANGED_ID  | ID of the user creating the entry | 24-bit Integer | No | Relates to the table GAM_USER |
 | OI_INFOTEXT  | Here is the information | String, max 1000 chars | Yes |
