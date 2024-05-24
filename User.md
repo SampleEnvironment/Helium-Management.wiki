@@ -18,7 +18,7 @@ A default, generic user 'anonymous' is expected as a standard and is to be creat
 | USR_ID  | ID of user  | Integer | Yes | It is the primary key. It is automatically incremented, no need to set it manually. | 
 | USR_NAME  | Name of the user, last lame if personal user | String, max 50 chars | Yes | Main part of the user's name |
 | USR_FIRSTNAME | First name of the personal user | String, max 50 chars | No | | 
-| USR_INACTIVE | Flag indicating | Integer, one digit | No | NULL or 0 means: active user |
+| USR_INACTIVE | Flag indicating | Integer, one digit | No | NULL or 0 means: active user, value 1 means: user inactive |
 | USR_EMAILADDRESS | E-mail address of the user if applicable | String, max 100 chars | No | might get useful for future applications |
 | USR_COMMENT | Comment on the user | String, max 1000 chars | No | 
 | USR_ROLE | user role/group | Integer, three digits | No | Values: NULL or 0: 'no role', 1: 'generic', 2: 'personal', 3: 'advanced', 4: 'admin' |
