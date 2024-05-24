@@ -3,7 +3,7 @@ This can be helpful to
 * identify the person who entered a specific information on an object
 * later possibly regulate the access to some parts of the Heliummanagement system functionalities
 
-Users can belong to different user groups.Presently there are the groups
+Users can belong to different user groups having different roles. Presently there are the groups/roles
 * generic: for generic users such as 'anonymous', (value 1) 
 * personal: for individual users such as "Mustermann, Max", (value 2)
 * advanced: with higher rights (future use), (value 3)
