@@ -1,4 +1,4 @@
-Here is an example showing how to update the database from the application. This example assumes that version control was installed as described [here](https://github.com/SampleEnvironment/Helium-Management/wiki/Update-for-Adding-Version-Control) and updated to version 1.2.
+Here is an example showing how to update the database from the application. This example assumes that version control was installed as described [here](https://github.com/SampleEnvironment/Helium-Management/wiki/Update-for-Adding-Version-Control) and [updated to version 1.2](https://github.com/SampleEnvironment/Helium-Management/wiki/Update-GAM-Database-to-Version-1.2).
 
 1. Before updating the database, make a backup! Below, as an example, it is assumed that you created a 'Backups' folder on your Desktop to store backups of the database.
 
@@ -6,9 +6,9 @@ Here is an example showing how to update the database from the application. This
     * Navigate to the folder `C:\Program Files\MySQL\MySQL Server 5.7\bin`
     * Enter the command `mysqldump -u root -p helium > C:\Users\helium\Desktop\Backups\2024-06-24.sql` followed by the root password.
 
-2. In the Helium Management app, go to the 'Version Control' menu and and click on 'GAM Version Info'. Check that the version 1.1 is installed. If not, return to [this page](https://github.com/SampleEnvironment/Helium-Management/wiki/Update-for-Adding-Version-Control) and perform the update.
+2. In the Helium Management app, go to the 'Version Control' menu and and click on 'GAM Version Info'. Check that the version 1.2 is installed.
 
-    ![image](https://github.com/SampleEnvironment/Helium-Management/assets/7103032/454f03eb-23b5-4394-a0c5-9d625e881100)
+    ![image](https://github.com/SampleEnvironment/Helium-Management/assets/7103032/6104071f-d733-4b3b-93d9-7ec69a5e2059)
 
 3. Still in the Helium Management app, go to the 'Settings' menu and click on 'Control Panel'. Note the username of the MySQL account accessing the database (`helium` in the screenshot shown below):
 
@@ -28,15 +28,15 @@ Here is an example showing how to update the database from the application. This
         ![image](https://github.com/SampleEnvironment/Helium-Management/assets/7103032/af1930a5-8aaf-4e18-813e-24a535cd4c92)
 
 
-6. Download the `GAMupdate_ver1_2_from_ver_1_1_mysql_20230310.guf` file from the HZB cloud.
+6. Download the `GAMupdate_ver1_3_from_ver_1_2_mysql_20230901.guf` file from the HZB cloud. Check that the SYSDATE() commands 3 and 4 are followed by parentheses.
 
 7. Relaunch the Helium Management app. Go to the 'Version Control' menu and and click on 'GAM Update'. Click on the [Load GAM file] button, select the downloaded file and load it. The window shows the SQL commands that will be applied to update the database:
 
-    ![image](https://github.com/SampleEnvironment/Helium-Management/assets/7103032/15a14963-0fea-43a4-a126-4f7c8fb951da)
+    ![image](https://github.com/SampleEnvironment/Helium-Management/assets/7103032/2e2db212-7c1a-4200-9bd2-ed777d1ceacf)
 
 8. Click on the [Apply] button to update the database. Then, go to the 'Version Control' menu and and click on 'GAM Version Info':
 
-    ![image](https://github.com/SampleEnvironment/Helium-Management/assets/7103032/d6977ff2-38d2-420b-a587-bf8d6ee1583f)
+    ![image](https://github.com/SampleEnvironment/Helium-Management/assets/7103032/c45852f2-34a8-473b-8bbf-9f782e0e6096)
 
 9. Close the Helium Management app.
 
