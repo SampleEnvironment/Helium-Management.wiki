@@ -18,7 +18,7 @@ This installation procedure assumes that you use a freshly installed Windows com
 
 4. Add MySQL server path to known apps
 > * Open the File Explorer
-> * Navigate to the `C:/Program Files/MySQL/MySQL Server 5.7`
+> * Navigate to the folder `C:/Program Files/MySQL/MySQL Server 5.7`
 > * Hold down the shift key and then right-click the bin folder, then select copy as a path
 > * Open the Windows 10 settings, search "Environment Variables", select "Edit env. variables for your account"
 > * Under the user variables section, select the variable Path, and then click the Edit button
