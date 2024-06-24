@@ -38,10 +38,20 @@ Here is an example showing how to update the database from the application. This
 
     ![image](https://github.com/SampleEnvironment/Helium-Management/assets/7103032/d6977ff2-38d2-420b-a587-bf8d6ee1583f)
 
-9. Once the update completed, put back the appropriate grants to user `helium` with the commands:
+9. Close the Helium Management app.
+
+10. The update being complete, put back the appropriate grants to user `helium` with the commands:
 
     * `REVOKE ALL ON helium.* FROM helium;`
     * `GRANT DELETE, INSERT, SELECT, UPDATE ON helium.* TO helium;`
     * `SHOW GRANTS FOR helium;`
 
         ![image](https://github.com/SampleEnvironment/Helium-Management/assets/7103032/55bd759e-5385-44f5-b9fa-28ea0fda063a)
+
+10. Restart the MySQL server:
+
+    * Press [Windows+R] to open the `Run` dialog
+    * Type `services.msc` and press [Enter] to open the _Services_ window
+    * In the _Services_ window, look for the _MySQL57_ service name, select it, and click the `Restart the service` button
+
+11. Restart the Helium Management app.
