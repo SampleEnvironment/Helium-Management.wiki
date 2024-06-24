@@ -1,6 +1,7 @@
 # How To
 * [Installation](https://github.com/SampleEnvironment/Helium-Management/wiki/Installation)
 * [Update for Adding Version Control](https://github.com/SampleEnvironment/Helium-Management/wiki/Update-for-Adding-Version-Control)
+* [Update GAM to Version 1.2](https://github.com/SampleEnvironment/Helium-Management/wiki/Update-GAM-to-Version-1.2)
 * Configure (tbc)
 
 # Database
