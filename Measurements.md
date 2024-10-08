@@ -31,7 +31,7 @@ Since the weight sent by the scale represents a measurement, we need to know whi
 | MEA_VALUE5 | Fifth value of this measurement | Decimal number, with a precision of 12 and a scale of 3 | No |
 | MEA_VALUE6 | Sixth value of this measurement | Decimal number, with a precision of 12 and a scale of 3 | No |
 | MEA_VALID | Whether the measurement is valid or not. | Integer, can be 0, 1 or 2 | No | Whoever writes the data to the database decides if the measurement is valid. If `MEA_VALID` is set to 0 the measurement can not be trusted. Only if the measurement is complete and can really be trusted, `MEA_VALID` is set to 1 (true). For a warning `MEA_VALID` can be set to 2 (still a correct measurement). Example: if the parameters of a vessel are not valid, the measurement of the level is marked with `MEA_VALID` = 0. If the internal temperature sensor of a level meter is not functional, you can issue a warning (`MEA_VALID` = 2) as the level reading of the level meter is still valid.
-| MEA_BOOKINGCODE | Code that specifies if the measurements is taken when a dewar, bundle or cylinder enters the system, or leaves it. | Integer, can be 0, 1 or 2. | No | Value is 1 for book-in, 2 for book-out and 0 (or null) for measurements not from the balance program or the cylinders & bundle program.
+| MEA_BOOKINGCODE | Code that specifies if the measurements is taken when a dewar, bundle or cylinder enters the system, or leaves it. | Integer, can be NULL, 0, 1 or 2. | No | Value is 1 for book-in, 2 for book-out. The value 0 (or NULL) is set for measurements that are not representing a book-in or book-out action. 
 
 #### MEA_STATUS
 **Level Meter** forwards the status of the levelmeter <br>
