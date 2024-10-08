@@ -33,7 +33,7 @@ Helium content is measured based on the corrected volume in liquid litres (meani
 | 2 | Volume | m³ |
 | 3 | Pressure | mbar |
 | 4 | Temperature | K |
-| 5 | Corrected volume | litres liquid |
+| 5 | Corrected volume | litres (liquid) |
 | 6 | Corrected volume | m³ |
 
 ## Gas counter module object types
