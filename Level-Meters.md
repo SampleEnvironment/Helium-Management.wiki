@@ -34,6 +34,7 @@ Helium content is measured in liquid litres (meaning amount of Helium gas equiva
 | 3 | Battery | percentage |
 | 4 | Battery Temperature | K |
 | 5 | Helium content | litres |
+| 6 | Measured resistance of probe | Ohm |
 
 
 ## Level Meter object types
