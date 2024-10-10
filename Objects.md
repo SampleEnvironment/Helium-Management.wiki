@@ -33,8 +33,8 @@ Between the `GAM_OBJECT` and `GAM_DISPLAYFORMAT` tables there are 5 optional man
 | OB_LASTTIMEACTIVE | Last measurement, see notes. | String showing date in YYYY-MM-DD hh:mm:ss format | No | **Vessel:** book-in/book-out (last measurement by the balance) <br> **Levelmeter:** last measurement <br> **He. Level Module:** last measurement <br> **Gas Counter Module:** last measurement
 | OB_ACTIVE | Whether the device is active | Integer from 0 to 9 | No | `Vessel`: is on campus/booked-in
 | OB_IP | The IP address of the device | String, up to 20 bytes in size | No |
-| OB_VOLUME | Vessel Type litre volume | Decimal number, with a precision of 10 and a scale of 4 | No |
-| OB_VALUE | Value of the object. | Decimal number, with a precision of 10 and a scale of 4 | No |
+| OB_VOLUME | Volume of the object | Decimal number, with a precision of 10 and a scale of 4 | No | Is presently not used. The volume of e.g. a vessel is given by the objecttype OT_VOLUME
+| OB_VALUE | Value of the object | Decimal number, with a precision of 10 and a scale of 4 | No |
 | OB_MINVALUE | Device type-specific minimum value | Decimal number, with a precision of 10 and a scale of 4 | No | `Vessel resistance (ohm)`, `Level Meter battery voltage (volt)` 
 | OB_MAXVALUE | Device type-specific maximum value | Decimal number, with a precision of 10 and a scale of 4 | No | `Vessel resistance (ohm)`, `Level Meter battery voltage (volt)`
 | OB_CRITVALUE | Device Critical value | Decimal number, with a precision of 10 and a scale of 4 | No | `Vessel Min. Level % required for Autofill`, `Level Meter Critical Battery Capacity %`
