@@ -17,7 +17,7 @@ There is a one to many relationship between the `GAM_OBJECT` and the `GAM_COORDI
 
 There is a many to one relationship between the `GAM_OBJECT` and `GAM_DISPLAYGROUP` tables. Each display group must have one or more objects, and an object may or may not belong to a display group.
 
-Between the `GAM_OBJECT` and `GAM_DISPLAYFORMAT` tables there are 5 optional many-to-one relationships. A display format can be applied to multiple objects, and each object can have up to 5 display formats.
+Between the `GAM_OBJECT` and `GAM_DISPLAYFORMAT` tables there are 6 optional many-to-one relationships. A display format can be applied to multiple objects, and each object can have up to 5 display formats.
 
 #### Object table
 
