@@ -71,12 +71,15 @@ Between the `GAM_OBJECT` and `GAM_DISPLAYFORMAT` tables there are 5 optional man
 | OB_DISPLAYGROUP_ID  | ID of the display group this object belongs to | 24-bit Integer | No | It is a foreign key to the primary key of the [GAM_DISPLAYGROUP table](https://github.com/SampleEnvironment/He-Management/wiki#display-group-table) | 
 | OB_NW_ID  | ID of the network this object is on | 24-bit Integer | No | It is a foreign key to the primary key of the [GAM_NETWORK table](https://github.com/SampleEnvironment/He-Management/wiki#network-table) | 
 | OB_ALIASNAME  | Object alias, as the name itself can be quite cryptic. | String, up to 10 bytes in size| No | For `GasCounter`, `Position`, ... <br> In addition the `Levelmeters` need a 4 letters/digits name for the position to be transmitted to the next level meter.
+| OB_ENDOFOPERATION | Date when this object is no longer being used | String showing date in YYYY-MM-DD hh:mm:ss format | No | When an object is "Deleted" through the HM app, it is assigned an ENDOFOPERATION date within the DB. This is because objects, object types or object classes should never be cleared (or anything else) from the database as old measurements will reference to it.
 | OB_DF_ID_1 | ID of the first display format of this object. | 24-bit Integer | No | It is a foreign key to the primary key of the [GAM_DISPLAYFORMAT table](https://github.com/SampleEnvironment/He-Management/wiki#display-formats-table). |
 | OB_DF_ID_2 | ID of the second display format of this object. | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
 | OB_DF_ID_3| ID of the third display format of this object. | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
 | OB_DF_ID_4 | ID of the fourth display format of this object. | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. |
 | OB_DF_ID_5 | ID of the fifth display format of this object. | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. | 
-| OB_ENDOFOPERATION | Date when this object is no longer being used | String showing date in YYYY-MM-DD hh:mm:ss format | No | When an object is "Deleted" through the HM app, it is assigned an ENDOFOPERATION date within the DB. This is because objects, object types or object classes should never be cleared (or anything else) from the database as old measurements will reference to it.
+| OB_DF_ID_6 | ID of the sixth display format of this object. | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. | 
+| OB_FIRMWARE | Firmware of the the object. | String, up to 20 bytes in size  | No | Helps with the handling of objects of the same object type which have different communication protocols, e.g. level meters, gas counter modules. |  
+| OB_CODE | A code that might be used for controlling the access rights to the object. | String, up to 100 bytes in size  | No | Used e.g. for sections. | 
 
 #### Software Level Devices/ILM Modules - SLD Requirements
 Certain objects require an SLD/ILM Module, which will receive the measurements instead of the object. The object itself and the SLD/ILM object will have a relation, which is how the HZB app will know the measurement is for that object.
