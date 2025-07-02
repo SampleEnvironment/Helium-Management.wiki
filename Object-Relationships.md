@@ -49,7 +49,7 @@ example: bundle (object1) to position (object2)
 Reationships between positions indicate physical connections between those (gas lines). The flow direction is defined by the selection of the assigend object. **The assigned position (object1) always feeds into the other position (object2).**  
 example: position1 (object1) feeds into position2 (object2)
 
-The only exception where a position is assigned to another object is the relationship between the position and a section. Here the position is assigned to the section.  
+The only other exception where a position is assigned to another object is the relationship between the position and a section. Here the position is assigned to the section.  
 example: position1 (object1) is assigned to section1(object2)
 
 ### Relationships
