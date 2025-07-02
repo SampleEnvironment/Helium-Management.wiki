@@ -17,7 +17,7 @@ A vessel can be assigned to a section for a certain time where at the begin and 
 
 The `OR_OUTFLOW` attribute is used for relationships between a position and any another object except coordinators. It is used to specify if the object feeds into the position (before a gas counter) or drains the position (after the gas counter). This attribute impacts in addition how the object connected to the position is displayed, left or right of the position. **The value of it is 0 (or NULL) for feeding the position, and 1 for draining the position**. For relationships between coordinators and positions, this attribute will always be NULL.
 
-The `OR_SYSTEMFEED` attribute is used for relationships between a position and a gas counter module, and for relationships between a position and a section. It is used to specify, if the amount of gas measured by a gas counter at this position drains or feeds the network or the section. **The value of it is 0 (or NULL) for no feed or drain (default), 1 for feeding the system, and 2 for draining the system**. For other relationships, the attribute will always be NULL. This attribute is important to determine the overall feeds and drains to networks and sections through gas counters. A position can have relationships with different sections with different values for `OR_SYSTEMFEED`, e.g. on the boundary between two sections.
+The `OR_SYSTEMFEED` attribute is used for relationships between a gas counter module and a position, and for relationships between a position and a section. It is used to specify, if the amount of gas measured by a gas counter at this position drains or feeds the network or the section. **The value of it is 0 (or NULL) for no feed or drain (default), 1 for feeding the system, and 2 for draining the system**. For other relationships, the attribute will always be NULL. This attribute is important to determine the overall feeds and drains to networks and sections through gas counters. A position can be assigned to different sections with different values for `OR_SYSTEMFEED`, e.g. on the boundary between two sections. 
 
 ### Booking Request
 
@@ -30,6 +30,15 @@ This attribute is usually only used for relationships between bottles and positi
 ### Primary relationships
 
 Primary relationships are relationships between coordinators and positions whose position is the default position of the coordinate to be given to a vessel. There is at most one primary relationship for each coordinator. A relationship is primary if it is specified in the `OR_PRIMARY` attribute. This attribute is only used for relationships between coordinators and positions.
+
+### Assignment order
+
+Measurements:
+1. An object (object1) that has to be measured is always assigned to a module (object2).
+object1: OR_OBJECT_ID_ASSIGNED, object2: OR_OBJECT_ID
+example: vessel assigned to balance or level meter
+
+
 
 ### Relationships
 
