@@ -6,15 +6,18 @@ The `GAM_OBJECTRELATION` table is meant to represent the relationship between ob
    * Level meters are assigned to base stations through relationships
    * Base stations are assigned to positions through relationships
    * Vessels are assigned to balance devices using relationships
+   * Positions are assigned to sections through relationships   
+   * Vessels are assigned to sections using relationships
 
 Some objects such as positions or base stations are _most of the time_ static, while others such as level meters and vessels are not. This reflects on the status of relationships, which can be permanent or temporary. When a vessel moves around, a relationship between the level meter and a coordinator is ended and a new relationship is made with the coordinator that is now the closest.
 
 In order for a balance measurement to be made and thus for a vessels to be checked in or out, a relationships needs to be created between the vessel and the balance device. This relationship is only active while the vessel is being weighed, and as a result it ends in only a couple of seconds.
 
-The `OR_OUTFLOW` attribute is used for relationships between a position and any another object except coordinators. It is used to specify if the object drains or feeds the system with Helium when connected to a position. **The value of it is 0 for feeding the system, and 1 for draining the system**. This attribute can also impact how the object connected to the position is displayed. For relationships between coordinators and positions, this attribute will always be NULL.
+A vessel can be assigned to a section for a certain time where at the begin and at the end of the assignment a balance measurement is performed. So multiple relationships (vessel to section and to balance, and to level meter) can be active at the same time.
 
+The `OR_OUTFLOW` attribute is used for relationships between a position and any another object except coordinators. It is used to specify if the object feeds into the position (before a gas counter) or drains the position (after the gas counter). This attribute impacts in addition how the object connected to the position is displayed, left or right of the position. **The value of it is 0 (or NULL) for feeding the position, and 1 for draining the position**. For relationships between coordinators and positions, this attribute will always be NULL.
 
-The `OR_SYSTEMFEED` attribute is used for relationships between a position and any another object except coordinators. It is used to specify if the object drains or feeds the system with Helium when connected to a position. **The value of it is 0 for feeding the system, and 1 for draining the system**. This attribute can also impact how the object connected to the position is displayed. For relationships between coordinators and positions, this attribute will always be NULL.
+The `OR_SYSTEMFEED` attribute is used for relationships between a position and a gas counter module, and for relationships between a position and a section. It is used to specify, if the amount of gas measured by a gas counter at this position drains or feeds the network or the section. **The value of it is 0 (or NULL) for no feed or drain (default), 1 for feeding the system, and 2 for draining the system**. For other relationships, the attribute will always be NULL. This attribute is important to determine the overall feeds and drains to networks and sections through gas counters. A position can have relationships with different sections with different values for `OR_SYSTEMFEED`, e.g. on the boundary between two sections.
 
 ### Booking Request
 
@@ -42,6 +45,6 @@ There are two many to one relationships between this table and the `GAM_OBJECT` 
 | OR_OBJECT_ID_ASSIGNED  | ID of the other objects in the relationship | 24-bit integer | Yes | e.g. Vessel, Cryostat <br> <br> It is a foreign key to the primary key of the GAM_OBJECT table. | 
 | OR_DATE_ASSIGNMENT | Date this relationship was created | String showing date in YYYY-MM-DD hh:mm:ss format | Yes |
 | OR_DATE_REMOVAL | Date this relationship was ended | String showing date in YYYY-MM-DD hh:mm:ss format | No |
-| OR_OUTFLOW | Code that specifies how the object in a relationship with a position is shown in the network flow graph in relation to the position | Integer from 0 or 1 | No | It is 0 or NULL for an object that is shown left of the position (input), 1 for an object that is shown right of the position (outflow)|
-| OR_SYSTEMFEED | Code that specifies if the object in a relationship with a position feeds or drains the system (network, section)| Integer from 0 to 2 | No | It is 0 or NULL for an object that does not feed nor drain the system, 1 for an object that feeds the system, 2 for an object that drains the system|
+| OR_OUTFLOW | Code that specifies if the object in a relationship with a position feeds or drains the position. Defines how the object is shown in the network flow graph in relation to the position. | Integer 0 or 1 | No | It is 0 or NULL for an object that feeds the position (input, left), 1 for an object that drains the position (outflow, right)|
+| OR_SYSTEMFEED | Code that specifies if the object in a relationship with a position feeds or drains the system (network, section)| Integer from 0 to 2 | No | It is 0 or NULL for an object that does not feed nor drain the system, 1 for an object that feeds the system, 2 for an object that drains the system.|
 | OR_BOOKINGREQUEST | Code that specifies the status of the booking request | Integer from 0 to 9 | No | It is 0 or NULL for nor request, 1 for asking to be booked in, 2 for booked in, 3 asking to be booked out, 4 for booked out|
