@@ -4,7 +4,7 @@ Thus, for the storage function, it has the classes: dewar, cryostat, gas bladder
 
 Between the `GAM_OBJECTCLASS` and `GAM_FUNCTION` tables there is a many to one relationship with total participation, each function has one or more classes and each class must belong to a function. 
 
-Between the `GAM_OBJECTCLASS` and `GAM_DISPLAYFORMAT` tables there are 5 optional many-to-one relationships. A display format can be applied to multiple classes, and each can have up to 5 display formats.
+Between the `GAM_OBJECTCLASS` and `GAM_DISPLAYFORMAT` tables there are 6 optional many-to-one relationships. A display format can be applied to multiple classes, and each can have up to 5 display formats.
 
 Classes are further divided into object types, and therefore between the `GAM_OBJECTCLASS` and `GAM_OBJECTTYPE` there is a one to many relationship with total participation, **each class has one or more object types**.
 
