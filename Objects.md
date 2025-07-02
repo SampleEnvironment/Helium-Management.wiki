@@ -79,7 +79,7 @@ Between the `GAM_OBJECT` and `GAM_DISPLAYFORMAT` tables there are 5 optional man
 | OB_DF_ID_5 | ID of the fifth display format of this object. | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. | 
 | OB_DF_ID_6 | ID of the sixth display format of this object. | 24-bit Integer | No | It is a foreign key to the primary key of the GAM_DISPLAYFORMAT table. | 
 | OB_FIRMWARE | Firmware of the the object. | String, up to 20 bytes in size  | No | Helps with the handling of objects of the same object type which have different communication protocols, e.g. level meters, gas counter modules. |  
-| OB_CODE | A code that might be used for controlling the access rights to the object. | String, up to 100 bytes in size  | No | Used e.g. for sections. | 
+| OB_CODE | A code that might be used for controlling the access rights to the object. | String, up to 100 bytes in size  | No | Used e.g. for sections. From GAM version 1.6 on.| 
 
 #### Software Level Devices/ILM Modules - SLD Requirements
 Certain objects require an SLD/ILM Module, which will receive the measurements instead of the object. The object itself and the SLD/ILM object will have a relation, which is how the HZB app will know the measurement is for that object.
