@@ -64,8 +64,8 @@ There are two many to one relationships between this table and the `GAM_OBJECT` 
 | OR_PRIMARY| Whether the relationship is a primary relationship. | Integer from 0 to 9 | No | Only used for relationships between coordinators and positions. It is 1 for a primary relationship, and NULL otherwise. |
 | OR_OBJECT_ID  | ID of one of the objects in the relationship | 24-bit integer | Yes | e.g. Level Meter, Coordinator <br><br>It is a foreign key to the primary key of the [GAM_OBJECT table](https://github.com/SampleEnvironment/He-Management/wiki#object-table). | 
 | OR_OBJECT_ID_ASSIGNED  | ID of the other objects in the relationship | 24-bit integer | Yes | e.g. Vessel, Cryostat <br> <br> It is a foreign key to the primary key of the GAM_OBJECT table. | 
-| OR_DATE_ASSIGNMENT | Date this relationship was created | String showing date in YYYY-MM-DD hh:mm:ss format | Yes |
-| OR_DATE_REMOVAL | Date this relationship was ended | String showing date in YYYY-MM-DD hh:mm:ss format | No |
+| OR_DATE_ASSIGNMENT | Date this relationship was created | date & time | Yes |
+| OR_DATE_REMOVAL | Date this relationship was ended | date & time | No |
 | OR_OUTFLOW | Code that specifies if the object in a relationship with a position feeds or drains the position. Defines how the object is shown in the network flow graph in relation to the position. | Integer 0 or 1 | No | It is 0 or NULL for an object that feeds the position (input, left), 1 for an object that drains the position (outflow, right)|
 | OR_SYSTEMFEED | Code that specifies if the object in a relationship with a position feeds or drains the system (network, section)| Integer from 0 to 2 | No | It is 0 or NULL for an object that does not feed nor drain the system, 1 for an object that feeds the system, 2 for an object that drains the system.|
 | OR_BOOKINGREQUEST | Code that specifies the status of the booking request | Integer from 0 to 9 | No | It is 0 or NULL for nor request, 1 for asking to be booked in, 2 for booked in, 3 asking to be booked out, 4 for booked out|
