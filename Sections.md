@@ -5,8 +5,8 @@
 Sections are segmentations of networks. They help to determine the use of Helium in certain regions of the network, e.g. a lab or a building.
 Positions and vessels can be assigned to sections with object relationships.  
 The amount of Helium that is lost in a section can be determined by the evaluation of 
-      * the difference of the weight measurements of assigned vessels,  
-      * the difference of the amount of gas entering and leaving the section. 
+1) the difference of the weight measurements of assigned vessels,  
+2) the difference of the amount of gas entering and leaving the section. 
 
 Vessels can be assigned to sections by creating an object relationship with the section and performing book-in and book-out measurements with a balance (see MEA_BOOKINGCODE 3 and 4). Positions with gas counters (assigned gas counter modules) which are on the boundary of the section must set the OR_SYSTEMFEED attribute to 1 (feed) or 2 (drain) when creating the object relationship with the section.
 All position in the section should have an object relationship with the section.
