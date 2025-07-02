@@ -4,7 +4,7 @@ There is a many to one relationship with total participation between the `GAM_OB
 
 Between the `GAM_OBJECTTYPE` and `GAM_OBJECT` tables there is a one to many relationship with total participation, each object type has one or more objects.
 
-Between the `GAM_OBJECTTYPE` and `GAM_DISPLAYFORMAT` tables there are 5 optional many-to-one relationships. A display format can be applied to multiple types, and each can have up to 5 display formats.
+Between the `GAM_OBJECTTYPE` and `GAM_DISPLAYFORMAT` tables there are 6 optional many-to-one relationships. A display format can be applied to multiple types, and each can have up to 5 display formats.
 
 ### Calibrations
 A calibration refers to a translation between a measured value and the actual value, defined using a function. This function is captured in the table with the `OT_CALIB_X`, `OT_CALIB_Y` and `OT_CALIB_NPOINTS` attributes. 
@@ -44,3 +44,4 @@ Another reason you want to have a calibration for helium vessels is that they do
 | OT_DF_ID_3| ID of the third display format of this type. | 24-bit Integer | No | It is a foreign key to the GAM_DISPLAYFORMAT table. |
 | OT_DF_ID_4 | ID of the fourth display format of this type. | 24-bit Integer | No | It is a foreign key to the GAM_DISPLAYFORMAT table. |
 | OT_DF_ID_5 | ID of the fifth display format of this type. | 24-bit Integer | No | It is a foreign key to the GAM_DISPLAYFORMAT table. | 
+| OT_DF_ID_6 | ID of the sixth display format of this type. | 24-bit Integer | No | It is a foreign key to the GAM_DISPLAYFORMAT table. | 
