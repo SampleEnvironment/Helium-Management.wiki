@@ -29,7 +29,22 @@ By default, the Section object class only has one object type in the database. I
 Sections **must** belong to a network. OB_NETWORK_ID therefore must not be NULL.
 
 
-### Relationships
+## Relationships
 
 The only objects that can be assigned to a section are positions and vessels.
+
+## Attributes
+
+| Attribute | Type | Note|
+|-|-|-|
+| OB_ID | integer
+| OB_OBJECTTYPE_ID | integer 
+| OB_NAME | string
+| OB_COMMENT | string
+| OB_POSINFORMATION | string 
+| OB_ENDOFOPERATION | date & time 
+| OB_ENABLED1 | number, 0 or 1  | section is displayed on the network plan (future application)
+| OB_INSTALLED | date & time 
+| OB_NW_ID | number  | ID of network (must not be NULL)
+| OB_CODE | string, max. 100 characters | password/code for identification of users for the vessel program
 
