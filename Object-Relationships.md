@@ -13,6 +13,9 @@ In order for a balance measurement to be made and thus for a vessels to be check
 
 The `OR_OUTFLOW` attribute is used for relationships between a position and any another object except coordinators. It is used to specify if the object drains or feeds the system with Helium when connected to a position. **The value of it is 0 for feeding the system, and 1 for draining the system**. This attribute can also impact how the object connected to the position is displayed. For relationships between coordinators and positions, this attribute will always be NULL.
 
+
+The `OR_SYSTEMFEED` attribute is used for relationships between a position and any another object except coordinators. It is used to specify if the object drains or feeds the system with Helium when connected to a position. **The value of it is 0 for feeding the system, and 1 for draining the system**. This attribute can also impact how the object connected to the position is displayed. For relationships between coordinators and positions, this attribute will always be NULL.
+
 ### Booking Request
 
 The booking request attribute is used to coordinate various programs that make up the Helium Management Program. 
@@ -39,5 +42,6 @@ There are two many to one relationships between this table and the `GAM_OBJECT` 
 | OR_OBJECT_ID_ASSIGNED  | ID of the other objects in the relationship | 24-bit integer | Yes | e.g. Vessel, Cryostat <br> <br> It is a foreign key to the primary key of the GAM_OBJECT table. | 
 | OR_DATE_ASSIGNMENT | Date this relationship was created | String showing date in YYYY-MM-DD hh:mm:ss format | Yes |
 | OR_DATE_REMOVAL | Date this relationship was ended | String showing date in YYYY-MM-DD hh:mm:ss format | No |
-| OR_OUTFLOW | Code that specifies if the object in a relationship with a position feeds or drains the system | Integer from 0 to 9 | No | It is 0 or NULL for an object that does not feed nor drain the system, 1 for an object that drains the system, 2 for an object that feeds into the system  |
+| OR_OUTFLOW | Code that specifies how the object in a relationship with a position is shown in the network flow graph in relation to the position | Integer from 0 or 1 | No | It is 0 or NULL for an object that is shown left of the position (input), 1 for an object that is shown right of the position (outflow)|
+| OR_SYSTEMFEED | Code that specifies if the object in a relationship with a position feeds or drains the system (network, section)| Integer from 0 to 2 | No | It is 0 or NULL for an object that does not feed nor drain the system, 1 for an object that feeds the system, 2 for an object that drains the system|
 | OR_BOOKINGREQUEST | Code that specifies the status of the booking request | Integer from 0 to 9 | No | It is 0 or NULL for nor request, 1 for asking to be booked in, 2 for booked in, 3 asking to be booked out, 4 for booked out|
