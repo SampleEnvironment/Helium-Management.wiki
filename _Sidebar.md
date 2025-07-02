@@ -47,3 +47,4 @@
 * [Gas Flow Meters](https://github.com/SampleEnvironment/Helium-Management/wiki/Gas-Flow-Meters)
 * [Positions](https://github.com/SampleEnvironment/Helium-Management/wiki/Positions)
 * [Valves](https://github.com/SampleEnvironment/Helium-Management/wiki/Valves)
+* [Sections](https://github.com/SampleEnvironment/Helium-Management/wiki/Valves)
