@@ -5,6 +5,7 @@ The `GAM_OBJECTRELATION` table is meant to represent the relationship between ob
    * Level meters are assigned to positions through relationships
    * Level meters are assigned to base stations through relationships
    * Base stations are assigned to positions through relationships
+   * Positions are assigned to positions through relationships and thus define the network
    * Vessels are assigned to balance devices using relationships
    * Positions are assigned to sections through relationships   
    * Vessels are assigned to sections using relationships
