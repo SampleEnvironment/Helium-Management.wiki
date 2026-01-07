@@ -11,7 +11,7 @@ The amount of Helium that is lost in a section can be determined by the evaluati
 Vessels can be assigned to sections by creating an object relationship with the section and performing book-in and book-out measurements with a balance (see MEA_BOOKINGCODE 3 and 4). Positions with gas counters (assigned gas counter modules) which are on the boundary of the section must set the OR_SYSTEMFEED attribute to 1 (feed) or 2 (drain) when creating the object relationship with the section.
 All position in the section should have an object relationship with the section.
 
-A reservation of a vessel to a section (for a later assignment) can be signaled by entering the sections name (OB_NAME) into the vessels OB_POSITIONINFO and setting the vessels OB_ENABLED1 to true (see e.g. [OB_ENABLED1](https://github.com/SampleEnvironment/Helium-Management/wiki/Objects)). 
+A reservation of a vessel to a section (for a later assignment) can be signaled by entering the sections name (OB_NAME) into the vessels OB_POSINFORMATION field and setting the vessels OB_ENABLED1 field to true (see e.g. [OB_ENABLED1, OB_POSINFORMATION](https://github.com/SampleEnvironment/Helium-Management/wiki/Objects)). 
 
 ## Section class
 
