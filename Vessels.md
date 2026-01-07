@@ -10,7 +10,7 @@ _Example of a vessel:_
 
 ![vessel](dewar.PNG)
 
-see e.g. [Cryotherm](https://www.cryotherm-group.com/de/produkte/transport/produktinformation/stratos-sl)
+picture rights [Cryotherm](https://www.cryotherm-group.com/de/produkte/transport/produktinformation/stratos-sl)
 
 ### Comments
 
