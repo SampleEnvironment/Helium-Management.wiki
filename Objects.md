@@ -28,7 +28,7 @@ Between the `GAM_OBJECT` and `GAM_DISPLAYFORMAT` tables there are 6 optional man
 | OB_NAME | Name of object  | String, up to 50 bytes in size | Yes | 
 | OB_ADDRESS | The XBee Address (or IP for LAN Gascount. Mod.)  | String, up to 20 bytes in size | No |
 | OB_COMMENT | Comments regarding this object  | String, up to 1000 bytes in size | No |
-| OB_POSINFORMATION | Physical position of the device | String, up to 1000 bytes in size | No | `e.g. "Cryogenic Lab Upstairs"` For `Vessels` it can contain the name of the section (see sections (https://github.com/SampleEnvironment/He-Management/wiki#ob_enabled)) if there is a reservation of the vessel (see also OB_ENABLED1). 
+| OB_POSINFORMATION | Physical position of the device | String, up to 1000 bytes in size | No | `e.g. "Cryogenic Lab Upstairs"` For `Vessels` it can contain the name of the section (see [Sections](https://github.com/SampleEnvironment/Helium-Management/wiki/Sections)) if there is a reservation of the vessel (see also OB_ENABLED1). 
 | OB_STATUS | Behaves differently for each object class, see [OB_STATUS](https://github.com/SampleEnvironment/He-Management/wiki#ob_status). | Integer from 0 to 255 | No | Currently used mainly for gas counter monitors (0, 1, 3).
 | OB_LASTTIMEACTIVE | Last measurement, see notes. | String showing date in YYYY-MM-DD hh:mm:ss format | No | **Vessel:** book-in/book-out (last measurement by the balance) <br> **Levelmeter:** last measurement <br> **He. Level Module:** last measurement <br> **Gas Counter Module:** last measurement
 | OB_ACTIVE | Whether the device is active | Integer from 0 to 9 | No | `Vessel`: is on campus/booked-in
