@@ -10,6 +10,8 @@ _Example of a vessel:_
 
 ![vessel](dewar.PNG)
 
+see e.g. [Cryotherm](https://www.cryotherm-group.com/de/produkte/transport/produktinformation/stratos-sl)
+
 ### Comments
 
 The amount of gas in vessels is measured in liquid litres. 
