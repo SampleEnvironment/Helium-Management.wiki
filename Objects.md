@@ -28,7 +28,7 @@ Between the `GAM_OBJECT` and `GAM_DISPLAYFORMAT` tables there are 6 optional man
 | OB_NAME | Name of object  | String, up to 50 bytes in size | Yes | 
 | OB_ADDRESS | The XBee Address (or IP for LAN Gascount. Mod.)  | String, up to 20 bytes in size | No |
 | OB_COMMENT | Comments regarding this object  | String, up to 1000 bytes in size | No |
-| OB_POSINFORMATION | Physical position of the device | String, up to 1000 bytes in size | No | `e.g. "Cryogenic Lab Upstairs"`
+| OB_POSINFORMATION | Physical position of the device | String, up to 1000 bytes in size | No | `e.g. "Cryogenic Lab Upstairs"` For `Vessels` it can contain the name of the section (see sections (https://github.com/SampleEnvironment/He-Management/wiki#ob_enabled)) if there is a reservation of the vessel (see also OB_ENABLED1). 
 | OB_STATUS | Behaves differently for each object class, see [OB_STATUS](https://github.com/SampleEnvironment/He-Management/wiki#ob_status). | Integer from 0 to 255 | No | Currently used mainly for gas counter monitors (0, 1, 3).
 | OB_LASTTIMEACTIVE | Last measurement, see notes. | String showing date in YYYY-MM-DD hh:mm:ss format | No | **Vessel:** book-in/book-out (last measurement by the balance) <br> **Levelmeter:** last measurement <br> **He. Level Module:** last measurement <br> **Gas Counter Module:** last measurement
 | OB_ACTIVE | Whether the device is active | Integer from 0 to 9 | No | `Vessel`: is on campus/booked-in
@@ -40,7 +40,7 @@ Between the `GAM_OBJECT` and `GAM_DISPLAYFORMAT` tables there are 6 optional man
 | OB_CRITVALUE | Device Critical value | Decimal number, with a precision of 10 and a scale of 4 | No | `Vessel Min. Level % required for Autofill`, `Level Meter Critical Battery Capacity %`
 | OB_COMPORT | Device COM Port | String, up to 10 bytes in size | No | For `Coordinator`
 | OB_TARE | Tare/unladen weight of the vessel in kg | Decimal number, with a precision of 7 and a scale of 3 | No |
-| OB_ENABLED1 | Object class-specific setting #1, see [OB_ENABLED](https://github.com/SampleEnvironment/He-Management/wiki#ob_enabled) | Integer, from 0 to 9 | No | **ILM Module, Software Level Device**: <br> Channel 1 (on/off)<br><br> **Position**:<br> "Display on floorplan for drag&drop"<br><br>**Gas Counter Module**:<br> Temperature compensation<br><br> **Vessels**:<br> _N/A_
+| OB_ENABLED1 | Object class-specific setting #1, see [OB_ENABLED](https://github.com/SampleEnvironment/He-Management/wiki#ob_enabled) | Integer, from 0 to 9 | No | **ILM Module, Software Level Device**: <br> Channel 1 (on/off)<br><br> **Position**:<br> "Display on floorplan for drag&drop"<br><br>**Gas Counter Module**:<br> Temperature compensation<br><br> **Vessels**:<br> Reservation active, see [OB_POSINFORMATIOON]
 | OB_SUBSTANCE1 | Object substance #1 (see notes) | String, up to 20 bytes in size | No | `ILM Module, Software Level Device`: Channel 1 Gas
 | OB_SPAN1 | Object class-specific span #1 (see notes) | Decimal number, with a precision of 10 and a scale of 4 | No | `ILM Module`: Channel 1 Span, <br>`Vessel`: analog pressure sensor
 | OB_ZERO1 | Object class-specific zero #1 (see notes) | Decimal number, with a precision of 10 and a scale of 4 | No | `ILM Module`: Channel 1 Zero, <br>`Vessel`: analog pressure sensor
