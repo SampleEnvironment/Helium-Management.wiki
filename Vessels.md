@@ -28,7 +28,7 @@ The Vessel object class has two object types by default: **Helium Vessel default
 | OB_OBJECTTYPE_ID | integer 
 | OB_NAME | string
 |OB_COMMENT|string
-|OB_POSINFORMATION | string | name of the section the vessel is reserved for
+|OB_POSINFORMATION | string | name of the section the vessel is reserved for (see [Sections](https://github.com/SampleEnvironment/Helium-Management/wiki/Sections))
 |OB_ACTIVE| boolean | 1 = is on campus (changed by balance program)
 |OB_MINVALUE| double | Resistance in Ohm
 |OB_MAXVALUE| double | Resistance in Ohm
@@ -36,7 +36,7 @@ The Vessel object class has two object types by default: **Helium Vessel default
 |OB_TARE|double|Tare in kg
 |OB_SPAN1|double|analog pressure sensor
 |OB_ZERO1|double|analog pressure sensor
-|OB_ENABLED1|boolean|reservation active
+|OB_ENABLED1|boolean|reservation active (see [Sections](https://github.com/SampleEnvironment/Helium-Management/wiki/Sections))
 |OB_ENABLED2|boolean|parameters valid
 |OB_ENABLED3|boolean|display reversed
 |OB_SHORTINTERVAL|integer|short measurement interval in s (filling)
