@@ -2,7 +2,7 @@
 
 ## Description
 
-The Vessel object class is for vessels, also called _dewars_, which mobile tanks specially made for storing liquid helium or nitrogen. They are insulated and therefore they keep the Helium at a low temperature passively.
+The Vessel object class is for vessels, also called _dewars_, which mobile tanks specially made for storing liquid helium or nitrogen. They are insulated and therefore they keep the Helium at a low temperature.
 
 The vessel class has a **position type** of 2 and no display priority.
 
@@ -26,7 +26,7 @@ The Vessel object class has two object types by default: **Helium Vessel default
 | OB_OBJECTTYPE_ID | integer 
 | OB_NAME | string
 |OB_COMMENT|string
-|OB_POSINFORMATION | string 
+|OB_POSINFORMATION | string | name of the section the vessel is reserved for
 |OB_ACTIVE| boolean | 1 = is on campus (changed by balance program)
 |OB_MINVALUE| double | Resistance in Ohm
 |OB_MAXVALUE| double | Resistance in Ohm
@@ -34,6 +34,7 @@ The Vessel object class has two object types by default: **Helium Vessel default
 |OB_TARE|double|Tare in kg
 |OB_SPAN1|double|analog pressure sensor
 |OB_ZERO1|double|analog pressure sensor
+|OB_ENABLED1|boolean|reservation active
 |OB_ENABLED2|boolean|parameters valid
 |OB_ENABLED3|boolean|display reversed
 |OB_SHORTINTERVAL|integer|short measurement interval in s (filling)
