@@ -23,7 +23,7 @@ Here is an example showing how to update the database from the application. This
 
         ![image](https://github.com/SampleEnvironment/Helium-Management/assets/7103032/e34cf06b-dd46-4df0-8613-ecf57a28c01b)
 
-    * The above privileges are insufficient to update the database. So enter the command `GRANT ALL ON helium.* TO helium;` to add all privileges and check the result with `SHOW GRANTS FOR HELIUM;`:
+    * The above privileges are insufficient to update the database. So enter the command `GRANT ALL ON helium.* TO helium;` to add all privileges and check the result with `SHOW GRANTS FOR helium;`:
 
         ![image](https://github.com/SampleEnvironment/Helium-Management/assets/7103032/af1930a5-8aaf-4e18-813e-24a535cd4c92)
 
