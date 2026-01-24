@@ -3,6 +3,7 @@
 * [Update for Adding Version Control](https://github.com/SampleEnvironment/Helium-Management/wiki/Update-for-Adding-Version-Control)
 * [Update GAM to Version 1.2](https://github.com/SampleEnvironment/Helium-Management/wiki/Update-GAM-Database-to-Version-1.2)
 * [Update GAM to Version 1.3](https://github.com/SampleEnvironment/Helium-Management/wiki/Update-GAM-Database-to-Version-1.3)
+* [Update GAM to version 1.4](https://github.com/SampleEnvironment/Helium-Management/wiki/Update-GAM-Database-to-Version-1.4)
 * Configure (tbc)
 
 # Database
