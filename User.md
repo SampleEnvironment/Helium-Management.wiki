@@ -9,6 +9,7 @@ Users can belong to different user groups having different roles. Presently ther
 * supervisor: for individual or generic users with a supervisor role such as 'technical support', (value 3)
 * advanced: with higher rights, (value 4)
 * admin: with highest rights, (value 5)
+* master: generic user for installation purposes only, (value 6)
 
 A default, generic user 'anonymous' is expected as a standard and is to be created when the GAM_USER table is created.
 
