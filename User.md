@@ -21,6 +21,6 @@ A default, generic user 'anonymous' is expected as a standard and is to be creat
 | USR_INACTIVE | Flag indicating | Integer, one digit | No | NULL or 0 means: active user, value 1 means: user inactive |
 | USR_EMAILADDRESS | E-mail address of the user if applicable | String, max 100 chars | No | might get useful for future applications |
 | USR_COMMENT | Comment on the user | String, max 1000 chars | No | 
-| USR_ROLE | user role/group | Integer, three digits | No | Values: NULL or 0: 'no role', 1: 'generic', 2: 'personal', 3: 'advanced', 4: 'admin' |
+| USR_ROLE | user role/group | Integer, three digits | No | Values: NULL or 0: 'no role', 1: 'generic', 2: 'personal', 3: 'supervisor', 4: 'advanced', 5: 'admin', 6: 'master' |
 | USR_DATE_CREATED | Date and time of the creation of the entry | Date/time format | Yes | |
 | USR_DATE_DEACTIVATED | Date and time of the deactivation of the user | Date/time format| No | is to be NULL when USR_INACTIVE is NULL or 0|
