@@ -6,8 +6,9 @@ This can be helpful to
 Users can belong to different user groups having different roles. Presently there are the groups/roles
 * generic: for generic users such as 'anonymous', (value 1) 
 * personal: for individual users such as "Mustermann, Max", (value 2)
-* advanced: with higher rights (future use), (value 3)
-* admin: with highest rights (future use), (value 4)
+* supervisor: for individual or generic users with a supervisor role such as 'technical support', (value 3)
+* advanced: with higher rights, (value 4)
+* admin: with highest rights, (value 5)
 
 A default, generic user 'anonymous' is expected as a standard and is to be created when the GAM_USER table is created.
 
