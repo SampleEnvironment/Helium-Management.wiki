@@ -58,7 +58,7 @@ example: position1 (object1) is assigned to section1(object2)
 
 ### Relationships
 
-There are two many to one relationships between this table and the `GAM_OBJECT` table, each relationship must be between two objects, but objects do not have to participate in a relationship. These two relationships are represented by two foreign keys.
+There are two many-to-one relationships between this table and the `GAM_OBJECT` table, each relationship must be between two objects, but objects do not have to participate in a relationship. These two relationships are represented by two foreign keys.
 
 #### Object relationships table
 
