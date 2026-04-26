@@ -3,14 +3,14 @@ The `GAM_OBJECTRELATION` table is meant to represent the relationship between ob
 **Some examples of relationships and the devices connected by them are**:
    * Vessels are assigned to level meters through relationships
    * Level meters are assigned to positions through relationships
-   * Level meters are assigned to base stations through relationships
-   * Base stations are assigned to positions through relationships
+   * Level meters are assigned to base stations / coordinators through relationships
+   * Base stations / coordinators are assigned to positions through relationships
    * Positions are assigned to positions through relationships and thus define the network
    * Vessels are assigned to balance devices using relationships
    * Positions are assigned to sections through relationships   
    * Vessels are assigned to sections using relationships
 
-Some objects such as positions or base stations are _most of the time_ static, while others such as level meters and vessels are not. This reflects on the status of relationships, which can be permanent or temporary. When a vessel moves around, a relationship between the level meter and a coordinator is ended and a new relationship is made with the coordinator that is now the closest.
+Some objects such as positions or base stations / coordinators are _most of the time_ static, while others such as level meters and vessels are not. This reflects on the status of relationships, which can be permanent or temporary. When a vessel moves around, a relationship between the level meter and a base station / coordinator is ended and a new relationship is made with the base station /coordinator that is now the closest.
 
 In order for a balance measurement to be made and thus for a vessels to be checked in or out, a relationships needs to be created between the vessel and the balance device. This relationship is only active while the vessel is being weighed, and as a result it ends in only a couple of seconds.
 
