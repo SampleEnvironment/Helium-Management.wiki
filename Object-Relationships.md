@@ -24,9 +24,9 @@ The `OR_SYSTEMFEED` attribute is used for relationships between a gas counter mo
 
 The booking request attribute is used to coordinate various programs that make up the Helium Management Program. 
 
-When you book in a gas bottle, the measurement program needs to tell the bottle program it is booked in. The relationship in this case is between the bottle and the position.
+When you book in a gas cylinder or bundle, the measurement program needs to tell the cylinder/bundle program it is booked in. The relationship in this case is between the cylinder/bundle and the position.
 
-This attribute is usually only used for relationships between bottles and positions, but could be used for relationships between vessels and balance devices.
+This attribute is usually only used for relationships between cylinder/bundles and positions, but could theoretically be used for relationships between vessels and balance devices if two independet program parts for vessel registration and weighing would be needed.
 
 ### Primary relationships
 
@@ -58,7 +58,7 @@ example: position1 (object1) is assigned to section1(object2)
 
 ### Relationships
 
-There are two many to one relationships between this table and the `GAM_OBJECT` table, each relationship must be between two object, but objects do not have to participate in a relationship. These two relationships are represented by two foreign keys.
+There are two many to one relationships between this table and the `GAM_OBJECT` table, each relationship must be between two objects, but objects do not have to participate in a relationship. These two relationships are represented by two foreign keys.
 
 #### Object relationships table
 
