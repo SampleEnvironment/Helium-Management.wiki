@@ -41,7 +41,7 @@ An object which needs a module to perform a measurement must (at the time of the
 example: vessel (object1) assigned to balance or level meter (object2)  
 example: gas counter (object1) assigned to gas counter module (object2)
 
-Comment: Some objects don't need a module for the measurement (e.g. the pressure & temperature measurement of bundles or cylinders) don't involve a module. The MEA_OBJECT_ID is therefore the OB_ID of the measured object and an object relation is not required.
+Comment: Some objects don't need a module for the measurement (e.g. the pressure & temperature measurement of bundles or cylinders or a contamination measurement). The MEA_OBJECT_ID is therefore the OB_ID of the measured object and an object relation to a module is not required.
 
 
 #### Positions:
