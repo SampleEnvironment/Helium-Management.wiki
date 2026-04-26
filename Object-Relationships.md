@@ -34,7 +34,7 @@ Primary relationships are relationships between coordinators and positions whose
 
 ### Assignment order
 
-The order of the assignment is of great importance. The assigned object's ID (object1.OB_ID) has to be entered in the attribute OR_OBJECT_ID_ASSIGNED. The object's ID to which the object 1 is assigned to (object2.OB_ID) hast o be entered in the attribute OR_OBJECT_ID.
+The order of the assignment is of great importance. The assigned object's ID (object1.OB_ID) has to be entered in the attribute OR_OBJECT_ID_ASSIGNED. The object's ID to which the object 1 is assigned to (object2.OB_ID) hast to be entered in the attribute OR_OBJECT_ID.
 
 #### Measurements:
 An object which needs a module to perform a measurement must (at the time of the measurement) be assigned to the module which is perfoming the measurement.  
