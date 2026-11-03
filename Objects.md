@@ -30,7 +30,8 @@ Between the `GAM_OBJECT` and `GAM_DISPLAYFORMAT` tables there are 6 optional man
 | OB_COMMENT | Comments regarding this object  | String, up to 1000 bytes in size | No |
 | OB_POSINFORMATION | Physical position of the device | String, up to 1000 bytes in size | No | `e.g. "Cryogenic Lab Upstairs"` For `Vessels` it can contain the name of the section (see [Sections](https://github.com/SampleEnvironment/Helium-Management/wiki/Sections)) if there is a reservation of the vessel (see also OB_ENABLED1). 
 | OB_STATUS | Behaves differently for each object class, see [OB_STATUS](https://github.com/SampleEnvironment/He-Management/wiki#ob_status). | Integer from 0 to 255 | No | Currently used mainly for gas counter monitors (0, 1, 3).
-| OB_LASTTIMEACTIVE | Last measurement, see notes. | String showing date in YYYY-MM-DD hh:mm:ss format | No | **Vessel:** book-in/book-out (last measurement by the balance) <br> **Levelmeter:** last measurement <br> **He. Level Module:** last measurement <br> **Gas Counter Module:** last measurement
+| OB_LASTTIMEACTIVE | Last measurement or activity, see notes. | Date | No | **Vessel:** book-in/book-out (last measurement by the balance) <br> **Levelmeter:** last measurement <br> **He. Level Module:** last measurement <br> **Gas Counter Module:** last measurement <br> **Coordinator:** indicator for activity (updated e.g. every 5 minutes), from DB version 1.7 on
+| OB_ENDOFOPERATION | End of operation | Date | No | Must be NIL if the object is still in operation 
 | OB_ACTIVE | Whether the device is active | Integer from 0 to 9 | No | `Vessel`: is on campus/booked-in
 | OB_IP | The IP address of the device | String, up to 20 bytes in size | No |
 | OB_VOLUME | Volume of the object | Decimal number, with a precision of 10 and a scale of 4 | No | Is presently not used. The volume of e.g. a vessel is given by the objecttype OT_VOLUME
